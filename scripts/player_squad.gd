@@ -230,11 +230,11 @@ func _select_player(player: Dictionary) -> void:
 	var profile: Dictionary = player.get("profile", {})
 	var stats: Dictionary = player.get("career_stats", {})
 	selected_info.text = status + "  •  " + role_text
-	selected_info.text += "\\nNationality: " + _profile_value(profile, "nationality")
-	selected_info.text += "\\nBatting: " + _profile_value(profile, "batting_style")
-	selected_info.text += "\\nBowling: " + _profile_value(profile, "bowling_style")
-	selected_info.text += "\\nCareer: " + _stat_value(stats, "matches", "matches") + " matches  •  " + _stat_value(stats, "runs", "runs") + " runs  •  " + _stat_value(stats, "wickets", "wickets") + " wickets"
-	selected_info.text += "\\nJersey number: " + jersey_number.text
+	selected_info.text += "\nNationality: " + _profile_value(profile, "nationality")
+	selected_info.text += "\nBatting: " + _profile_value(profile, "batting_style")
+	selected_info.text += "\nBowling: " + _profile_value(profile, "bowling_style")
+	selected_info.text += "\nCareer: " + _stat_value(stats, "matches", "matches") + " matches  •  " + _stat_value(stats, "runs", "runs") + " runs  •  " + _stat_value(stats, "wickets", "wickets") + " wickets"
+	selected_info.text += "\nJersey number: " + jersey_number.text
 	_update_portrait(player)
 
 func _profile_value(profile: Dictionary, key: String) -> String:
