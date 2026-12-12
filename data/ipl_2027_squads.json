@@ -14,14 +14,14 @@
         {
           "name": "Jasprit Bumrah",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 93,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -38,19 +38,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Arshdeep Singh",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 2,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -67,19 +69,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Suryakumar Yadav",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 63,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -96,19 +100,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Rohit Sharma",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 45,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -125,19 +131,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Tilak Varma",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 72,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -154,19 +162,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Naman Dhir",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 61,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -183,19 +193,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Will Jacks",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 85,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -212,19 +224,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Sherfane Rutherford",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Middle-order batter",
+          "jersey_number": 50,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -241,19 +255,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Shardul Thakur",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 54,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -270,7 +286,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Mitchell Santner",
@@ -333,14 +351,14 @@
         {
           "name": "Quinton de Kock",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Wicketkeeper-batter",
+          "jersey_number": 12,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -357,7 +375,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Corbin Bosch",
@@ -536,14 +556,14 @@
         {
           "name": "Trent Boult",
           "roster_status": "bought",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 18,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Left-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -560,7 +580,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Nehal Wadhera",
@@ -594,13 +616,13 @@
         {
           "name": "Abishek Porel",
           "roster_status": "bought",
-          "role": "",
-          "jersey_number": null,
+          "role": "Wicketkeeper-batter",
+          "jersey_number": 24,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
+            "batting_style": "Left-handed",
             "bowling_style": "",
             "height_cm": null
           },
@@ -618,7 +640,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Umran Malik",
@@ -749,14 +773,14 @@
         {
           "name": "Ruturaj Gaikwad",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 31,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -773,19 +797,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Sanju Samson",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Wicketkeeper-batter",
+          "jersey_number": 11,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -802,7 +828,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Kartik Sharma",
@@ -865,14 +893,14 @@
         {
           "name": "Shivam Dube",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 25,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -889,19 +917,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Noor Ahmad",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 15,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Left-arm wrist-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -918,7 +948,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Rahul Chahar",
@@ -1300,14 +1332,14 @@
         {
           "name": "Avesh Khan",
           "roster_status": "bought",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 6,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -1324,19 +1356,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Anrich Nortje",
           "roster_status": "bought",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 20,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -1353,7 +1387,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Mahipal Lomror",
@@ -1387,14 +1423,14 @@
         {
           "name": "Nitish Rana",
           "roster_status": "bought",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 36,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand bat",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -1411,7 +1447,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Shahrukh Khan",
@@ -1484,14 +1522,14 @@
         {
           "name": "Phil Salt",
           "roster_status": "retained",
-          "role": "Wicket-Keeper",
-          "jersey_number": null,
+          "role": "Wicketkeeper-batter",
+          "jersey_number": 61,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -1508,19 +1546,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Jitesh Sharma",
           "roster_status": "retained",
-          "role": "Wicket-Keeper",
-          "jersey_number": null,
+          "role": "Wicketkeeper-batter",
+          "jersey_number": 99,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -1537,19 +1577,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Jordan Cox",
           "roster_status": "retained",
-          "role": "Wicket-Keeper",
-          "jersey_number": null,
+          "role": "Wicketkeeper-batter",
+          "jersey_number": 77,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -1566,19 +1608,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Virat Kohli",
           "roster_status": "retained",
-          "role": "Batsman",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 18,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -1595,19 +1639,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Rajat Patidar",
           "roster_status": "retained",
-          "role": "Batsman",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 19,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -1624,19 +1670,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Tim David",
           "roster_status": "retained",
-          "role": "Batsman",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 8,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -1653,7 +1701,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Devdutt Padikkal",
@@ -1687,14 +1737,14 @@
         {
           "name": "Venkatesh Iyer",
           "roster_status": "retained",
-          "role": "All-Rounder",
-          "jersey_number": null,
+          "role": "Batting all-rounder",
+          "jersey_number": 25,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand bat",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -1711,19 +1761,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Krunal Pandya",
           "roster_status": "retained",
-          "role": "All-Rounder",
-          "jersey_number": null,
+          "role": "Batting all-rounder",
+          "jersey_number": 6,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand bat",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -1740,19 +1792,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Romario Shepherd",
           "roster_status": "retained",
-          "role": "All-Rounder",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 48,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -1769,7 +1823,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Kanishk Chouhan",
@@ -1833,13 +1889,13 @@
           "name": "Josh Hazlewood",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 38,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -1856,7 +1912,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Bhuvneshwar Kumar",
@@ -1891,13 +1949,13 @@
           "name": "Rasikh Salam Dar",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 66,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -1914,19 +1972,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Yash Dayal",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 104,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Left-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -1943,19 +2003,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Suyash Sharma",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 5,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm leg-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -1972,7 +2034,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Jacob Duffy",
@@ -2007,13 +2071,13 @@
           "name": "Nuwan Thushara",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 38,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -2030,19 +2094,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Abhinandan Singh",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 12,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -2059,7 +2125,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Manoj Bhandage",
@@ -2093,14 +2161,14 @@
         {
           "name": "Swapnil Singh",
           "roster_status": "possible",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 24,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -2117,7 +2185,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Suyash Prabhudessai",
@@ -2190,14 +2260,14 @@
         {
           "name": "Nicholas Pooran",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Wicketkeeper-batter",
+          "jersey_number": 29,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -2214,19 +2284,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Kuldeep Yadav",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 23,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm wrist-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -2243,19 +2315,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Mayank Yadav",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 44,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -2272,7 +2346,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Josh Inglis",
@@ -2306,14 +2382,14 @@
         {
           "name": "Abdul Samad",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 1,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -2330,19 +2406,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Ayush Badoni",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batting all-rounder",
+          "jersey_number": 3,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -2359,7 +2437,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Mitchell Marsh",
@@ -2451,14 +2531,14 @@
         {
           "name": "Shahbaz Ahmed",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 47,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -2475,19 +2555,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Akshat Raghuwanshi",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 45,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -2504,19 +2586,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Aiden Markram",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 4,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -2533,19 +2617,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Mohsin Khan",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 47,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand bat",
+            "bowling_style": "Left-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -2562,19 +2648,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Arshin Kulkarni",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 33,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -2591,19 +2679,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Digvesh Rathi",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 74,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -2620,19 +2710,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Prince Yadav",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 25,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -2649,7 +2741,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Akash Singh",
@@ -2683,14 +2777,14 @@
         {
           "name": "Arjun Tendulkar",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 24,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -2707,7 +2801,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Jake Fraser-McGurk",
@@ -2741,14 +2837,14 @@
         {
           "name": "Wanindu Hasaranga",
           "roster_status": "bought",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 49,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm leg-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -2765,7 +2861,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Dian Forrester",
@@ -2799,14 +2897,14 @@
         {
           "name": "Deepak Chahar",
           "roster_status": "bought",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 56,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -2823,7 +2921,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Akash Deep",
@@ -2925,14 +3025,14 @@
         {
           "name": "Rinku Singh",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 35,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -2949,7 +3049,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Sunil Narine",
@@ -3631,14 +3733,14 @@
         {
           "name": "Yashasvi Jaiswal",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 64,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand bat",
+            "bowling_style": "Right-arm leg-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -3655,19 +3757,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Riyan Parag",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 5,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm leg-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -3684,7 +3788,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Ravindra Jadeja",
@@ -3776,14 +3882,14 @@
         {
           "name": "Mohammed Shami",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 11,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -3800,7 +3906,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Ravi Bishnoi",
@@ -4366,14 +4474,14 @@
         {
           "name": "Axar Patel",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 20,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -4390,19 +4498,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Rishabh Pant",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Wicketkeeper",
+          "jersey_number": 17,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand bat",
+            "bowling_style": "Left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -4419,19 +4529,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "KL Rahul",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 1,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -4448,19 +4560,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Tristan Stubbs",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 30,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -4477,7 +4591,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Auqib Nabi",
@@ -4511,14 +4627,14 @@
         {
           "name": "Mukesh Kumar",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 49,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -4535,19 +4651,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Ashutosh Sharma",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batting all-rounder",
+          "jersey_number": 77,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -4564,19 +4682,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "David Miller",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 10,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand bat",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -4593,19 +4713,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Lungi Ngidi",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 22,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -4622,19 +4744,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Kyle Jamieson",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 12,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -4651,19 +4775,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Sameer Rizvi",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 7,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -4680,19 +4806,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Prithvi Shaw",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 100,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -4709,7 +4837,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Madhav Tiwari",
@@ -4743,14 +4873,14 @@
         {
           "name": "Zeeshan Ansari",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 27,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -4767,7 +4897,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Vipraj Nigam",
@@ -4830,13 +4962,13 @@
         {
           "name": "Pathum Nissanka",
           "roster_status": "bought",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 18,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
+            "batting_style": "Right-hand bat",
             "bowling_style": "",
             "height_cm": null
           },
@@ -4854,7 +4986,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Duan Jansen",
@@ -4975,14 +5109,14 @@
         {
           "name": "Jaydev Unadkat",
           "roster_status": "bought",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 7,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Left-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -4999,7 +5133,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Himmat Singh",
@@ -5101,14 +5237,14 @@
         {
           "name": "Shreyas Iyer",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 96,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm leg-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -5125,19 +5261,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Hardik Pandya",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 33,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -5154,7 +5292,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Yuzvendra Chahal",
@@ -5217,14 +5357,14 @@
         {
           "name": "Marco Jansen",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 70,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -5241,7 +5381,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Shashank Singh",
@@ -5391,14 +5533,14 @@
         {
           "name": "Azmatullah Omarzai",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 9,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -5415,7 +5557,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Vijaykumar Vyshak",
@@ -5536,14 +5680,14 @@
         {
           "name": "Xavier Bartlett",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 19,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -5560,7 +5704,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Musheer Khan",
@@ -5836,14 +5982,14 @@
         {
           "name": "Heinrich Klaasen",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Wicketkeeper-batter",
+          "jersey_number": 45,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -5860,19 +6006,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Pat Cummins",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 30,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -5889,19 +6037,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Abhishek Sharma",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 4,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -5918,19 +6068,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Ishan Kishan",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Wicketkeeper-batter",
+          "jersey_number": 23,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -5947,19 +6099,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Nitish Kumar Reddy",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batting all-rounder",
+          "jersey_number": 88,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -5976,7 +6130,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "T Natarajan",
@@ -6068,14 +6224,14 @@
         {
           "name": "Salil Arora",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Wicketkeeper-batter",
+          "jersey_number": 15,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -6092,19 +6248,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Eshan Malinga",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 81,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand bat",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -6121,19 +6279,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Brydon Carse",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 92,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -6150,19 +6310,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Aniket Verma",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 108,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -6179,19 +6341,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Harsh Dubey",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowling all-rounder",
+          "jersey_number": 7,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand bat",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -6208,7 +6372,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "R Smaran",
@@ -6242,14 +6408,14 @@
         {
           "name": "Praful Hinge",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 33,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -6266,19 +6432,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Sakib Hussain",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 18,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -6295,7 +6463,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Shivang Kumar",
@@ -6542,14 +6712,14 @@
         {
           "name": "Rashid Khan",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "All-rounder",
+          "jersey_number": 19,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm leg-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -6566,19 +6736,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Shubman Gill",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 77,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -6595,19 +6767,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Jos Buttler",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Wicketkeeper-batter",
+          "jersey_number": 63,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -6624,19 +6798,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Mohammed Siraj",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 73,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -6653,7 +6829,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Kagiso Rabada",
@@ -6687,14 +6865,14 @@
         {
           "name": "Prasidh Krishna",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 43,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -6711,19 +6889,21 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Sai Sudharsan",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Batter",
+          "jersey_number": 23,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand bat",
+            "bowling_style": "Right-arm leg-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -6740,7 +6920,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Jason Holder",
@@ -6774,14 +6956,14 @@
         {
           "name": "Harshal Patel",
           "roster_status": "retained",
-          "role": "",
-          "jersey_number": null,
+          "role": "Bowler",
+          "jersey_number": 16,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -6798,7 +6980,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Rahul Tewatia",
