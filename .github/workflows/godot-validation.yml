@@ -36,6 +36,9 @@ jobs:
       - name: Validate IPL squad database
         run: "$GODOT_BIN --headless --path . --script res://scripts/validate_squads.gd"
 
+      - name: Check remote player photo URLs
+        run: python3 scripts/check_player_photos.py
+
       - name: Smoke-test main menu startup
         run: "$GODOT_BIN --headless --path . --quit-after 5"
 
