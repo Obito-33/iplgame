@@ -55,7 +55,7 @@ func _build_screen() -> void:
 	top.add_child(spacer)
 
 	var brand := Label.new()
-	brand.text = "JESUS TYSON  •  IPL 2026"
+	brand.text = "JESUS TYSON  •  IPL 2027"
 	brand.add_theme_color_override("font_color", GOLD)
 	brand.add_theme_font_size_override("font_size", 17)
 	top.add_child(brand)
@@ -249,7 +249,7 @@ func _show_jersey_preview() -> void:
 	top.add_child(spacer)
 
 	var brand := Label.new()
-	brand.text = "JESUSTYSON  •  IPL 2026"
+	brand.text = "JESUSTYSON  •  IPL 2027"
 	brand.add_theme_color_override("font_color", GOLD)
 	brand.add_theme_font_size_override("font_size", 17)
 	top.add_child(brand)
