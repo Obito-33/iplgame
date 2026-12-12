@@ -857,13 +857,13 @@
         {
           "name": "Hardik Tamore",
           "roster_status": "bought",
-          "role": "",
+          "role": "Wicketkeeper-Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
+            "nationality": "India",
+            "date_of_birth": "1997-10-20",
+            "batting_style": "Right-handed",
             "bowling_style": "",
             "height_cm": null
           },
@@ -881,7 +881,12 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Cricket board / player profile",
+          "role_source_url": "https://www.bcci.tv/players/ed073131-e982-4cdd-b555-1ece2524e9ec/hardik-tamore/videos",
+          "role_season": 2026,
+          "profile_source": "Cricket board / player profile",
+          "profile_source_url": "https://www.bcci.tv/players/ed073131-e982-4cdd-b555-1ece2524e9ec/hardik-tamore/videos"
         }
       ]
     },
@@ -3987,14 +3992,14 @@
         {
           "name": "Vikalp Tiwari",
           "roster_status": "bought",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "2009-09-24",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -4011,7 +4016,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Cricket board / player profile",
+          "role_source_url": "https://www.bcci.tv/players/635cf3c0-3b0b-4697-88d3-0f06dd7e164c/vikalp-tiwari/stats",
+          "role_season": 2026,
+          "profile_style_source": "https://www.bcci.tv/players/635cf3c0-3b0b-4697-88d3-0f06dd7e164c/vikalp-tiwari/stats",
+          "profile_source": "Cricket board / player profile",
+          "profile_source_url": "https://www.bcci.tv/players/635cf3c0-3b0b-4697-88d3-0f06dd7e164c/vikalp-tiwari/stats"
         },
         {
           "name": "Krish Bhagat",
@@ -4048,14 +4059,14 @@
         {
           "name": "Manvanth Kumar",
           "roster_status": "bought",
-          "role": "",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "2004-01-11",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -4072,7 +4083,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Cricket board / player profile",
+          "role_source_url": "https://www.bcci.tv/players/01712fbe-1d32-45ac-8bb8-d3295506f38b/manvanth-kumar/videos",
+          "role_season": 2026,
+          "profile_style_source": "https://www.bcci.tv/players/01712fbe-1d32-45ac-8bb8-d3295506f38b/manvanth-kumar/videos",
+          "profile_source": "Cricket board / player profile",
+          "profile_source_url": "https://www.bcci.tv/players/01712fbe-1d32-45ac-8bb8-d3295506f38b/manvanth-kumar/videos"
         },
         {
           "name": "Ravi Singh",
@@ -6528,14 +6545,14 @@
         {
           "name": "M Hemanth Reddy",
           "roster_status": "bought",
-          "role": "",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "2002-10-28",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -6552,7 +6569,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Cricket board / player profile",
+          "role_source_url": "https://www.cricbuzz.com/profiles/51501/m-hemanth-reddy",
+          "role_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/51501/m-hemanth-reddy",
+          "profile_source": "Cricket board / player profile",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/51501/m-hemanth-reddy"
         },
         {
           "name": "Prashant Veer",
@@ -8154,14 +8177,14 @@
         {
           "name": "Sineth Jayawardena",
           "roster_status": "bought",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "Sri Lanka",
+            "date_of_birth": "2004-12-25",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -8178,7 +8201,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Cricket board / player profile",
+          "role_source_url": "https://en.wikipedia.org/wiki/Sineth_Jayawardena",
+          "role_season": 2026,
+          "profile_style_source": "https://en.wikipedia.org/wiki/Sineth_Jayawardena",
+          "profile_source": "Cricket board / player profile",
+          "profile_source_url": "https://en.wikipedia.org/wiki/Sineth_Jayawardena"
         },
         {
           "name": "Shamar Springer",
