@@ -2131,7 +2131,7 @@
           "name": "Shahrukh Khan",
           "roster_status": "unconfirmed",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 35,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -2155,7 +2155,7 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "Official IPLT20 player profile image",
           "role_source": "Player profile / cricket board listing",
           "role_source_url": "https://www.cricbuzz.com/profiles/10226/m-shahrukh-khan",
           "role_season": 2026,
@@ -2172,7 +2172,11 @@
           "profile_style_season": 2026,
           "career_stats_source": "Official IPL career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/78688c2f-c599-4d53-a33d-5019d6c48253/shahrukh-khan/stats",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/78688c2f-c599-4d53-a33d-5019d6c48253/shahrukh-khan",
+          "jersey_number_season": 2026,
+          "photo_url": "https://www.iplt20.com/_next/image?q=75&url=%2Fapi%2Fteam-assets%3Fpathname%3Dplayer%252F8903%252F2879%252F27214.png%26brand%3Dipl%26fallback%3Dfallback-player-men&w=1080",
+          "photo_source_url": "https://www.iplt20.com/players/78688c2f-c599-4d53-a33d-5019d6c48253/shahrukh-khan"
         },
         {
           "name": "Yash Dalal",
@@ -4206,7 +4210,7 @@
           "name": "Yash Dhull",
           "roster_status": "unconfirmed",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 22,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -4246,7 +4250,9 @@
           "profile_style_season": 2026,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/0622479d-f1a6-467a-995e-b8e5f8b7cdde/yash-dhull/stats",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/0622479d-f1a6-467a-995e-b8e5f8b7cdde/yash-dhull",
+          "jersey_number_season": 2026
         }
       ]
     },
@@ -5258,7 +5264,7 @@
           "name": "Robin Minz",
           "roster_status": "unconfirmed",
           "role": "Wicketkeeper",
-          "jersey_number": null,
+          "jersey_number": 13,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -5281,7 +5287,7 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "Official IPLT20 player profile image",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
@@ -5298,7 +5304,11 @@
           "profile_style_season": 2026,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/7ab8ba6e-986e-4fd9-b149-fcfc6c816c36/robin-minz/stats",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/7ab8ba6e-986e-4fd9-b149-fcfc6c816c36/robin-minz",
+          "jersey_number_season": 2026,
+          "photo_url": "https://www.iplt20.com/_next/image?q=75&url=%2Fapi%2Fteam-assets%3Fpathname%3Dplayer%252F8903%252F1854%252F84159.png%26brand%3Dipl%26fallback%3Dfallback-player-men&w=1080",
+          "photo_source_url": "https://www.iplt20.com/players/7ab8ba6e-986e-4fd9-b149-fcfc6c816c36/robin-minz"
         }
       ]
     },
@@ -6140,7 +6150,7 @@
           "name": "Deepak Hooda",
           "roster_status": "unconfirmed",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 57,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -6181,7 +6191,9 @@
           "nationality_source_season": 2026,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats?timeline=career",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda",
+          "jersey_number_season": 2026
         },
         {
           "name": "Connor Esterhuizen",
@@ -9310,7 +9322,7 @@
           "name": "Chetan Sakariya",
           "roster_status": "unconfirmed",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 55,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -9351,7 +9363,9 @@
           "profile_style_season": 2026,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/b8bbca97-fd1f-4914-9a27-55171187f061/chetan-sakariya/stats",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/b8bbca97-fd1f-4914-9a27-55171187f061/chetan-sakariya",
+          "jersey_number_season": 2026
         },
         {
           "name": "Abhimanyu Easwaran",
