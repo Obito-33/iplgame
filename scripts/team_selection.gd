@@ -11,10 +11,10 @@ const TEAMS := [
 	{"name": "KOLKATA KNIGHT RIDERS", "short": "KKR", "colors": "PURPLE • GOLD", "accent": Color("#713A91"), "secondary": Color("#E2B84B")},
 	{"name": "LUCKNOW SUPER GIANTS", "short": "LSG", "colors": "BLUE • ORANGE", "accent": Color("#25A9D6"), "secondary": Color("#F07822")},
 	{"name": "MUMBAI INDIANS", "short": "MI", "colors": "BLUE • GOLD", "accent": Color("#1477E8"), "secondary": Color("#F5C542")},
-	{"name": "PUNJAB KINGS", "short": "PBKS", "colors": "RED • SILVER", "accent": Color("#D62839")},
+	{"name": "PUNJAB KINGS", "short": "PBKS", "colors": "RED • SILVER", "accent": Color("#D62839"), "secondary": Color("#D9DDE4")},
 	{"name": "RAJASTHAN ROYALS", "short": "RR", "colors": "PINK • BLUE", "accent": Color("#E65B9A"), "secondary": Color("#2876C7")},
 	{"name": "ROYAL CHALLENGERS BENGALURU", "short": "RCB", "colors": "RED • GOLD", "accent": Color("#C62836"), "secondary": Color("#D9A441")},
-	{"name": "SUNRISERS HYDERABAD", "short": "SRH", "colors": "ORANGE • BLACK", "accent": Color("#F07822")}
+	{"name": "SUNRISERS HYDERABAD", "short": "SRH", "colors": "ORANGE • BLACK", "accent": Color("#F07822"), "secondary": Color("#17191F")}
 ]
 
 var selected_team := "MUMBAI INDIANS"
