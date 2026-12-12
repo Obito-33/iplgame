@@ -3133,18 +3133,18 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "1997-12-06",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium pace",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
+            "matches": 11,
+            "runs": 126,
+            "wickets": 0,
+            "batting_average": 12.6,
+            "strike_rate": 118.87,
             "economy": null
           },
           "ratings": {
@@ -3159,7 +3159,18 @@
           "role_season": 2026,
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/44441e98-db2c-4590-aae0-aaa966799e4b/suyash-prabhudessai/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "Official IPLT20 player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/44441e98-db2c-4590-aae0-aaa966799e4b/suyash-prabhudessai/stats",
+          "nationality_source_season": 2026,
+          "profile_style_source": "https://www.iplt20.com/players/44441e98-db2c-4590-aae0-aaa966799e4b/suyash-prabhudessai/stats",
+          "profile_style_season": 2026,
+          "career_stats_source": "Official IPLT20 career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/44441e98-db2c-4590-aae0-aaa966799e4b/suyash-prabhudessai/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Akash Madhwal",
@@ -4176,18 +4187,18 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "2002-11-11",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
+            "matches": 4,
+            "runs": 16,
+            "wickets": 0,
+            "batting_average": 5.33,
+            "strike_rate": 69.57,
             "economy": null
           },
           "ratings": {
@@ -4200,10 +4211,20 @@
           "role_source": "Player profile / franchise squad listing",
           "role_source_url": "https://www.cricbuzz.com/profiles/22556/yash-dhull",
           "role_season": 2026,
-          "profile_style_source": "https://www.cricbuzz.com/profiles/22556/yash-dhull",
+          "profile_style_source": "https://www.iplt20.com/players/0622479d-f1a6-467a-995e-b8e5f8b7cdde/yash-dhull/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/0622479d-f1a6-467a-995e-b8e5f8b7cdde/yash-dhull/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "Official IPLT20 player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/0622479d-f1a6-467a-995e-b8e5f8b7cdde/yash-dhull/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "Official IPLT20 career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/0622479d-f1a6-467a-995e-b8e5f8b7cdde/yash-dhull/stats",
+          "career_stats_season": 2026
         }
       ]
     },
@@ -5205,16 +5226,16 @@
             "nationality": "India",
             "date_of_birth": "2002-09-13",
             "batting_style": "Left-handed",
-            "bowling_style": "Left-arm orthodox",
+            "bowling_style": "Left-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 4,
+            "runs": 12,
+            "wickets": 0,
+            "batting_average": 4,
+            "strike_rate": 63.16,
+            "economy": 0
           },
           "ratings": {
             "batting": null,
@@ -5229,14 +5250,17 @@
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
           "roster_status_season": 2027,
-          "profile_source": "CREX player profile",
-          "profile_source_url": "https://crex.com/player/robin-minz-D9S",
+          "profile_source": "Official IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/7ab8ba6e-986e-4fd9-b149-fcfc6c816c36/robin-minz/stats",
           "profile_source_season": 2026,
-          "nationality_source": "CREX player profile",
-          "nationality_source_url": "https://crex.com/player/robin-minz-D9S",
+          "nationality_source": "Official IPLT20 player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/7ab8ba6e-986e-4fd9-b149-fcfc6c816c36/robin-minz/stats",
           "nationality_source_season": 2026,
-          "profile_style_source": "https://crex.com/player/robin-minz-D9S",
-          "profile_style_season": 2026
+          "profile_style_source": "https://www.iplt20.com/players/7ab8ba6e-986e-4fd9-b149-fcfc6c816c36/robin-minz/stats",
+          "profile_style_season": 2026,
+          "career_stats_source": "Official IPLT20 career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/7ab8ba6e-986e-4fd9-b149-fcfc6c816c36/robin-minz/stats",
+          "career_stats_season": 2026
         }
       ]
     },
@@ -6200,17 +6224,18 @@
           "profile": {
             "nationality": "Sri Lanka",
             "date_of_birth": "2002-12-18",
-            "batting_style": "Right-Handed",
-            "bowling_style": "Right-Arm Fast",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
             "matches": 33,
-            "runs": null,
+            "runs": 0,
             "wickets": 47,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": 8.66
+            "batting_average": 0,
+            "strike_rate": 0,
+            "economy": 8.66,
+            "bowling_average": 21.81
           },
           "ratings": {
             "batting": null,
@@ -6230,14 +6255,14 @@
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
           "roster_status_season": 2027,
-          "profile_source": "IPLT20 official player profile",
+          "profile_source": "Official IPLT20 player profile",
           "profile_source_url": "https://www.iplt20.com/players/c8d06511-d621-4e7a-82a6-e8fc0e546d05/matheesha-pathirana/stats",
           "profile_source_season": 2026,
-          "nationality_source": "IPLT20 official player profile",
+          "nationality_source": "Official IPLT20 player profile",
           "nationality_source_url": "https://www.iplt20.com/players/c8d06511-d621-4e7a-82a6-e8fc0e546d05/matheesha-pathirana/stats",
           "nationality_source_season": 2026,
           "profile_style_season": 2026,
-          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/c8d06511-d621-4e7a-82a6-e8fc0e546d05/matheesha-pathirana/stats",
           "career_stats_season": 2026
         },
@@ -8171,10 +8196,10 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "Afghanistan",
+            "date_of_birth": "2006-03-20",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -8199,7 +8224,15 @@
           "photo_source_url": "https://www.ipl.com/",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/dbdecfdc-6207-42c0-a89d-1f043038ff71/am-ghazanfar",
+          "profile_source_season": 2026,
+          "nationality_source": "Official IPLT20 player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/dbdecfdc-6207-42c0-a89d-1f043038ff71/am-ghazanfar",
+          "nationality_source_season": 2026,
+          "profile_style_source": "https://www.iplt20.com/players/dbdecfdc-6207-42c0-a89d-1f043038ff71/am-ghazanfar",
+          "profile_style_season": 2026
         },
         {
           "name": "Khilan Patel",
