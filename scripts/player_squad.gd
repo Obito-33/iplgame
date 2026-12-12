@@ -24,6 +24,7 @@ func _ready() -> void:
 	confirmed_players_by_team = get_tree().root.get_meta("confirmed_players_by_team", {})
 	_build_screen()
 	_refresh_players()
+	_refresh_confirm_button()
 
 func _load_team() -> void:
 	var selected_short := str(get_tree().root.get_meta("selected_team_short", "MI"))
