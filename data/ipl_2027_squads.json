@@ -7218,7 +7218,7 @@
           "name": "Shai Hope",
           "roster_status": "unconfirmed",
           "role": "Wicketkeeper",
-          "jersey_number": null,
+          "jersey_number": 4,
           "photo": "",
           "profile": {
             "nationality": "West Indies",
@@ -7258,7 +7258,9 @@
           "profile_style_season": 2024,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/e072bc48-cc5a-40e2-8add-cf08c2a1d026/shai-hope/stats",
-          "career_stats_season": 2024
+          "career_stats_season": 2024,
+          "jersey_number_source": "https://www.iplt20.com/players/e072bc48-cc5a-40e2-8add-cf08c2a1d026/shai-hope",
+          "jersey_number_season": 2026
         },
         {
           "name": "Tushar Deshpande",
@@ -7287,12 +7289,12 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "Official IPLT20 player profile image",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "jersey_number_source": "https://www.iplt20.com/players/d038687d-1087-4f5d-947a-60c07442830e/tushar-deshpande",
           "profile_style_source": "https://www.iplt20.com/players/d038687d-1087-4f5d-947a-60c07442830e/tushar-deshpande/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
@@ -7306,13 +7308,15 @@
           "profile_style_season": 2026,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/d038687d-1087-4f5d-947a-60c07442830e/tushar-deshpande/stats",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "photo_url": "https://www.iplt20.com/_next/image?q=75&url=%2Fapi%2Fteam-assets%3Fpathname%3Dplayer%252F8903%252F1153%252F15271.png%26brand%3Dipl%26fallback%3Dfallback-player-men&w=1080",
+          "photo_source_url": "https://www.iplt20.com/players/d038687d-1087-4f5d-947a-60c07442830e/tushar-deshpande"
         },
         {
           "name": "Jaydev Unadkat",
           "roster_status": "unconfirmed",
           "role": "Bowler",
-          "jersey_number": 7,
+          "jersey_number": 91,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -7335,9 +7339,9 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "Official IPLT20 player profile image",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "jersey_number_source": "https://www.iplt20.com/players/48aa5dc3-9990-4f47-bd84-bd6902667da2/jaydev-unadkat",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
@@ -7354,7 +7358,9 @@
           "profile_style_season": 2026,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/48aa5dc3-9990-4f47-bd84-bd6902667da2/jaydev-unadkat/stats",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "photo_url": "https://www.iplt20.com/_next/image?q=75&url=%2Fapi%2Fteam-assets%3Fpathname%3Dplayer%252F8903%252F1558%252F44044.png%26brand%3Dipl%26fallback%3Dfallback-player-men&w=1080",
+          "photo_source_url": "https://www.iplt20.com/players/48aa5dc3-9990-4f47-bd84-bd6902667da2/jaydev-unadkat"
         },
         {
           "name": "Himmat Singh",
