@@ -97,7 +97,8 @@ func _validate_database() -> void:
 			if not role.is_empty():
 				role_count += 1
 			if number != null:
-				if typeof(number) != TYPE_INT or number < 0 or number > 999:
+				var numeric_number := float(number)
+				if typeof(number) not in [TYPE_INT, TYPE_FLOAT] or not is_equal_approx(numeric_number, round(numeric_number)) or numeric_number < 0.0 or numeric_number > 999.0:
 					push_error("Invalid jersey number for " + player_name)
 					errors += 1
 				else:
