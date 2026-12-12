@@ -1,0 +1,40 @@
+name: Godot 4.8 project validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install runtime libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y unzip libx11-6 libxcursor1 libxinerama1 libxrandr2 libxi6 libasound2t64
+
+      - name: Download Godot 4.8 stable
+        run: |
+          curl -L --fail --retry 3 \
+            https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip \
+            -o /tmp/godot.zip
+          mkdir -p /tmp/godot
+          unzip -q /tmp/godot.zip -d /tmp/godot
+          chmod +x /tmp/godot/Godot_v4.8-stable_linux.x86_64
+          echo "GODOT_BIN=/tmp/godot/Godot_v4.8-stable_linux.x86_64" >> "$GITHUB_ENV"
+
+      - name: Import project and parse all GDScript
+        run: "$GODOT_BIN --headless --editor --path . --quit"
+
+      - name: Validate IPL squad database
+        run: "$GODOT_BIN --headless --path . --script res://scripts/validate_squads.gd"
+
+      - name: Smoke-test main menu startup
+        run: "$GODOT_BIN --headless --path . --quit-after 5"
