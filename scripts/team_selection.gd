@@ -23,7 +23,11 @@ var team_buttons: Array[Button] = []
 
 func _ready() -> void:
 	selected_team = str(get_tree().root.get_meta("selected_team_name", "MUMBAI INDIANS"))
+	var return_to_jersey := bool(get_tree().root.get_meta("return_to_jersey", false))
 	_build_screen()
+	if return_to_jersey:
+		get_tree().root.set_meta("return_to_jersey", false)
+		call_deferred("_show_jersey_preview")
 
 func _build_screen() -> void:
 	var bg := ColorRect.new()
@@ -195,6 +199,7 @@ func _team_card(team: Dictionary) -> Button:
 
 func _select_team(team_name: String) -> void:
 	selected_team = team_name
+	get_tree().root.remove_meta("selected_player")
 	_refresh_selection()
 
 func _refresh_selection() -> void:
@@ -273,8 +278,10 @@ func _show_jersey_preview() -> void:
 	previews.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	previews.add_theme_constant_override("separation", 34)
 	root.add_child(previews)
+	var chosen_player: Dictionary = get_tree().root.get_meta("selected_player", {})
+	var back_name := str(chosen_player.get("name", "PLAYER NAME"))
 	previews.add_child(_jersey_card("FRONT VIEW", team["short"], "JESUSTYSON", primary, secondary, false))
-	previews.add_child(_jersey_card("BACK VIEW", team["short"], "PLAYER NAME", primary, secondary, true))
+	previews.add_child(_jersey_card("BACK VIEW", team["short"], back_name, primary, secondary, true))
 
 	var note := Label.new()
 	note.text = "PLAYER NAME & JERSEY NUMBER WILL UPDATE AFTER PLAYER SELECTION"
@@ -344,7 +351,7 @@ func _jersey_card(view_title: String, team_short: String, chest_text: String, pr
 	details.add_child(short_label)
 
 	var name_label := Label.new()
-	name_label.text = chest_text if not is_back else "PLAYER NAME"
+	name_label.text = chest_text
 	name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	name_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	name_label.add_theme_color_override("font_color", Color.WHITE)
@@ -353,7 +360,9 @@ func _jersey_card(view_title: String, team_short: String, chest_text: String, pr
 
 	if is_back:
 		var number := Label.new()
-		number.text = "00"
+		var selected_player: Dictionary = get_tree().root.get_meta("selected_player", {})
+		var selected_number = selected_player.get("jersey_number", null)
+		number.text = str(selected_number) if selected_number != null else "--"
 		number.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		number.add_theme_color_override("font_color", secondary)
 		number.add_theme_font_size_override("font_size", 58)
