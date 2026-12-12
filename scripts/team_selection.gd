@@ -22,6 +22,7 @@ var status_label: Label
 var team_buttons: Array[Button] = []
 
 func _ready() -> void:
+	selected_team = str(get_tree().root.get_meta("selected_team_name", "MUMBAI INDIANS"))
 	_build_screen()
 
 func _build_screen() -> void:
@@ -287,9 +288,7 @@ func _show_jersey_preview() -> void:
 	next_button.text = "CONTINUE TO PLAYER SQUAD  →"
 	next_button.custom_minimum_size = Vector2(300, 48)
 	next_button.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
-	next_button.pressed.connect(func():
-		note.text = "PLAYER SQUAD SCREEN IS THE NEXT DEVELOPMENT STEP"
-	)
+	next_button.pressed.connect(_open_player_squad)
 	root.add_child(next_button)
 
 func _jersey_card(view_title: String, team_short: String, chest_text: String, primary: Color, secondary: Color, is_back: bool) -> Control:
@@ -366,3 +365,11 @@ func _jersey_card(view_title: String, team_short: String, chest_text: String, pr
 		details.add_child(stripe)
 
 	return column
+
+func _open_player_squad() -> void:
+	for item in TEAMS:
+		if item["name"] == selected_team:
+			get_tree().root.set_meta("selected_team_short", item["short"])
+			get_tree().root.set_meta("selected_team_name", selected_team)
+			break
+	get_tree().change_scene_to_file("res://scenes/player_squad.tscn")
