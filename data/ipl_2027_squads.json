@@ -38,12 +38,14 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "photo_url": "https://img.ipl.com/upload/20251104/50db6df08624409d93a30f346bb76523.jpg"
         },
         {
           "name": "Arshdeep Singh",
@@ -106,12 +108,14 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "photo_url": "https://img.ipl.com/upload/20241017/f2e89afde8aedc9537d3f392000a9eba.png"
         },
         {
           "name": "Rohit Sharma",
@@ -140,12 +144,14 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "photo_url": "https://img.ipl.com/upload/20260813/0eb65a50eae9f9772b7c11e7aab0f0f6.png"
         },
         {
           "name": "Tilak Varma",
@@ -174,12 +180,14 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "photo_url": "https://img.ipl.com/upload/20260806/2d63dae755f1f192b2e6f25e054580dd.png"
         },
         {
           "name": "Naman Dhir",
@@ -208,12 +216,14 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "photo_url": "https://img.ipl.com/upload/20251104/d3f212cf274d37b66bbf965efefb9a3f.jpg"
         },
         {
           "name": "Will Jacks",
@@ -5697,7 +5707,7 @@
         {
           "name": "Hardik Pandya",
           "roster_status": "retained",
-          "role": "All-rounder",
+          "role": "Allrounder",
           "jersey_number": 33,
           "photo": "",
           "profile": {
@@ -5721,12 +5731,14 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "photo_url": "https://img.ipl.com/upload/20251220/4b705f255e22cbe6b47beb8b613296dd.jpg"
         },
         {
           "name": "Yuzvendra Chahal",
