@@ -1888,19 +1888,19 @@
           "jersey_number": 61,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "England",
+            "date_of_birth": "1996-08-28",
             "batting_style": "Right-hand bat",
             "bowling_style": "Right-Arm Medium",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 40,
+            "runs": 1258,
+            "wickets": 0,
+            "batting_average": 34,
+            "strike_rate": 174.48,
+            "economy": 0
           },
           "ratings": {
             "batting": null,
@@ -1916,7 +1916,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/b02f1a78acdc6de273794c9ae1957ea0.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/efe7c777-fac5-494b-ae47-f4f9dbed3e16/phil-salt/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/efe7c777-fac5-494b-ae47-f4f9dbed3e16/phil-salt/stats"
         },
         {
           "name": "Jitesh Sharma",
@@ -1925,19 +1929,19 @@
           "jersey_number": 99,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1993-10-22",
             "batting_style": "Right Handed Bat",
             "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 71,
+            "runs": 1107,
+            "wickets": 0,
+            "batting_average": 23.06,
+            "strike_rate": 153.11,
+            "economy": 0
           },
           "ratings": {
             "batting": null,
@@ -1953,7 +1957,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251104/940d1a1998229384d7423d8f67f1c60d.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/a2a6b85c-f29c-46e3-9c0d-2e52fd8216b5/jitesh-sharma/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/a2a6b85c-f29c-46e3-9c0d-2e52fd8216b5/jitesh-sharma/stats"
         },
         {
           "name": "Jordan Cox",
@@ -2077,19 +2085,19 @@
           "jersey_number": 8,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "Australia",
+            "date_of_birth": "1996-03-16",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 66,
+            "runs": 1151,
+            "wickets": 0,
+            "batting_average": 32.89,
+            "strike_rate": 177.08,
+            "economy": 18
           },
           "ratings": {
             "batting": null,
@@ -2105,7 +2113,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260127/eee193650deda8014c6101969b1f8fed.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/975975b3-d61c-4772-8271-a50be4e607d9/tim-david/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/975975b3-d61c-4772-8271-a50be4e607d9/tim-david/stats"
         },
         {
           "name": "Devdutt Padikkal",
@@ -2188,19 +2200,19 @@
           "jersey_number": 6,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1991-03-24",
             "batting_style": "Left Handed Bat",
             "bowling_style": "Slow Left arm Orthodox",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 158,
+            "runs": 1982,
+            "wickets": 107,
+            "batting_average": 23.32,
+            "strike_rate": 133.83,
+            "economy": 7.57
           },
           "ratings": {
             "batting": null,
@@ -2216,7 +2228,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251104/9de7c1fa84cbbb7d7aae649dce1fca06.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/d7c0cca0-4505-4479-911b-6d5f91e016ce/krunal-pandya/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/d7c0cca0-4505-4479-911b-6d5f91e016ce/krunal-pandya/stats"
         },
         {
           "name": "Romario Shepherd",
@@ -3656,19 +3672,19 @@
           "jersey_number": 42,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "Australia",
+            "date_of_birth": "1999-06-03",
             "batting_style": "Right-hand bat",
             "bowling_style": "Right arm Fast medium",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 43,
+            "runs": 1029,
+            "wickets": 23,
+            "batting_average": 38.11,
+            "strike_rate": 151.1,
+            "economy": 9.44
           },
           "ratings": {
             "batting": null,
@@ -3684,7 +3700,11 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/d84722a9-7fee-4a25-a1f1-dbece7410e3a/cameron-green/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/d84722a9-7fee-4a25-a1f1-dbece7410e3a/cameron-green/stats"
         },
         {
           "name": "Rinku Singh",
@@ -3693,19 +3713,19 @@
           "jersey_number": 35,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1997-10-12",
             "batting_style": "Left-Handed",
             "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 73,
+            "runs": 1394,
+            "wickets": 0,
+            "batting_average": 34,
+            "strike_rate": 145.97,
+            "economy": 0
           },
           "ratings": {
             "batting": null,
@@ -3721,7 +3741,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20241016/c190c535c9f93ab07287e2206ad4980d.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/802555af-5e93-448e-b2e8-1d56b712b874/rinku-singh/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/802555af-5e93-448e-b2e8-1d56b712b874/rinku-singh/stats"
         },
         {
           "name": "Sunil Narine",
@@ -3730,19 +3754,19 @@
           "jersey_number": 74,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "West Indies",
+            "date_of_birth": "1988-05-26",
             "batting_style": "Left-handed",
             "bowling_style": "Right-arm offbreak",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 202,
+            "runs": 1820,
+            "wickets": 207,
+            "batting_average": 17.5,
+            "strike_rate": 165.3,
+            "economy": 6.79
           },
           "ratings": {
             "batting": null,
@@ -3758,7 +3782,11 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/45c7b444-b5d8-433d-9aaa-9338694a46fa/sunil-narine/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/45c7b444-b5d8-433d-9aaa-9338694a46fa/sunil-narine/stats"
         },
         {
           "name": "Varun Chakravarthy",
@@ -3767,19 +3795,19 @@
           "jersey_number": 29,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1991-08-29",
             "batting_style": "Right Handed Bat",
             "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 95,
+            "runs": 31,
+            "wickets": 111,
+            "batting_average": 5.17,
+            "strike_rate": 58.49,
+            "economy": 7.72
           },
           "ratings": {
             "batting": null,
@@ -3795,7 +3823,11 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/089308be-b88e-487b-a1bc-dbc5b0ffdedd/varun-chakravarthy/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/089308be-b88e-487b-a1bc-dbc5b0ffdedd/varun-chakravarthy/stats"
         },
         {
           "name": "Harshit Rana",
