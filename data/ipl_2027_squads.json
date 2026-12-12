@@ -9453,9 +9453,9 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
+            "matches": 0,
+            "runs": 0,
+            "wickets": 0,
             "batting_average": null,
             "strike_rate": null,
             "economy": null
@@ -9480,7 +9480,10 @@
           "nationality_source": "Official player profile",
           "nationality_source_url": "https://www.cricbuzz.com/profiles/9716/abhimanyu-easwaran",
           "nationality_source_season": 2026,
-          "profile_style_season": 2026
+          "profile_style_season": 2026,
+          "career_stats_source": "Official IPL 2026 auction list (no prior IPL appearance recorded)",
+          "career_stats_source_url": "https://documents.iplt20.com/bcci/documents/1765197869375_TATA-IPL-2026-Auction-List-8.12.25.pdf",
+          "career_stats_season": 2026
         },
         {
           "name": "Dhruv Shorey",
