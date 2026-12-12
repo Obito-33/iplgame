@@ -259,7 +259,7 @@
           "jersey_number": 85,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "England",
             "date_of_birth": "",
             "batting_style": "Right-hand bat",
             "bowling_style": "Right-arm off-break",
@@ -288,7 +288,10 @@
           "photo_url": "https://img.ipl.com/upload/20251202/db672cce485c22856b22ed5f11dd947e.jpg",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
+          "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
+          "nationality_source_season": 2026
         },
         {
           "name": "Sherfane Rutherford",
@@ -297,7 +300,7 @@
           "jersey_number": 50,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "West Indies",
             "date_of_birth": "",
             "batting_style": "Left-handed",
             "bowling_style": "Right-arm medium-fast",
@@ -326,7 +329,10 @@
           "photo_url": "https://img.ipl.com/upload/20241016/028c9be84d0e54d6f256af75059f0860.png",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
+          "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
+          "nationality_source_season": 2026
         },
         {
           "name": "Shardul Thakur",
@@ -335,7 +341,7 @@
           "jersey_number": 54,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "India",
             "date_of_birth": "",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm medium",
@@ -364,7 +370,10 @@
           "photo_url": "https://img.ipl.com/upload/20260720/7cee945a63f208ff92115d26b53185a4.png",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
+          "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
+          "nationality_source_season": 2026
         },
         {
           "name": "Mitchell Santner",
@@ -373,7 +382,7 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "New Zealand",
             "date_of_birth": "",
             "batting_style": "Left-handed",
             "bowling_style": "Left-arm orthodox spin",
@@ -400,7 +409,10 @@
           "photo_url": "https://img.ipl.com/upload/20251104/37090e80ccf40b6ea3d7f9218434c6d9.jpg",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
+          "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
+          "nationality_source_season": 2026
         },
         {
           "name": "Ryan Rickelton",
@@ -409,7 +421,7 @@
           "jersey_number": 44,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "South Africa",
             "date_of_birth": "",
             "batting_style": "Left-handed",
             "bowling_style": "Slow left-arm orthodox",
@@ -438,7 +450,10 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
+          "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
+          "nationality_source_season": 2026
         },
         {
           "name": "Quinton de Kock",
@@ -447,7 +462,7 @@
           "jersey_number": 12,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "South Africa",
             "date_of_birth": "",
             "batting_style": "Left-handed",
             "bowling_style": "Left-arm orthodox",
@@ -476,7 +491,10 @@
           "photo_url": "https://img.ipl.com/upload/20251219/d87d9be58058ce9c9d3fd8c3f0409cae.jpg",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
+          "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
+          "nationality_source_season": 2026
         },
         {
           "name": "Corbin Bosch",
@@ -485,7 +503,7 @@
           "jersey_number": 37,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "South Africa",
             "date_of_birth": "",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm fast-medium",
@@ -514,7 +532,10 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
+          "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
+          "nationality_source_season": 2026
         },
         {
           "name": "Raj Bawa",
@@ -523,7 +544,7 @@
           "jersey_number": 12,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "India",
             "date_of_birth": "",
             "batting_style": "Left-handed",
             "bowling_style": "Right-arm fast-medium",
@@ -552,7 +573,10 @@
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
+          "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
+          "nationality_source_season": 2026
         },
         {
           "name": "Ashwani Kumar",
@@ -561,7 +585,7 @@
           "jersey_number": 85,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "India",
             "date_of_birth": "",
             "batting_style": "Left-handed",
             "bowling_style": "Left-arm medium-fast",
@@ -590,7 +614,10 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
+          "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
+          "nationality_source_season": 2026
         },
         {
           "name": "Raghu Sharma",
@@ -599,7 +626,7 @@
           "jersey_number": 23,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "India",
             "date_of_birth": "",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm leg-break",
@@ -628,7 +655,10 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
+          "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
+          "nationality_source_season": 2026
         },
         {
           "name": "Daryl Mitchell",
