@@ -2380,7 +2380,7 @@
         {
           "name": "Manoj Bhandage",
           "roster_status": "possible",
-          "role": "",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
@@ -2404,7 +2404,10 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / franchise squad listing",
+          "role_source_url": "https://uat.royalchallengers.com/rcb-squad-men",
+          "role_season": 2026
         },
         {
           "name": "Swapnil Singh",
@@ -2443,7 +2446,7 @@
         {
           "name": "Suyash Prabhudessai",
           "roster_status": "possible",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
@@ -2467,7 +2470,10 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / franchise squad listing",
+          "role_source_url": "https://uat.royalchallengers.com/rcb-squad-men",
+          "role_season": 2026
         },
         {
           "name": "Akash Madhwal",
@@ -2777,13 +2783,13 @@
         {
           "name": "Sam Curran",
           "roster_status": "retained",
-          "role": "",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
+            "batting_style": "Left-handed",
             "bowling_style": "",
             "height_cm": null
           },
@@ -2801,7 +2807,10 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / franchise squad listing",
+          "role_source_url": "https://www.ecb.co.uk/england/men/players/2939/sam-curran",
+          "role_season": 2026
         },
         {
           "name": "Shahbaz Ahmed",
@@ -3107,14 +3116,14 @@
         {
           "name": "Jake Fraser-McGurk",
           "roster_status": "bought",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Leg-break googly",
             "height_cm": null
           },
           "career_stats": {
@@ -3131,7 +3140,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / franchise squad listing",
+          "role_source_url": "https://www.icc-cricket.com/rankings/70746/jake-fraser-mcgurk",
+          "role_season": 2026,
+          "profile_style_source": "https://www.icc-cricket.com/rankings/70746/jake-fraser-mcgurk"
         },
         {
           "name": "Wanindu Hasaranga",
@@ -3238,7 +3251,7 @@
         {
           "name": "Akash Deep",
           "roster_status": "bought",
-          "role": "",
+          "role": "Bowler",
           "jersey_number": null,
           "photo": "",
           "profile": {
@@ -3262,19 +3275,22 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / franchise squad listing",
+          "role_source_url": "https://uat.royalchallengers.com/rcb-squad-men",
+          "role_season": 2026
         },
         {
           "name": "Yash Dhull",
           "roster_status": "bought",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -3291,7 +3307,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / franchise squad listing",
+          "role_source_url": "https://www.cricbuzz.com/profiles/22556/yash-dhull",
+          "role_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/22556/yash-dhull"
         }
       ]
     },
@@ -3436,14 +3456,14 @@
         {
           "name": "Harshit Rana",
           "roster_status": "retained",
-          "role": "",
+          "role": "Bowler",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -3460,7 +3480,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / franchise squad listing",
+          "role_source_url": "https://www.bcci.tv/players/4dd4528d-7a7a-47f8-8d47-b48169eccf3f/harshit-rana",
+          "role_season": 2026,
+          "profile_style_source": "https://www.bcci.tv/players/4dd4528d-7a7a-47f8-8d47-b48169eccf3f/harshit-rana"
         },
         {
           "name": "Ramandeep Singh",
@@ -5471,14 +5495,14 @@
         {
           "name": "Duan Jansen",
           "roster_status": "bought",
-          "role": "",
+          "role": "Bowler",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Left-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -5495,7 +5519,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / franchise squad listing",
+          "role_source_url": "https://www.windiescricket.com/players/duan-jansen-17916/",
+          "role_season": 2026,
+          "profile_style_source": "https://www.windiescricket.com/players/duan-jansen-17916/"
         },
         {
           "name": "Kusal Mendis",
@@ -6288,14 +6316,14 @@
         {
           "name": "Harnoor Singh",
           "roster_status": "retained",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -6312,7 +6340,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / franchise squad listing",
+          "role_source_url": "https://www.icc-cricket.com/rankings/89196/harnoor-singh",
+          "role_season": 2026,
+          "profile_style_source": "https://www.icc-cricket.com/rankings/89196/harnoor-singh"
         },
         {
           "name": "Suryansh Shedge",
@@ -7176,14 +7208,14 @@
         {
           "name": "Chetan Sakariya",
           "roster_status": "possible",
-          "role": "",
+          "role": "Bowler",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -7200,7 +7232,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / franchise squad listing",
+          "role_source_url": "https://www.delhicapitals.in/players/68173-chetan-sakariya-profile",
+          "role_season": 2026,
+          "profile_style_source": "https://www.delhicapitals.in/players/68173-chetan-sakariya-profile"
         },
         {
           "name": "Abhimanyu Easwaran",
