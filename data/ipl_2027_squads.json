@@ -25,12 +25,12 @@
             "height_cm": 178
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 158,
+            "runs": 75,
+            "wickets": 187,
+            "batting_average": 9.38,
+            "strike_rate": 87.21,
+            "economy": 7.35
           },
           "ratings": {
             "batting": null,
@@ -46,8 +46,10 @@
           "role_season": 2026,
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "photo_url": "https://img.ipl.com/upload/20251104/50db6df08624409d93a30f346bb76523.jpg",
-          "profile_source": "IPL.com player profile",
-          "profile_source_url": "https://www.ipl.com/player/jasprit-bumrah"
+          "profile_source": "Official / specialist player profile",
+          "profile_source_url": "https://www.ipl.com/player/jasprit-bumrah",
+          "career_stats_source": "IPL career statistics",
+          "career_stats_source_url": "https://www.ipl.com/player/jasprit-bumrah"
         },
         {
           "name": "Arshdeep Singh",
@@ -100,12 +102,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 179,
+            "runs": 4581,
+            "wickets": 0,
+            "batting_average": 33.68,
+            "strike_rate": 148.59,
+            "economy": 8
           },
           "ratings": {
             "batting": null,
@@ -121,8 +123,10 @@
           "role_season": 2026,
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "photo_url": "https://img.ipl.com/upload/20241017/f2e89afde8aedc9537d3f392000a9eba.png",
-          "profile_source": "IPL.com player profile",
-          "profile_source_url": "https://www.ipl.com/player/suryakumar-yadav"
+          "profile_source": "Official / specialist player profile",
+          "profile_source_url": "https://www.iplt20.com/players/43655c81-eccb-4b7b-9f30-93d3ec933619/suryakumar-yadav/stats",
+          "career_stats_source": "IPL career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/43655c81-eccb-4b7b-9f30-93d3ec933619/suryakumar-yadav/stats"
         },
         {
           "name": "Rohit Sharma",
@@ -138,12 +142,12 @@
             "height_cm": 178
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 281,
+            "runs": 7329,
+            "wickets": 15,
+            "batting_average": 29.91,
+            "strike_rate": 132.92,
+            "economy": 8.02
           },
           "ratings": {
             "batting": null,
@@ -159,8 +163,10 @@
           "role_season": 2026,
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "photo_url": "https://img.ipl.com/upload/20260813/0eb65a50eae9f9772b7c11e7aab0f0f6.png",
-          "profile_source": "IPL.com player profile",
-          "profile_source_url": "https://www.ipl.com/player/rohit-sharma"
+          "profile_source": "Official / specialist player profile",
+          "profile_source_url": "https://www.iplt20.com/players/b78c195f-b149-4136-9803-24209696c4c3/rohit-sharma/stats",
+          "career_stats_source": "IPL career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/b78c195f-b149-4136-9803-24209696c4c3/rohit-sharma/stats"
         },
         {
           "name": "Tilak Varma",
@@ -933,19 +939,19 @@
           "jersey_number": 31,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1997-01-31",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 85,
+            "runs": 2839,
+            "wickets": 0,
+            "batting_average": 38.36,
+            "strike_rate": 135.64,
+            "economy": 0
           },
           "ratings": {
             "batting": null,
@@ -961,7 +967,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/2e711bdfc9f372595f3081c9f2255d5a.jpg",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "career_stats_source": "IPL career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/8896ead7-bac4-452d-bad8-251abc420267/ruturaj-gaikwad/stats",
+          "profile_source": "Official / specialist player profile",
+          "profile_source_url": "https://www.iplt20.com/players/8896ead7-bac4-452d-bad8-251abc420267/ruturaj-gaikwad/stats"
         },
         {
           "name": "Sanju Samson",
@@ -1955,19 +1965,19 @@
           "jersey_number": 18,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1988-11-05",
             "batting_style": "Right-hand bat",
             "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 283,
+            "runs": 9336,
+            "wickets": 4,
+            "batting_average": 40.42,
+            "strike_rate": 134.8,
+            "economy": 8.8
           },
           "ratings": {
             "batting": null,
@@ -1983,7 +1993,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251222/6a637ab1b55193691878e82292833298.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "career_stats_source": "IPL career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/3c2267a5-45fa-4fac-8a29-9b78947f5f6c/virat-kohli/stats",
+          "profile_source": "Official / specialist player profile",
+          "profile_source_url": "https://www.iplt20.com/players/3c2267a5-45fa-4fac-8a29-9b78947f5f6c/virat-kohli/stats"
         },
         {
           "name": "Rajat Patidar",
@@ -5402,19 +5416,19 @@
           "jersey_number": 20,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1994-01-20",
             "batting_style": "Left-Handed",
             "bowling_style": "Left-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 177,
+            "runs": 2089,
+            "wickets": 139,
+            "batting_average": 21.76,
+            "strike_rate": 134.2,
+            "economy": 7.43
           },
           "ratings": {
             "batting": null,
@@ -5427,7 +5441,11 @@
           "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
           "photo_url": "https://img.ipl.com/upload/20251220/c2f53ae723cdb614237e9b44f2f3847f.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "career_stats_source": "IPL career statistics",
+          "career_stats_source_url": "https://iplhalloffame.com/player/axar-patel/",
+          "profile_source": "Official / specialist player profile",
+          "profile_source_url": "https://iplhalloffame.com/player/axar-patel/"
         },
         {
           "name": "Rishabh Pant",
@@ -5470,19 +5488,19 @@
           "jersey_number": 1,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1992-04-18",
             "batting_style": "Right-Handed",
             "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 160,
+            "runs": 5815,
+            "wickets": 0,
+            "batting_average": 46.15,
+            "strike_rate": 139.6,
+            "economy": 0
           },
           "ratings": {
             "batting": null,
@@ -5498,7 +5516,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/d993c030d237204a1a86c0d466d07f4c.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "career_stats_source": "IPL career statistics",
+          "career_stats_source_url": "https://iplhalloffame.com/player/kl-rahul/",
+          "profile_source": "Official / specialist player profile",
+          "profile_source_url": "https://iplhalloffame.com/player/kl-rahul/"
         },
         {
           "name": "Tristan Stubbs",
@@ -6345,12 +6367,12 @@
             "height_cm": 183
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 162,
+            "runs": 2955,
+            "wickets": 82,
+            "batting_average": 27.88,
+            "strike_rate": 146.29,
+            "economy": 9.36
           },
           "ratings": {
             "batting": null,
@@ -6366,8 +6388,10 @@
           "role_season": 2026,
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "photo_url": "https://img.ipl.com/upload/20251220/4b705f255e22cbe6b47beb8b613296dd.jpg",
-          "profile_source": "IPL.com player profile",
-          "profile_source_url": "https://www.ipl.com/player/hardik-pandya"
+          "profile_source": "Official / specialist player profile",
+          "profile_source_url": "https://www.iplt20.com/players/007f3aa9-7d73-43c3-9283-92870cb454c0/hardik-pandya/stats",
+          "career_stats_source": "IPL career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/007f3aa9-7d73-43c3-9283-92870cb454c0/hardik-pandya/stats"
         },
         {
           "name": "Yuzvendra Chahal",
