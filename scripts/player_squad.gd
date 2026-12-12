@@ -264,31 +264,68 @@ func _select_player(player: Dictionary) -> void:
 	var number = player.get("jersey_number", null)
 	jersey_number.text = str(number) if _has_verified_jersey_number(player) else "--"
 	var status := str(player.get("roster_status", "unknown")).to_upper()
-	var role := str(player.get("role", ""))
-	var role_text := role if not role.is_empty() else "Role not verified"
+	var role := str(player.get("role", "")).strip_edges()
 	var profile: Dictionary = player.get("profile", {})
 	var stats: Dictionary = player.get("career_stats", {})
-	selected_info.text = status + "  •  " + role_text
-	selected_info.text += "\nNationality: " + _profile_value(profile, "nationality")
-	selected_info.text += "\nDate of birth: " + _profile_value(profile, "date_of_birth")
-	selected_info.text += "\nBatting: " + _profile_value(profile, "batting_style")
-	selected_info.text += "\nBowling: " + _profile_value(profile, "bowling_style")
-	selected_info.text += "\nHeight: " + _stat_value(profile, "height_cm", "cm") + " cm"
-	selected_info.text += "\nCareer: " + _stat_value(stats, "matches", "matches") + " matches  •  " + _stat_value(stats, "runs", "runs") + " runs  •  " + _stat_value(stats, "wickets", "wickets") + " wickets"
-	selected_info.text += "\nBatting average: " + _stat_value(stats, "batting_average", "") + "  •  Strike rate: " + _stat_value(stats, "strike_rate", "")
-	selected_info.text += "\nBowling economy: " + _stat_value(stats, "economy", "")
+	var details: Array[String] = []
+	details.append(status + ("  •  " + role if not role.is_empty() else ""))
+	if status == "UNCONFIRMED":
+		details.append("Candidate only — not an official 2027 team member.")
+	_append_detail(details, "Nationality", profile.get("nationality", null))
+	_append_detail(details, "Date of birth", profile.get("date_of_birth", null))
+	_append_detail(details, "Batting", profile.get("batting_style", null))
+	_append_detail(details, "Bowling", profile.get("bowling_style", null))
+	var height = profile.get("height_cm", null)
+	if height != null and str(height).strip_edges() != "":
+		details.append("Height: " + str(height) + " cm")
+	var career_parts: Array[String] = []
+	for stat_key in ["matches", "runs", "wickets"]:
+		var stat_value = stats.get(stat_key, null)
+		if stat_value != null:
+			var stat_label := "matches" if stat_key == "matches" else ("runs" if stat_key == "runs" else "wickets")
+			career_parts.append(str(stat_value) + " " + stat_label)
+	if not career_parts.is_empty():
+		details.append("Career: " + "  •  ".join(career_parts))
+	var batting_average = stats.get("batting_average", null)
+	var strike_rate = stats.get("strike_rate", null)
+	if batting_average != null or strike_rate != null:
+		var batting_details: Array[String] = []
+		if batting_average != null:
+			batting_details.append("Average " + str(batting_average))
+		if strike_rate != null:
+			batting_details.append("Strike rate " + str(strike_rate))
+		details.append("Batting: " + "  •  ".join(batting_details))
+	var economy = stats.get("economy", null)
+	if economy != null:
+		details.append("Bowling economy: " + str(economy))
 	var ratings: Dictionary = player.get("ratings", {})
-	selected_info.text += "\nRatings — BAT " + _stat_value(ratings, "batting", "") + "  BOWL " + _stat_value(ratings, "bowling", "") + "  FIELD " + _stat_value(ratings, "fielding", "")
-	var number_source := str(player.get("jersey_number_source", ""))
-	var number_season := str(player.get("jersey_number_season", ""))
-	var number_note := "Verified IPL number (" + number_season + ")" if _has_verified_jersey_number(player) else "Not verified"
-	selected_info.text += "\nJersey number: " + jersey_number.text + "  •  " + number_note
-	selected_info.text += "\nPhoto: " + ("Available" if not str(player.get("photo_url", "")).is_empty() or not str(player.get("photo", "")).is_empty() else "Not available")
-	var photo_credit := str(player.get("photo_credit", ""))
+	var rating_parts: Array[String] = []
+	for rating_key in ["batting", "bowling", "fielding"]:
+		var rating_value = ratings.get(rating_key, null)
+		if rating_value != null:
+			rating_parts.append(rating_key.capitalize() + " " + str(rating_value))
+	if not rating_parts.is_empty():
+		details.append("Ratings: " + "  •  ".join(rating_parts))
+	if _has_verified_jersey_number(player):
+		details.append("Verified jersey number (" + str(player.get("jersey_number_season", "")) + "): " + jersey_number.text)
+	var photo_available := not str(player.get("photo_url", "")).is_empty() or not str(player.get("photo", "")).is_empty()
+	if photo_available:
+		details.append("Player photo: listed")
+	var photo_credit := str(player.get("photo_credit", "")).strip_edges()
 	if not photo_credit.is_empty():
-		selected_info.text += "\nPhoto credit: " + photo_credit
+		details.append("Photo credit: " + photo_credit)
+	selected_info.text = "\n".join(details)
 	_refresh_confirm_button()
 	_update_portrait(player)
+
+
+func _append_detail(details: Array[String], label: String, value) -> void:
+	if value == null:
+		return
+	var clean_value := str(value).strip_edges()
+	if clean_value.is_empty():
+		return
+	details.append(label + ": " + clean_value)
 
 func _has_verified_jersey_number(player: Dictionary) -> bool:
 	var number = player.get("jersey_number", null)
