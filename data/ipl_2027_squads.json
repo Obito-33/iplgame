@@ -848,10 +848,10 @@
           "jersey_number": 29,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "1988-09-02",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-Arm Fast Seam",
             "height_cm": null
           },
           "career_stats": {
@@ -869,11 +869,14 @@
             "overall": null
           },
           "photo_credit": "",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.cricket.com.au/players/CA%3A10944/ishant-sharma",
           "role_season": 2026,
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.cricket.com.au/players/CA%3A10944/ishant-sharma",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.cricket.com.au/players/CA%3A10944/ishant-sharma"
         },
         {
           "name": "Hardik Tamore",
@@ -1032,14 +1035,14 @@
         {
           "name": "Liam Livingstone",
           "roster_status": "retained",
-          "role": "All-rounder",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "England",
+            "date_of_birth": "1993-08-04",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm legbreak",
             "height_cm": null
           },
           "career_stats": {
@@ -1057,9 +1060,12 @@
             "overall": null
           },
           "photo_credit": "",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.cricbuzz.com/profiles/10045/liam-livingstone",
+          "role_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/10045/liam-livingstone",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/10045/liam-livingstone"
         },
         {
           "name": "Shivam Dube",
@@ -1355,14 +1361,14 @@
         {
           "name": "Jamie Overton",
           "roster_status": "retained",
-          "role": "All-rounder",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "England",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-Hand Bat",
+            "bowling_style": "Right-arm",
             "height_cm": null
           },
           "career_stats": {
@@ -1380,11 +1386,14 @@
             "overall": null
           },
           "photo_credit": "IPL.com CSK 2026 squad player image",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.ecb.co.uk/england/men/players/1300/jamie-overton",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251225/ee2782f1205db7f3116566a515e2d51e.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ecb.co.uk/england/men/players/1300/jamie-overton",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.ecb.co.uk/england/men/players/1300/jamie-overton"
         },
         {
           "name": "Sarfaraz Khan",
@@ -1749,10 +1758,10 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "1995-05-27",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm offbreak",
             "height_cm": null
           },
           "career_stats": {
@@ -1770,9 +1779,12 @@
             "overall": null
           },
           "photo_credit": "",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.cricbuzz.com/profiles/10226/m-shahrukh-khan",
+          "role_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/10226/m-shahrukh-khan",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/10226/m-shahrukh-khan"
         },
         {
           "name": "Yash Dalal",
@@ -2560,10 +2572,10 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "India",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -2581,9 +2593,12 @@
             "overall": null
           },
           "photo_credit": "",
-          "role_source": "Player profile / franchise squad listing",
-          "role_source_url": "https://uat.royalchallengers.com/rcb-squad-men",
-          "role_season": 2026
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://crex.com/player/manoj-s-bhandage-5I5",
+          "role_season": 2026,
+          "profile_style_source": "https://crex.com/player/manoj-s-bhandage-5I5",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://crex.com/player/manoj-s-bhandage-5I5"
         },
         {
           "name": "Swapnil Singh",
@@ -2815,13 +2830,13 @@
         {
           "name": "Josh Inglis",
           "roster_status": "retained",
-          "role": "Wicketkeeper-batter",
+          "role": "Wicketkeeper-Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
+            "nationality": "Australia",
+            "date_of_birth": "1995-03-04",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "",
             "height_cm": null
           },
@@ -2840,9 +2855,11 @@
             "overall": null
           },
           "photo_credit": "",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.cricket.com.au/players/CA%3A1151/josh-inglis",
+          "role_season": 2026,
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.cricket.com.au/players/CA%3A1151/josh-inglis"
         },
         {
           "name": "Abdul Samad",
@@ -2990,10 +3007,10 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "Left-handed",
-            "bowling_style": "",
+            "nationality": "England",
+            "date_of_birth": "1998-06-03",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Left-Arm Pace",
             "height_cm": null
           },
           "career_stats": {
@@ -3011,9 +3028,12 @@
             "overall": null
           },
           "photo_credit": "",
-          "role_source": "Player profile / franchise squad listing",
-          "role_source_url": "https://www.ecb.co.uk/england/men/players/2939/sam-curran",
-          "role_season": 2026
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.cricket.com.au/players/CA%3A223",
+          "role_season": 2026,
+          "profile_style_source": "https://www.cricket.com.au/players/CA%3A223",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.cricket.com.au/players/CA%3A223"
         },
         {
           "name": "Shahbaz Ahmed",
@@ -4977,10 +4997,10 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "1998-07-03",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -4998,9 +5018,12 @@
             "overall": null
           },
           "photo_credit": "",
-          "role_source": "IPL.com IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.cricbuzz.com/profiles/12930/m-siddharth",
+          "role_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/12930/m-siddharth",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/12930/m-siddharth"
         },
         {
           "name": "Aman Rao",
@@ -6477,11 +6500,11 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
-            "height_cm": null
+            "nationality": "Australia",
+            "date_of_birth": "1994-06-23",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Left-Arm Pace",
+            "height_cm": 191
           },
           "career_stats": {
             "matches": null,
@@ -6498,9 +6521,12 @@
             "overall": null
           },
           "photo_credit": "",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.cricket.com.au/players/CA%3A770/ben-dwarshuis",
+          "role_season": 2026,
+          "profile_style_source": "https://www.cricket.com.au/players/CA%3A770/ben-dwarshuis",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.cricket.com.au/players/CA%3A770/ben-dwarshuis"
         },
         {
           "name": "Prabhsimran Singh",
@@ -8532,10 +8558,10 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "India",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed",
+            "bowling_style": "Right arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -8553,9 +8579,12 @@
             "overall": null
           },
           "photo_credit": "",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.icc-cricket.com/rankings/90572/gurnoor-brar",
+          "role_season": 2026,
+          "profile_style_source": "https://www.icc-cricket.com/rankings/90572/gurnoor-brar",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.icc-cricket.com/rankings/90572/gurnoor-brar"
         },
         {
           "name": "Arshad Khan",
