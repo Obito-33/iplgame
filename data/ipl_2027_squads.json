@@ -359,7 +359,10 @@
           "nationality_source_season": 2026,
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official IPLT20 player profile / auction register",
+          "profile_source_url": "https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf",
+          "profile_source_season": 2026
         },
         {
           "name": "Shardul Thakur",
@@ -448,7 +451,10 @@
           "nationality_source_season": 2026,
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official IPLT20 player profile / auction register",
+          "profile_source_url": "https://www.iplt20.com/players/1c0d13b3-03f8-4e10-af88-6deb0e7b4bef/mitch-santner/stats?timeline=career",
+          "profile_source_season": 2026
         },
         {
           "name": "Ryan Rickelton",
