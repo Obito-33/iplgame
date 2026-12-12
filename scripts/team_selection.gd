@@ -5,15 +5,15 @@ const PANEL := Color("#10294B")
 const GOLD := Color("#FFC928")
 
 const TEAMS := [
-	{"name": "CHENNAI SUPER KINGS", "short": "CSK", "colors": "YELLOW • BLUE", "accent": Color("#F5C400")},
-	{"name": "DELHI CAPITALS", "short": "DC", "colors": "BLUE • RED", "accent": Color("#1767B2")},
-	{"name": "GUJARAT TITANS", "short": "GT", "colors": "NAVY • BLUE", "accent": Color("#4A8CCB")},
-	{"name": "KOLKATA KNIGHT RIDERS", "short": "KKR", "colors": "PURPLE • GOLD", "accent": Color("#713A91")},
-	{"name": "LUCKNOW SUPER GIANTS", "short": "LSG", "colors": "BLUE • ORANGE", "accent": Color("#25A9D6")},
-	{"name": "MUMBAI INDIANS", "short": "MI", "colors": "BLUE • GOLD", "accent": Color("#1477E8")},
+	{"name": "CHENNAI SUPER KINGS", "short": "CSK", "colors": "YELLOW • BLUE", "accent": Color("#F5C400"), "secondary": Color("#173A73")},
+	{"name": "DELHI CAPITALS", "short": "DC", "colors": "BLUE • RED", "accent": Color("#1767B2"), "secondary": Color("#D62839")},
+	{"name": "GUJARAT TITANS", "short": "GT", "colors": "NAVY • BLUE", "accent": Color("#4A8CCB"), "secondary": Color("#D6E0EA")},
+	{"name": "KOLKATA KNIGHT RIDERS", "short": "KKR", "colors": "PURPLE • GOLD", "accent": Color("#713A91"), "secondary": Color("#E2B84B")},
+	{"name": "LUCKNOW SUPER GIANTS", "short": "LSG", "colors": "BLUE • ORANGE", "accent": Color("#25A9D6"), "secondary": Color("#F07822")},
+	{"name": "MUMBAI INDIANS", "short": "MI", "colors": "BLUE • GOLD", "accent": Color("#1477E8"), "secondary": Color("#F5C542")},
 	{"name": "PUNJAB KINGS", "short": "PBKS", "colors": "RED • SILVER", "accent": Color("#D62839")},
-	{"name": "RAJASTHAN ROYALS", "short": "RR", "colors": "PINK • BLUE", "accent": Color("#E65B9A")},
-	{"name": "ROYAL CHALLENGERS BENGALURU", "short": "RCB", "colors": "RED • GOLD", "accent": Color("#C62836")},
+	{"name": "RAJASTHAN ROYALS", "short": "RR", "colors": "PINK • BLUE", "accent": Color("#E65B9A"), "secondary": Color("#2876C7")},
+	{"name": "ROYAL CHALLENGERS BENGALURU", "short": "RCB", "colors": "RED • GOLD", "accent": Color("#C62836"), "secondary": Color("#D9A441")},
 	{"name": "SUNRISERS HYDERABAD", "short": "SRH", "colors": "ORANGE • BLACK", "accent": Color("#F07822")}
 ]
 
@@ -204,4 +204,165 @@ func _refresh_selection() -> void:
 		status_label.text = "YOUR TEAM: " + selected_team
 
 func _continue_selection() -> void:
-	status_label.text = selected_team + " SELECTED  •  MATCH SETUP IS THE NEXT DEVELOPMENT STEP"
+	_show_jersey_preview()
+
+func _show_jersey_preview() -> void:
+	for child in get_children():
+		child.queue_free()
+
+	var team: Dictionary = {}
+	for item in TEAMS:
+		if item["name"] == selected_team:
+			team = item
+			break
+
+	var primary: Color = team["accent"]
+	var secondary: Color = team["secondary"]
+
+	var bg := ColorRect.new()
+	bg.color = NAVY
+	bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	add_child(bg)
+
+	var margin := MarginContainer.new()
+	margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	margin.add_theme_constant_override("margin_left", 36)
+	margin.add_theme_constant_override("margin_right", 36)
+	margin.add_theme_constant_override("margin_top", 24)
+	margin.add_theme_constant_override("margin_bottom", 24)
+	add_child(margin)
+
+	var root := VBoxContainer.new()
+	root.add_theme_constant_override("separation", 14)
+	margin.add_child(root)
+
+	var top := HBoxContainer.new()
+	root.add_child(top)
+	var back := Button.new()
+	back.text = "‹  BACK TO TEAMS"
+	back.custom_minimum_size = Vector2(170, 42)
+	back.pressed.connect(func(): get_tree().reload_current_scene())
+	top.add_child(back)
+
+	var spacer := Control.new()
+	spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	top.add_child(spacer)
+
+	var brand := Label.new()
+	brand.text = "JESUSTYSON  •  IPL 2026"
+	brand.add_theme_color_override("font_color", GOLD)
+	brand.add_theme_font_size_override("font_size", 17)
+	top.add_child(brand)
+
+	var heading := Label.new()
+	heading.text = team["short"] + "  •  CUSTOM JERSEY"
+	heading.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	heading.add_theme_color_override("font_color", Color.WHITE)
+	heading.add_theme_font_size_override("font_size", 30)
+	root.add_child(heading)
+
+	var subtitle := Label.new()
+	subtitle.text = "TEAM COLOURS  •  FRONT & BACK DESIGN"
+	subtitle.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	subtitle.add_theme_color_override("font_color", Color("#A9BED8"))
+	root.add_child(subtitle)
+
+	var previews := HBoxContainer.new()
+	previews.alignment = BoxContainer.ALIGNMENT_CENTER
+	previews.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	previews.add_theme_constant_override("separation", 34)
+	root.add_child(previews)
+	previews.add_child(_jersey_card("FRONT VIEW", team["short"], "JESUSTYSON", primary, secondary, false))
+	previews.add_child(_jersey_card("BACK VIEW", team["short"], "PLAYER NAME", primary, secondary, true))
+
+	var note := Label.new()
+	note.text = "PLAYER NAME & JERSEY NUMBER WILL UPDATE AFTER PLAYER SELECTION"
+	note.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	note.add_theme_color_override("font_color", GOLD)
+	note.add_theme_font_size_override("font_size", 13)
+	root.add_child(note)
+
+	var next_button := Button.new()
+	next_button.text = "CONTINUE TO PLAYER SQUAD  →"
+	next_button.custom_minimum_size = Vector2(300, 48)
+	next_button.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	next_button.pressed.connect(func():
+		note.text = "PLAYER SQUAD SCREEN IS THE NEXT DEVELOPMENT STEP"
+	)
+	root.add_child(next_button)
+
+func _jersey_card(view_title: String, team_short: String, chest_text: String, primary: Color, secondary: Color, is_back: bool) -> Control:
+	var column := VBoxContainer.new()
+	column.custom_minimum_size = Vector2(300, 390)
+	column.add_theme_constant_override("separation", 10)
+
+	var title := Label.new()
+	title.text = view_title
+	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	title.add_theme_color_override("font_color", GOLD)
+	title.add_theme_font_size_override("font_size", 16)
+	column.add_child(title)
+
+	var frame := PanelContainer.new()
+	frame.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	var frame_style := StyleBoxFlat.new()
+	frame_style.bg_color = Color("#10294B")
+	frame_style.set_corner_radius_all(18)
+	frame_style.border_color = primary
+	frame_style.set_border_width_all(2)
+	frame.add_theme_stylebox_override("panel", frame_style)
+	column.add_child(frame)
+
+	var center := CenterContainer.new()
+	frame.add_child(center)
+
+	var jersey := PanelContainer.new()
+	jersey.custom_minimum_size = Vector2(190, 285)
+	var jersey_style := StyleBoxFlat.new()
+	jersey_style.bg_color = primary
+	jersey_style.set_corner_radius_all(22)
+	jersey_style.border_color = secondary
+	jersey_style.set_border_width_all(4)
+	jersey.add_theme_stylebox_override("panel", jersey_style)
+	center.add_child(jersey)
+
+	var details := VBoxContainer.new()
+	details.alignment = BoxContainer.ALIGNMENT_CENTER
+	details.add_theme_constant_override("separation", 15)
+	jersey.add_child(details)
+
+	var shoulder := ColorRect.new()
+	shoulder.color = secondary
+	shoulder.custom_minimum_size = Vector2(150, 12)
+	details.add_child(shoulder)
+
+	var short_label := Label.new()
+	short_label.text = team_short
+	short_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	short_label.add_theme_color_override("font_color", Color.WHITE)
+	short_label.add_theme_font_size_override("font_size", 22)
+	details.add_child(short_label)
+
+	var name_label := Label.new()
+	name_label.text = chest_text if not is_back else "PLAYER NAME"
+	name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	name_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	name_label.add_theme_color_override("font_color", Color.WHITE)
+	name_label.add_theme_font_size_override("font_size", 19 if not is_back else 15)
+	details.add_child(name_label)
+
+	if is_back:
+		var number := Label.new()
+		number.text = "00"
+		number.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		number.add_theme_color_override("font_color", secondary)
+		number.add_theme_font_size_override("font_size", 58)
+		details.add_child(number)
+	else:
+		var stripe := ColorRect.new()
+		stripe.color = secondary
+		stripe.custom_minimum_size = Vector2(120, 7)
+		details.add_child(stripe)
+
+	return column
