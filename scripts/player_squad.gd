@@ -316,9 +316,10 @@ func _update_portrait(player: Dictionary) -> void:
 			return
 
 	var photo_url := str(player.get("photo_url", ""))
-	if photo_url.begins_with("https://"):
+	if photo_url.begins_with("https://") or photo_url.begins_with("http://"):
 		var request := HTTPRequest.new()
-		request.timeout = 15.0
+		request.timeout = 25.0
+		request.max_redirects = 8
 		add_child(request)
 		var requested_player_name := player_name
 		request.request_completed.connect(func(result: int, response_code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
@@ -326,11 +327,7 @@ func _update_portrait(player: Dictionary) -> void:
 			if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300:
 				return
 			var image := Image.new()
-			var image_error := image.load_jpg_from_buffer(body)
-			if image_error != OK:
-				image_error = image.load_png_from_buffer(body)
-			if image_error != OK:
-				image_error = image.load_webp_from_buffer(body)
+			var image_error := image.load_from_buffer(body)
 			if image_error == OK and is_instance_valid(player_portrait) and str(selected_player.get("name", "")) == requested_player_name:
 				player_portrait.texture = ImageTexture.create_from_image(image)
 				player_portrait.visible = true
