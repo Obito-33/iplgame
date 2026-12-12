@@ -199,6 +199,11 @@ func _team_card(team: Dictionary) -> Button:
 
 func _select_team(team_name: String) -> void:
 	selected_team = team_name
+	for item in TEAMS:
+		if item["name"] == selected_team:
+			get_tree().root.set_meta("selected_team_name", selected_team)
+			get_tree().root.set_meta("selected_team_short", item["short"])
+			break
 	get_tree().root.remove_meta("selected_player")
 	_refresh_selection()
 
