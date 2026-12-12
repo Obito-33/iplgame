@@ -327,7 +327,7 @@ func _update_portrait(player: Dictionary) -> void:
 			if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300:
 				return
 			var image := Image.new()
-			var image_error := image.load_from_buffer(body)
+			var image_error: int = image.load_from_buffer(body)
 			if image_error == OK and is_instance_valid(player_portrait) and str(selected_player.get("name", "")) == requested_player_name:
 				player_portrait.texture = ImageTexture.create_from_image(image)
 				player_portrait.visible = true
