@@ -2344,19 +2344,19 @@
           "jersey_number": 15,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1990-02-05",
             "batting_style": "Right Handed Bat",
             "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
+            "matches": 206,
+            "runs": 354,
+            "wickets": 226,
             "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "strike_rate": 93.9,
+            "economy": 7.71
           },
           "ratings": {
             "batting": null,
@@ -2372,7 +2372,11 @@
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/ee74cd78-7380-41f7-bea9-1b9c448f0cb8/bhuvneshwar-kumar/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/ee74cd78-7380-41f7-bea9-1b9c448f0cb8/bhuvneshwar-kumar/stats"
         },
         {
           "name": "Rasikh Salam Dar",
@@ -4694,19 +4698,19 @@
           "jersey_number": 22,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "England",
+            "date_of_birth": "1995-04-01",
             "batting_style": "Right-handed",
             "bowling_style": "Right arm Fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 68,
+            "runs": 326,
+            "wickets": 84,
+            "batting_average": 13.04,
+            "strike_rate": 144.89,
+            "economy": 8.22
           },
           "ratings": {
             "batting": null,
@@ -4722,7 +4726,11 @@
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
-          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/748cc426-3e63-409d-8965-2c90e93f73f3/jofra-archer/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/748cc426-3e63-409d-8965-2c90e93f73f3/jofra-archer/stats"
         },
         {
           "name": "Mohammed Shami",
@@ -8286,19 +8294,19 @@
           "jersey_number": 73,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1994-03-13",
             "batting_style": "Right Handed Bat",
             "bowling_style": "Right-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 125,
+            "runs": 117,
+            "wickets": 128,
+            "batting_average": 9.75,
+            "strike_rate": 84.17,
+            "economy": 8.78
           },
           "ratings": {
             "batting": null,
@@ -8314,7 +8322,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/da567e46b18d03cc24357bf10c4ef34e.jpg",
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
-          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/f33bb0a9-e600-40c3-b71e-a246fb01134a/mohammed-siraj/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/f33bb0a9-e600-40c3-b71e-a246fb01134a/mohammed-siraj/stats"
         },
         {
           "name": "Kagiso Rabada",
