@@ -38,3 +38,9 @@ jobs:
 
       - name: Smoke-test main menu startup
         run: "$GODOT_BIN --headless --path . --quit-after 5"
+
+      - name: Smoke-test player squad screen
+        run: "$GODOT_BIN --headless --path . res://scenes/player_squad.tscn --quit-after 5"
+
+      - name: Smoke-test team selection screen
+        run: "$GODOT_BIN --headless --path . res://scenes/team_selection.tscn --quit-after 5"
