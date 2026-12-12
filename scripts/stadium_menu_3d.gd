@@ -7,7 +7,11 @@ const BLUE := Color("#071B3D")
 var status_label: Label
 
 func _ready() -> void:
+	_display_title_branding()
 	_build_menu()
+
+func _display_title_branding() -> void:
+	get_window().title = "JESUS TYSON 2027"
 
 func _build_menu() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -18,6 +22,20 @@ func _build_menu() -> void:
 	background.stretch_mode = TextureRect.STRETCH_SCALE
 	background.texture = _load_menu_artwork()
 	add_child(background)
+
+	# Branding overlay ensures the game title is visible over the existing splash art.
+	var title_label := Label.new()
+	title_label.name = "JesusTysonTitle"
+	title_label.text = "JESUS TYSON 2027"
+	title_label.position = Vector2(520, 22)
+	title_label.size = Vector2(650, 54)
+	title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	title_label.add_theme_font_size_override("font_size", 30)
+	title_label.add_theme_color_override("font_color", GOLD)
+	title_label.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 1))
+	title_label.add_theme_constant_override("shadow_offset_x", 2)
+	title_label.add_theme_constant_override("shadow_offset_y", 2)
+	add_child(title_label)
 
 	# Invisible hit areas sit over the labels already present in the artwork.
 	_add_hit_button("PLAY NOW", Rect2(104, 306, 375, 69), "PLAY MATCH")
@@ -37,7 +55,7 @@ func _build_menu() -> void:
 	_add_hit_button("EXIT", Rect2(1210, 8, 60, 58), "EXIT")
 
 	status_label = Label.new()
-	status_label.text = "WELCOME TO JESUS TYSON IPL GAME 2026"
+	status_label.text = "WELCOME TO JESUS TYSON 2027"
 	status_label.position = Vector2(520, 674)
 	status_label.size = Vector2(650, 28)
 	status_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
