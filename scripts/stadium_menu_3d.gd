@@ -1,6 +1,5 @@
 extends Control
 
-const MENU_IMAGE := "res://assets/main_menu.webp"
 const GOLD := Color("#FFC928")
 const WHITE := Color("#FFFFFF")
 const BLUE := Color("#071B3D")
@@ -17,10 +16,7 @@ func _build_menu() -> void:
 	background.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	background.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	background.stretch_mode = TextureRect.STRETCH_SCALE
-	if ResourceLoader.exists(MENU_IMAGE):
-		background.texture = load(MENU_IMAGE) as Texture2D
-	else:
-		background.texture = _make_fallback_texture()
+	background.texture = _load_menu_artwork()
 	add_child(background)
 
 	# Invisible hit areas sit over the labels already present in the artwork.
@@ -79,6 +75,24 @@ func _on_menu_action(action: String) -> void:
 		status_label.text = action + "  •  MODULE WILL OPEN IN THE NEXT DEVELOPMENT PHASE"
 	if action == "EXIT":
 		get_tree().quit()
+
+func _load_menu_artwork() -> Texture2D:
+	var directory := DirAccess.open("res://assets")
+	if directory:
+		directory.list_dir_begin()
+		var filename := directory.get_next()
+		while filename != "":
+			if not directory.current_is_dir():
+				var extension := filename.get_extension().to_lower()
+				if extension in ["png", "jpg", "jpeg", "webp"]:
+					var texture := load("res://assets/" + filename) as Texture2D
+					if texture:
+						directory.list_dir_end()
+						return texture
+			filename = directory.get_next()
+		directory.list_dir_end()
+	push_warning("No image found in res://assets. Add a PNG, JPG, or WEBP menu image.")
+	return _make_fallback_texture()
 
 func _make_fallback_texture() -> Texture2D:
 	var image := Image.create(1280, 720, false, Image.FORMAT_RGBA8)
