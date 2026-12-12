@@ -327,7 +327,13 @@ func _update_portrait(player: Dictionary) -> void:
 			if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300:
 				return
 			var image := Image.new()
-			var image_error: int = image.load_from_buffer(body)
+			var image_error: int = ERR_UNAVAILABLE
+			if body.size() >= 3 and body[0] == 0xFF and body[1] == 0xD8 and body[2] == 0xFF:
+				image_error = image.load_jpg_from_buffer(body)
+			elif body.size() >= 8 and body[0] == 0x89 and body[1] == 0x50 and body[2] == 0x4E and body[3] == 0x47:
+				image_error = image.load_png_from_buffer(body)
+			elif body.size() >= 12 and body[0] == 0x52 and body[1] == 0x49 and body[2] == 0x46 and body[3] == 0x46 and body[8] == 0x57 and body[9] == 0x45 and body[10] == 0x42 and body[11] == 0x50:
+				image_error = image.load_webp_from_buffer(body)
 			if image_error == OK and is_instance_valid(player_portrait) and str(selected_player.get("name", "")) == requested_player_name:
 				player_portrait.texture = ImageTexture.create_from_image(image)
 				player_portrait.visible = true
