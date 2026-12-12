@@ -227,8 +227,23 @@ func _select_player(player: Dictionary) -> void:
 	var status := str(player.get("roster_status", "unknown")).to_upper()
 	var role := str(player.get("role", ""))
 	var role_text := role if not role.is_empty() else "Role not verified"
-	selected_info.text = status + "  •  " + role_text + "\nJersey number: " + jersey_number.text
+	var profile: Dictionary = player.get("profile", {})
+	var stats: Dictionary = player.get("career_stats", {})
+	selected_info.text = status + "  •  " + role_text
+	selected_info.text += "\\nNationality: " + _profile_value(profile, "nationality")
+	selected_info.text += "\\nBatting: " + _profile_value(profile, "batting_style")
+	selected_info.text += "\\nBowling: " + _profile_value(profile, "bowling_style")
+	selected_info.text += "\\nCareer: " + _stat_value(stats, "matches", "matches") + " matches  •  " + _stat_value(stats, "runs", "runs") + " runs  •  " + _stat_value(stats, "wickets", "wickets") + " wickets"
+	selected_info.text += "\\nJersey number: " + jersey_number.text
 	_update_portrait(player)
+
+func _profile_value(profile: Dictionary, key: String) -> String:
+	var value = profile.get(key, "")
+	return str(value) if value != null and not str(value).is_empty() else "Not verified"
+
+func _stat_value(stats: Dictionary, key: String, suffix: String) -> String:
+	var value = stats.get(key, null)
+	return str(value) if value != null else "--"
 
 func _update_portrait(player: Dictionary) -> void:
 	var player_name := str(player.get("name", "Player"))
