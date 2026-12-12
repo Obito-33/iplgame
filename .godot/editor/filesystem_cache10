@@ -1,0 +1,10 @@
+6d3b77f294a95ad2bb592a87da89201d
+::res://::1797084235
+README.md::TextFile::-1::1797083049::0::1::::<><><>0<>0<><>::
+::res://assets/::1797084157
+wide_cinematic_game_menu_ui_splash_screen_for_a_c.png::CompressedTexture2D::7284011852512758304::1797083949::1797084242::1::::<><><>0<>0<>94c1fff9f5434896b0561b6b874c13a1<>res://.godot/imported/wide_cinematic_game_menu_ui_splash_screen_for_a_c.png-b6ccbcd41fbe204968a0b6d65b772e73.ctex::
+::res://scenes/::1797083345
+main_menu.tscn::PackedScene::-1::1797083345::0::1::::<><><>0<>0<><>::res://scripts/stadium_menu_3d.gd
+::res://scripts/::1797083365
+main_menu.gd::GDScript::1417420569849156402::1797083049::0::1::::<>Control<><>0<>0<><>::
+stadium_menu_3d.gd::GDScript::6337466646374657814::1797083345::0::1::::<>Node3D<><>0<>0<><>::
