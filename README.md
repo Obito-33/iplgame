@@ -11,21 +11,21 @@ Implemented:
 - Team-colour front/back jersey concept preview.
 - Team selection persistence when returning from the jersey preview.
 - IPL 2027 game-roster dataset supplied for this project: 10 teams and 247 player entries.
-- Player squad screen with All / Retained / Bought / Possible filters and name search.
+- Player squad screen with All / Retained / Unconfirmed filters and name search.
 - Player profile panel, jersey preview, and photo fallback.
 - Source-aware fields for roles, jersey numbers, player styles, biography, career statistics, and photo attribution.
 - Godot headless validation and automated scene / player-selection checks in GitHub Actions.
 
 ## Data coverage
 
-The roster is a project dataset, not an official or confirmed IPL 2027 squad announcement. Entries marked `possible` are candidates, not confirmed signings.
+The 184 retained entries are aligned to the official IPL 2027 retention announcement. The remaining 63 entries are marked `unconfirmed`; they are not represented as auction purchases. The IPL 2027 mini-auction is scheduled for December 16, 2026, so auction outcomes must not be pre-filled.
 
 At the latest validation:
 - 247 players across 10 teams.
 - 247 role labels with source references.
-- 180 verified-number entries with source references.
+- 180 jersey-number entries with source references.
 - 211 players with both batting and bowling styles and source references.
-- 79 players with at least one sourced biography field; 9 have all three tracked biography fields.
+- 89 players with at least one sourced biography field; 9 have all three tracked biography fields.
 - 63 players with sourced matches, runs, and wickets.
 - 182 player portrait URLs after removing a broken image link; photo availability is checked separately in CI.
 
