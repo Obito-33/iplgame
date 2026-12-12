@@ -742,7 +742,7 @@
           "name": "Daryl Mitchell",
           "roster_status": "unconfirmed",
           "role": "Allrounder",
-          "jersey_number": null,
+          "jersey_number": 75,
           "photo": "",
           "profile": {
             "nationality": "New Zealand",
@@ -782,7 +782,9 @@
           "profile_style_season": 2026,
           "career_stats_source": "IPLT20 official player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/aa2bd15c-bcc4-40aa-9518-215caaa6039b/daryl-mitchell/stats?timeline=career",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/aa2bd15c-bcc4-40aa-9518-215caaa6039b/daryl-mitchell",
+          "jersey_number_season": 2026
         },
         {
           "name": "Karun Nair",
@@ -3058,7 +3060,7 @@
           "name": "Manoj Bhandage",
           "roster_status": "unconfirmed",
           "role": "Allrounder",
-          "jersey_number": null,
+          "jersey_number": 21,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -3098,7 +3100,9 @@
           "nationality_source_season": 2025,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/6c927d38-dfe5-42a1-a003-cb6f257bd677/manoj-bhandage/stats",
-          "career_stats_season": 2025
+          "career_stats_season": 2025,
+          "jersey_number_source": "https://www.iplt20.com/players/6c927d38-dfe5-42a1-a003-cb6f257bd677/manoj-bhandage",
+          "jersey_number_season": 2026
         },
         {
           "name": "Swapnil Singh",
@@ -3154,7 +3158,7 @@
           "name": "Suyash Prabhudessai",
           "roster_status": "unconfirmed",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 43,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -3194,7 +3198,9 @@
           "profile_style_season": 2026,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/44441e98-db2c-4590-aae0-aaa966799e4b/suyash-prabhudessai/stats",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/44441e98-db2c-4590-aae0-aaa966799e4b/suyash-prabhudessai",
+          "jersey_number_season": 2026
         },
         {
           "name": "Akash Madhwal",
@@ -3981,7 +3987,7 @@
           "name": "Jake Fraser-McGurk",
           "roster_status": "unconfirmed",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 33,
           "photo": "",
           "profile": {
             "nationality": "Australia",
@@ -4021,7 +4027,9 @@
           "profile_style_season": 2026,
           "career_stats_source": "IPLT20 official player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/82ffffe2-f99e-4799-a029-b37dbb2d5c16/jake-fraser-mcgurk/stats",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/82ffffe2-f99e-4799-a029-b37dbb2d5c16/jake-fraser-mcgurk",
+          "jersey_number_season": 2026
         },
         {
           "name": "Wanindu Hasaranga",
@@ -5157,7 +5165,7 @@
           "name": "Krish Bhagat",
           "roster_status": "unconfirmed",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 6,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -5180,7 +5188,7 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "Official IPLT20 player profile image",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
@@ -5197,7 +5205,11 @@
           "profile_style_season": 2026,
           "career_stats_source": "IPLT20 official player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/ec280c77-b2ea-428a-9863-69f71c25e788/krish-bhagat/stats",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/ec280c77-b2ea-428a-9863-69f71c25e788/krish-bhagat",
+          "jersey_number_season": 2026,
+          "photo_url": "https://www.iplt20.com/_next/image?q=75&url=%2Fapi%2Fteam-assets%3Fpathname%3Dplayer%252F8903%252F1854%252F87066.png%26brand%3Dipl%26fallback%3Dfallback-player-men&w=1080",
+          "photo_source_url": "https://www.iplt20.com/players/ec280c77-b2ea-428a-9863-69f71c25e788/krish-bhagat"
         },
         {
           "name": "Manvanth Kumar",
