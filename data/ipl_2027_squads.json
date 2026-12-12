@@ -1042,8 +1042,8 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1998-01-17",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm fast-medium",
             "height_cm": null
@@ -1066,10 +1066,17 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://crex.com/player/simarjeet-singh-5PC/info",
           "role_season": 2026,
-          "profile_style_source": "https://crex.com/player/simarjeet-singh-5PC/info",
+          "profile_style_source": "https://www.mumbaiindians.com/players/68237-simarjeet-singh-profile",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official franchise / BCCI / Cricbuzz player profile",
+          "profile_source_url": "https://www.mumbaiindians.com/players/68237-simarjeet-singh-profile",
+          "profile_source_season": 2026,
+          "nationality_source": "Official player profile",
+          "nationality_source_url": "https://www.mumbaiindians.com/players/68237-simarjeet-singh-profile",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026
         },
         {
           "name": "Ishant Sharma",
@@ -4056,10 +4063,10 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "South Africa",
+            "date_of_birth": "2000-06-07",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
@@ -4082,7 +4089,15 @@
           "role_season": 2026,
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official franchise / BCCI / Cricbuzz player profile",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/50444/dian-forrester",
+          "profile_source_season": 2026,
+          "nationality_source": "Official player profile",
+          "nationality_source_url": "https://www.cricbuzz.com/profiles/50444/dian-forrester",
+          "nationality_source_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/50444/dian-forrester",
+          "profile_style_season": 2026
         },
         {
           "name": "Deepak Chahar",
@@ -5193,18 +5208,18 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "2001-05-25",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
+            "matches": 1,
+            "runs": 4,
+            "wickets": 0,
+            "batting_average": 4,
+            "strike_rate": 200,
             "economy": null
           },
           "ratings": {
@@ -5219,7 +5234,18 @@
           "role_season": 2026,
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official franchise / BCCI / Cricbuzz player profile",
+          "profile_source_url": "https://www.iplt20.com/players/48904fc9-0f07-4acd-8988-e83d6070dc97/ravi-singh/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "Official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/48904fc9-0f07-4acd-8988-e83d6070dc97/ravi-singh/stats",
+          "nationality_source_season": 2026,
+          "profile_style_source": "https://www.iplt20.com/players/48904fc9-0f07-4acd-8988-e83d6070dc97/ravi-singh/stats",
+          "profile_style_season": 2026,
+          "career_stats_source": "IPL career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/48904fc9-0f07-4acd-8988-e83d6070dc97/ravi-singh/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Robin Minz",
@@ -9327,10 +9353,10 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1995-09-06",
             "batting_style": "Right-handed",
-            "bowling_style": "Leg-break googly",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -9351,10 +9377,17 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.icc-cricket.com/rankings/64450/abhimanyu-easwaran?appview=true",
           "role_season": 2026,
-          "profile_style_source": "https://www.icc-cricket.com/rankings/64450/abhimanyu-easwaran?appview=true",
+          "profile_style_source": "https://www.cricbuzz.com/profiles/9716/abhimanyu-easwaran",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official franchise / BCCI / Cricbuzz player profile",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/9716/abhimanyu-easwaran",
+          "profile_source_season": 2026,
+          "nationality_source": "Official player profile",
+          "nationality_source_url": "https://www.cricbuzz.com/profiles/9716/abhimanyu-easwaran",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026
         },
         {
           "name": "Dhruv Shorey",
@@ -9363,18 +9396,18 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1992-06-05",
             "batting_style": "Right-handed",
-            "bowling_style": "Off-break",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
+            "matches": 2,
+            "runs": 13,
+            "wickets": 0,
+            "batting_average": 6.5,
+            "strike_rate": 76.48,
             "economy": null
           },
           "ratings": {
@@ -9387,10 +9420,20 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.fancode.com/cricket/players/dhruv-shorey/8923",
           "role_season": 2026,
-          "profile_style_source": "https://www.fancode.com/cricket/players/dhruv-shorey/8923",
+          "profile_style_source": "https://www.bcci.tv/players/cdbf2b6b-7dec-4074-89be-5b77b2928c4c/dhruv-shorey/news",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official franchise / BCCI / Cricbuzz player profile",
+          "profile_source_url": "https://www.bcci.tv/players/cdbf2b6b-7dec-4074-89be-5b77b2928c4c/dhruv-shorey/news",
+          "profile_source_season": 2026,
+          "nationality_source": "Official player profile",
+          "nationality_source_url": "https://www.bcci.tv/players/cdbf2b6b-7dec-4074-89be-5b77b2928c4c/dhruv-shorey/news",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "IPL career statistics",
+          "career_stats_source_url": "https://www.bcci.tv/players/cdbf2b6b-7dec-4074-89be-5b77b2928c4c/dhruv-shorey/news",
+          "career_stats_season": 2026
         },
         {
           "name": "Krishnappa Gowtham",
