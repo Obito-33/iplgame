@@ -16,9 +16,12 @@ var count_label: Label
 var search_input: LineEdit
 var filter_status := "all"
 var all_players: Array = []
+var confirm_button: Button
+var confirmed_players_by_team: Dictionary = {}
 
 func _ready() -> void:
 	_load_team()
+	confirmed_players_by_team = get_tree().root.get_meta("confirmed_players_by_team", {})
 	_build_screen()
 	_refresh_players()
 
@@ -211,11 +214,11 @@ func _build_screen() -> void:
 	selected_info.add_theme_color_override("font_color", Color("#B8C7DA"))
 	detail_scroll.add_child(selected_info)
 
-	var confirm := Button.new()
-	confirm.text = "CONFIRM PLAYER"
-	confirm.custom_minimum_size = Vector2(0, 48)
-	confirm.pressed.connect(_confirm_player)
-	right.add_child(confirm)
+	confirm_button = Button.new()
+	confirm_button.text = "CONFIRM PLAYER"
+	confirm_button.custom_minimum_size = Vector2(0, 48)
+	confirm_button.pressed.connect(_confirm_player)
+	right.add_child(confirm_button)
 
 func _set_filter(value: String) -> void:
 	filter_status = value
@@ -242,7 +245,7 @@ func _refresh_players() -> void:
 		var role := str(player.get("role", ""))
 		var role_text := role if not role.is_empty() else "Role not verified"
 		var number_value = player.get("jersey_number", null)
-		var number_text := "#" + str(number_value) if number_value != null else "No verified number"
+		var number_text := "#" + str(number_value) if _has_verified_jersey_number(player) else "Number unverified"
 		var label := str(player.get("name", "Unknown")) + "  •  " + role_text + "  •  " + number_text
 		label += "     [" + status.to_upper() + "]"
 		row.text = label
@@ -258,7 +261,7 @@ func _select_player(player: Dictionary) -> void:
 	selected_player = player
 	jersey_name.text = str(player.get("name", "PLAYER")).to_upper()
 	var number = player.get("jersey_number", null)
-	jersey_number.text = str(number) if number != null else "--"
+	jersey_number.text = str(number) if _has_verified_jersey_number(player) else "--"
 	var status := str(player.get("roster_status", "unknown")).to_upper()
 	var role := str(player.get("role", ""))
 	var role_text := role if not role.is_empty() else "Role not verified"
@@ -277,13 +280,33 @@ func _select_player(player: Dictionary) -> void:
 	selected_info.text += "\nRatings — BAT " + _stat_value(ratings, "batting", "") + "  BOWL " + _stat_value(ratings, "bowling", "") + "  FIELD " + _stat_value(ratings, "fielding", "")
 	var number_source := str(player.get("jersey_number_source", ""))
 	var number_season := str(player.get("jersey_number_season", ""))
-	var number_note := "Verified IPL number (" + number_season + ")" if number != null and not number_source.is_empty() else "Not verified"
+	var number_note := "Verified IPL number (" + number_season + ")" if _has_verified_jersey_number(player) else "Not verified"
 	selected_info.text += "\nJersey number: " + jersey_number.text + "  •  " + number_note
 	selected_info.text += "\nPhoto: " + ("Available" if not str(player.get("photo_url", "")).is_empty() or not str(player.get("photo", "")).is_empty() else "Not available")
 	var photo_credit := str(player.get("photo_credit", ""))
 	if not photo_credit.is_empty():
 		selected_info.text += "\nPhoto credit: " + photo_credit
+	_refresh_confirm_button()
 	_update_portrait(player)
+
+func _has_verified_jersey_number(player: Dictionary) -> bool:
+	var number = player.get("jersey_number", null)
+	var source := str(player.get("jersey_number_source", "")).strip_edges()
+	return number != null and not str(number).is_empty() and not source.is_empty()
+
+func _refresh_confirm_button() -> void:
+	if not is_instance_valid(confirm_button):
+		return
+	if selected_player.is_empty():
+		confirm_button.text = "CONFIRM PLAYER"
+		confirm_button.disabled = true
+		return
+	var team_short := str(team_data.get("short_name", ""))
+	var team_confirmations: Dictionary = confirmed_players_by_team.get(team_short, {})
+	var player_name := str(selected_player.get("name", ""))
+	var is_confirmed := bool(team_confirmations.get(player_name, false))
+	confirm_button.text = "PLAYER CONFIRMED ✓" if is_confirmed else "CONFIRM PLAYER"
+	confirm_button.disabled = is_confirmed
 
 func _profile_value(profile: Dictionary, key: String) -> String:
 	var value = profile.get(key, "")
@@ -374,8 +397,18 @@ func _confirm_player() -> void:
 	if selected_player.is_empty():
 		selected_info.text = "Please select a player first."
 		return
+	var team_short := str(team_data.get("short_name", ""))
+	var player_name := str(selected_player.get("name", ""))
+	var team_confirmations: Dictionary = confirmed_players_by_team.get(team_short, {})
+	if bool(team_confirmations.get(player_name, false)):
+		_refresh_confirm_button()
+		return
+	team_confirmations[player_name] = true
+	confirmed_players_by_team[team_short] = team_confirmations
+	get_tree().root.set_meta("confirmed_players_by_team", confirmed_players_by_team)
 	get_tree().root.set_meta("selected_player", selected_player)
-	selected_info.text = str(selected_player.get("name", "")) + " selected for " + str(team_data.get("short_name", "")) + "."
+	selected_info.text = player_name + " confirmed for " + team_short + "."
+	_refresh_confirm_button()
 
 func _back_to_jersey() -> void:
 	get_tree().root.set_meta("return_to_jersey", true)
