@@ -1662,19 +1662,19 @@
           "jersey_number": 6,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1996-12-13",
             "batting_style": "Right hand Bat",
             "bowling_style": "Right-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 83,
+            "runs": 68,
+            "wickets": 93,
+            "batting_average": 17,
+            "strike_rate": 158.14,
+            "economy": 9.28
           },
           "ratings": {
             "batting": null,
@@ -1690,7 +1690,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/66b596157ac2d1312c94fcee8b5134a2.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/8ff6d6c1-e5a9-41c2-9453-e451c85d1813/avesh-khan/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/8ff6d6c1-e5a9-41c2-9453-e451c85d1813/avesh-khan/stats"
         },
         {
           "name": "Anrich Nortje",
@@ -4805,19 +4809,19 @@
           "jersey_number": 11,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1990-09-03",
             "batting_style": "Right-hand bat",
             "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 132,
+            "runs": 115,
+            "wickets": 145,
+            "batting_average": 6.05,
+            "strike_rate": 103.6,
+            "economy": 8.67
           },
           "ratings": {
             "batting": null,
@@ -4832,7 +4836,11 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260818/00551b4259825c20c245142aced25d54.png",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/0170bba0-ca72-4022-9351-3556801aed49/mohammed-shami/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/0170bba0-ca72-4022-9351-3556801aed49/mohammed-shami/stats"
         },
         {
           "name": "Ravi Bishnoi",
@@ -7582,19 +7590,19 @@
           "jersey_number": 4,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1991-05-27",
             "batting_style": "Left Handed Bat",
             "bowling_style": "Left-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 73,
+            "runs": 4,
+            "wickets": 72,
+            "batting_average": 0,
+            "strike_rate": 57.14,
+            "economy": 9.21
           },
           "ratings": {
             "batting": null,
@@ -7610,7 +7618,11 @@
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/522a8cae-88a4-4ba1-8f83-d386da8ba5dc/thangarasu-natarajan/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/522a8cae-88a4-4ba1-8f83-d386da8ba5dc/thangarasu-natarajan/stats"
         },
         {
           "name": "Khaleel Ahmed",
@@ -8438,19 +8450,19 @@
           "jersey_number": 25,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "South Africa",
+            "date_of_birth": "1995-05-25",
             "batting_style": "Left-hand bat",
             "bowling_style": "Right-arm Fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 101,
+            "runs": 262,
+            "wickets": 148,
+            "batting_average": 13.1,
+            "strike_rate": 109.62,
+            "economy": 8.8
           },
           "ratings": {
             "batting": null,
@@ -8466,7 +8478,11 @@
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
-          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/f21cfaa5-df44-40f5-aa73-49b66bd8e934/kagiso-rabada/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/f21cfaa5-df44-40f5-aa73-49b66bd8e934/kagiso-rabada/stats"
         },
         {
           "name": "Prasidh Krishna",
@@ -8557,19 +8573,19 @@
           "jersey_number": 8,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "West Indies",
+            "date_of_birth": "1991-11-05",
             "batting_style": "Right Handed Bat",
             "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 57,
+            "runs": 324,
+            "wickets": 70,
+            "batting_average": 12.46,
+            "strike_rate": 123.19,
+            "economy": 8.58
           },
           "ratings": {
             "batting": null,
@@ -8585,7 +8601,11 @@
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
-          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/5b6136f8-f26e-459c-b36a-469b0925a61a/jason-holder/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/5b6136f8-f26e-459c-b36a-469b0925a61a/jason-holder/stats"
         },
         {
           "name": "Harshal Patel",
@@ -8628,19 +8648,19 @@
           "jersey_number": 46,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1993-05-20",
             "batting_style": "Left Handed Bat",
             "bowling_style": "Right-arm leg-break.",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 124,
+            "runs": 1302,
+            "wickets": 32,
+            "batting_average": 23.67,
+            "strike_rate": 138.07,
+            "economy": 7.91
           },
           "ratings": {
             "batting": null,
@@ -8656,7 +8676,11 @@
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
-          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/9c8052c8-90e4-47a2-84fe-24987680f25d/rahul-tewatia/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/9c8052c8-90e4-47a2-84fe-24987680f25d/rahul-tewatia/stats"
         },
         {
           "name": "Washington Sundar",
@@ -8665,19 +8689,19 @@
           "jersey_number": 5,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1999-10-05",
             "batting_style": "Right-Handed",
             "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 83,
+            "runs": 888,
+            "wickets": 40,
+            "batting_average": 21.14,
+            "strike_rate": 135.37,
+            "economy": 7.77
           },
           "ratings": {
             "batting": null,
@@ -8693,7 +8717,11 @@
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
-          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/08f1c873-bfd0-438f-8b78-02286f5e96b1/washington-sundar/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/08f1c873-bfd0-438f-8b78-02286f5e96b1/washington-sundar/stats"
         },
         {
           "name": "Glenn Phillips",
