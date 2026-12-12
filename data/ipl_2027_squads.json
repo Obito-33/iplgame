@@ -593,14 +593,14 @@
         {
           "name": "Daryl Mitchell",
           "roster_status": "bought",
-          "role": "",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -617,7 +617,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Verified player profile",
+          "role_source_url": "https://www.cricbuzz.com/profiles/10713/mitchell",
+          "role_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/10713/mitchell"
         },
         {
           "name": "Karun Nair",
@@ -788,14 +792,14 @@
         {
           "name": "Simarjeet Singh",
           "roster_status": "bought",
-          "role": "",
+          "role": "Bowler",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -812,7 +816,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Verified player profile",
+          "role_source_url": "https://crex.com/player/simarjeet-singh-5PC/info",
+          "role_season": 2026,
+          "profile_style_source": "https://crex.com/player/simarjeet-singh-5PC/info"
         },
         {
           "name": "Ishant Sharma",
@@ -3934,14 +3942,14 @@
         {
           "name": "Ben Stokes",
           "roster_status": "bought",
-          "role": "",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -3958,7 +3966,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Verified player profile",
+          "role_source_url": "https://www.ecb.co.uk/england/men/players/1154",
+          "role_season": 2026,
+          "profile_style_source": "https://www.ecb.co.uk/england/men/players/1154"
         },
         {
           "name": "Vikalp Tiwari",
@@ -4773,14 +4785,14 @@
         {
           "name": "Deepak Hooda",
           "roster_status": "bought",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -4797,7 +4809,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Verified player profile",
+          "role_source_url": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats",
+          "role_season": 2026,
+          "profile_style_source": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats"
         },
         {
           "name": "Connor Esterhuizen",
@@ -7150,14 +7166,14 @@
         {
           "name": "Mayank Agarwal",
           "roster_status": "possible",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -7174,7 +7190,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Verified player profile",
+          "role_source_url": "https://www.cricbuzz.com/profiles/2195/Mayank-Agarwal",
+          "role_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/2195/Mayank-Agarwal"
         },
         {
           "name": "Anmolpreet Singh",
@@ -7241,14 +7261,14 @@
         {
           "name": "Abhimanyu Easwaran",
           "roster_status": "possible",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Leg-break googly",
             "height_cm": null
           },
           "career_stats": {
@@ -7265,19 +7285,23 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Verified player profile",
+          "role_source_url": "https://www.icc-cricket.com/rankings/64450/abhimanyu-easwaran?appview=true",
+          "role_season": 2026,
+          "profile_style_source": "https://www.icc-cricket.com/rankings/64450/abhimanyu-easwaran?appview=true"
         },
         {
           "name": "Dhruv Shorey",
           "roster_status": "possible",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -7294,7 +7318,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Verified player profile",
+          "role_source_url": "https://www.fancode.com/cricket/players/dhruv-shorey/8923",
+          "role_season": 2026,
+          "profile_style_source": "https://www.fancode.com/cricket/players/dhruv-shorey/8923"
         },
         {
           "name": "Krishnappa Gowtham",
@@ -8085,14 +8113,14 @@
         {
           "name": "Shamar Springer",
           "roster_status": "bought",
-          "role": "",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -8109,7 +8137,11 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Verified player profile",
+          "role_source_url": "https://www.icc-cricket.com/rankings/65287/shamar-springer",
+          "role_season": 2026,
+          "profile_style_source": "https://www.icc-cricket.com/rankings/65287/shamar-springer"
         },
         {
           "name": "Sukhdeep Singh Bajwa",
