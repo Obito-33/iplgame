@@ -91,10 +91,29 @@ func _add_hit_button(label_text: String, area: Rect2, action: String) -> void:
 func _on_menu_action(action: String) -> void:
 	if action == "EXIT":
 		get_tree().quit()
-	elif action == "PLAY MATCH" or action == "QUICK MATCH":
+\telif action == "PLAY MATCH" or action == "QUICK MATCH":
 		get_tree().change_scene_to_file("res://scenes/team_selection.tscn")
-	elif is_instance_valid(status_label):
-		status_label.text = action + "  •  COMING SOON"
+	elif action == "EXIT":
+		get_tree().quit()
+	else:
+		_open_feature(action)
+
+func _open_feature(action: String) -> void:
+	var descriptions := {
+		"TOURNAMENTS": "Tournament setup, league stages, playoffs and trophy progress.",
+		"WORLD CUP": "International teams, World Cup groups and tournament fixtures.",
+		"MULTIPLAYER": "Online rooms, player invitations and cross-device matches.",
+		"CAREER MODE": "Build a player career, improve skills and track your season.",
+		"DAILY REWARDS": "Daily login rewards and claim history.",
+		"EVENTS": "Limited-time cricket challenges and special events.",
+		"STORE": "Game cosmetics, kits and unlockable items.",
+		"MORE GAMES": "More JESUS TYSON games and experiences.",
+		"SETTINGS": "Game settings and accessibility options.",
+		"STATISTICS": "Your match records, team statistics and career numbers."
+	}
+	get_tree().root.set_meta("feature_title", action)
+	get_tree().root.set_meta("feature_description", str(descriptions.get(action, "This game section is being prepared.")))
+	get_tree().change_scene_to_file("res://scenes/feature_hub.tscn")
 
 func _load_menu_artwork() -> Texture2D:
 	var directory := DirAccess.open("res://assets")
