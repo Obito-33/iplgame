@@ -4988,7 +4988,7 @@
             "nationality": "New Zealand",
             "date_of_birth": "2002-05-06",
             "batting_style": "Right-handed",
-            "bowling_style": "Right-arm medium",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": 178
           },
           "career_stats": {
@@ -5009,12 +5009,17 @@
           "role_source": "Player profile / cricket board listing",
           "role_source_url": "https://www.aucklandcricket.co.nz/our-teams/aces-player-profiles/bevon-jacobs",
           "role_season": 2026,
-          "profile_style_source": "https://www.aucklandcricket.co.nz/our-teams/aces-player-profiles/bevon-jacobs",
-          "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.aucklandcricket.co.nz/our-teams/aces-player-profiles/bevon-jacobs",
+          "profile_style_source": "https://www.cricbuzz.com/profiles/52428/bevon-jacobs",
+          "profile_source": "Cricbuzz player profile",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/52428/bevon-jacobs",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source_season": 2026,
+          "nationality_source": "Cricbuzz player profile",
+          "nationality_source_url": "https://www.cricbuzz.com/profiles/52428/bevon-jacobs",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026
         },
         {
           "name": "Ben Stokes",
@@ -6152,9 +6157,9 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
+            "nationality": "South Africa",
+            "date_of_birth": "2001-05-31",
+            "batting_style": "Right-handed",
             "bowling_style": "",
             "height_cm": null
           },
@@ -6178,7 +6183,15 @@
           "role_season": 2026,
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Cricbuzz player profile",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/24622/connor-esterhuizen",
+          "profile_source_season": 2026,
+          "nationality_source": "Cricbuzz player profile",
+          "nationality_source_url": "https://www.cricbuzz.com/profiles/24622/connor-esterhuizen",
+          "nationality_source_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/24622/connor-esterhuizen",
+          "profile_style_season": 2026
         },
         {
           "name": "Rahul Tripathi",
@@ -6187,10 +6200,10 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "1991-03-02",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -6213,7 +6226,15 @@
           "role_season": 2026,
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Cricbuzz player profile",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/9012/r-tripathi-c",
+          "profile_source_season": 2026,
+          "nationality_source": "Cricbuzz player profile",
+          "nationality_source_url": "https://www.cricbuzz.com/profiles/9012/r-tripathi-c",
+          "nationality_source_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/9012/r-tripathi-c",
+          "profile_style_season": 2026
         },
         {
           "name": "Matheesha Pathirana",
@@ -7250,18 +7271,18 @@
           "jersey_number": 22,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "Right Handed Bat",
-            "bowling_style": "Right arm Offbreak",
+            "nationality": "India",
+            "date_of_birth": "1996-11-08",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
+            "matches": 9,
+            "runs": 92,
+            "wickets": 0,
+            "batting_average": 30.67,
+            "strike_rate": 133.34,
             "economy": null
           },
           "ratings": {
@@ -7278,10 +7299,20 @@
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.cricbuzz.com/profiles/10223/himmat-singh",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Cricbuzz player profile",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/10223/himmat-singh",
+          "profile_source_season": 2026,
+          "nationality_source": "Cricbuzz player profile",
+          "nationality_source_url": "https://www.cricbuzz.com/profiles/10223/himmat-singh",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "Cricbuzz IPL career statistics",
+          "career_stats_source_url": "https://www.cricbuzz.com/profiles/10223/himmat-singh",
+          "career_stats_season": 2026
         },
         {
           "name": "Sahil Parakh",
@@ -7290,18 +7321,18 @@
           "jersey_number": 7,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "Right Handed Bat",
-            "bowling_style": "Right-arm Legbreak",
+            "nationality": "India",
+            "date_of_birth": "2007-06-07",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
+            "matches": 4,
+            "runs": 46,
+            "wickets": 0,
+            "batting_average": 11.5,
+            "strike_rate": 139.4,
             "economy": null
           },
           "ratings": {
@@ -7318,10 +7349,20 @@
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.cricbuzz.com/profiles/1430465/sahil-parakh",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Cricbuzz player profile",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/1430465/sahil-parakh",
+          "profile_source_season": 2026,
+          "nationality_source": "Cricbuzz player profile",
+          "nationality_source_url": "https://www.cricbuzz.com/profiles/1430465/sahil-parakh",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "Cricbuzz IPL career statistics",
+          "career_stats_source_url": "https://www.cricbuzz.com/profiles/1430465/sahil-parakh",
+          "career_stats_season": 2026
         },
         {
           "name": "Mayank Markande",
@@ -8303,12 +8344,17 @@
           "role_source": "Cricket board / player profile",
           "role_source_url": "https://www.cricbuzz.com/profiles/51501/m-hemanth-reddy",
           "role_season": 2026,
-          "profile_style_source": "https://www.cricbuzz.com/profiles/51501/m-hemanth-reddy",
-          "profile_source": "Cricket board / player profile",
-          "profile_source_url": "https://www.cricbuzz.com/profiles/51501/m-hemanth-reddy",
+          "profile_style_source": "https://www.cricbuzz.com/profiles/51501/hemanth-reddy",
+          "profile_source": "Cricbuzz player profile",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/51501/hemanth-reddy",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source_season": 2026,
+          "nationality_source": "Cricbuzz player profile",
+          "nationality_source_url": "https://www.cricbuzz.com/profiles/51501/hemanth-reddy",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026
         },
         {
           "name": "Prashant Veer",
@@ -10311,12 +10357,17 @@
           "role_source": "Cricket board / player profile",
           "role_source_url": "https://en.wikipedia.org/wiki/Sineth_Jayawardena",
           "role_season": 2026,
-          "profile_style_source": "https://en.wikipedia.org/wiki/Sineth_Jayawardena",
-          "profile_source": "Cricket board / player profile",
-          "profile_source_url": "https://en.wikipedia.org/wiki/Sineth_Jayawardena",
+          "profile_style_source": "https://www.cricbuzz.com/profiles/52736/sineth-jayawardena",
+          "profile_source": "Cricbuzz player profile",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/52736/sineth-jayawardena",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source_season": 2026,
+          "nationality_source": "Cricbuzz player profile",
+          "nationality_source_url": "https://www.cricbuzz.com/profiles/52736/sineth-jayawardena",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026
         },
         {
           "name": "Shamar Springer",
@@ -10349,16 +10400,16 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.icc-cricket.com/rankings/65287/shamar-springer",
           "role_season": 2026,
-          "profile_style_source": "https://www.icc-cricket.com/rankings/65287/shamar-springer",
+          "profile_style_source": "https://www.cricbuzz.com/profiles/11223/shamar-springer",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
           "roster_status_season": 2027,
-          "profile_source": "ICC player profile",
-          "profile_source_url": "https://www.icc-cricket.com/rankings/65287/shamar-springer",
+          "profile_source": "Cricbuzz player profile",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/11223/shamar-springer",
           "profile_source_season": 2026,
           "profile_style_season": 2026,
-          "nationality_source": "ICC player profile",
-          "nationality_source_url": "https://www.icc-cricket.com/rankings/65287/shamar-springer",
+          "nationality_source": "Cricbuzz player profile",
+          "nationality_source_url": "https://www.cricbuzz.com/profiles/11223/shamar-springer",
           "nationality_source_season": 2026
         },
         {
