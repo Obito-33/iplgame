@@ -30,11 +30,18 @@ func _validate_database() -> void:
 	var total := 0
 	var errors := 0
 	var role_count := 0
+	var role_source_count := 0
 	var number_count := 0
+	var number_source_count := 0
 	var style_count := 0
+	var style_source_count := 0
 	var profile_count := 0
+	var complete_profile_count := 0
+	var profile_source_count := 0
 	var stats_count := 0
+	var stats_source_count := 0
 	var photo_count := 0
+	var photo_source_count := 0
 
 	print("JESUS TYSON 2027 - SQUAD DATABASE CHECK")
 	for team in teams:
@@ -96,6 +103,11 @@ func _validate_database() -> void:
 
 			if not role.is_empty():
 				role_count += 1
+				if str(player.get("role_source_url", "")).is_empty():
+					push_error("Role source missing for " + player_name)
+					errors += 1
+				else:
+					role_source_count += 1
 			if number != null:
 				var numeric_number := float(number)
 				if typeof(number) not in [TYPE_INT, TYPE_FLOAT] or not is_equal_approx(numeric_number, round(numeric_number)) or numeric_number < 0.0 or numeric_number > 999.0:
@@ -103,14 +115,42 @@ func _validate_database() -> void:
 					errors += 1
 				else:
 					number_count += 1
+					if str(player.get("jersey_number_source", "")).is_empty():
+						push_error("Jersey number source missing for " + player_name)
+						errors += 1
+					else:
+						number_source_count += 1
 			if has_styles:
 				style_count += 1
-			if has_profile:
+				if str(player.get("profile_style_source", "")).is_empty():
+					push_error("Batting/bowling style source missing for " + player_name)
+					errors += 1
+				else:
+					style_source_count += 1
+			var has_any_profile := not str(profile.get("nationality", "")).is_empty() or not str(profile.get("date_of_birth", "")).is_empty() or profile.get("height_cm", null) != null
+			if has_any_profile:
 				profile_count += 1
+				if str(player.get("profile_source_url", "")).is_empty():
+					push_error("Biography source missing for " + player_name)
+					errors += 1
+				else:
+					profile_source_count += 1
+			if has_profile:
+				complete_profile_count += 1
 			if has_stats:
 				stats_count += 1
+				if str(player.get("career_stats_source_url", "")).is_empty():
+					push_error("Career statistics source missing for " + player_name)
+					errors += 1
+				else:
+					stats_source_count += 1
 			if not photo_url.is_empty() or not photo_path.is_empty():
 				photo_count += 1
+				if str(player.get("photo_source_url", "")).is_empty() and str(player.get("photo_credit", "")).is_empty():
+					push_error("Photo attribution missing for " + player_name)
+					errors += 1
+				else:
+					photo_source_count += 1
 				if not photo_url.is_empty() and not photo_url.begins_with("https://"):
 					push_error("Photo URL must use HTTPS for " + player_name)
 					errors += 1
@@ -123,11 +163,12 @@ func _validate_database() -> void:
 		errors += 1
 
 	print("TOTAL PLAYERS: " + str(total))
-	print("ROLES: " + str(role_count) + "/" + str(total))
-	print("JERSEY NUMBERS: " + str(number_count) + "/" + str(total))
-	print("BATTING + BOWLING STYLES: " + str(style_count) + "/" + str(total))
-	print("COMPLETE BIO PROFILES: " + str(profile_count) + "/" + str(total))
-	print("CAREER STAT PROFILES: " + str(stats_count) + "/" + str(total))
-	print("PLAYER PHOTO SOURCES: " + str(photo_count) + "/" + str(total))
+	print("ROLES / SOURCES: " + str(role_count) + "/" + str(role_source_count))
+	print("JERSEY NUMBERS / SOURCES: " + str(number_count) + "/" + str(number_source_count))
+	print("BATTING + BOWLING STYLES / SOURCES: " + str(style_count) + "/" + str(style_source_count))
+	print("BIO DETAILS / SOURCES: " + str(profile_count) + "/" + str(profile_source_count))
+	print("COMPLETE BIO PROFILES: " + str(complete_profile_count) + "/" + str(total))
+	print("CAREER STATS / SOURCES: " + str(stats_count) + "/" + str(stats_source_count))
+	print("PLAYER PHOTOS / ATTRIBUTION: " + str(photo_count) + "/" + str(photo_source_count))
 	print("VALIDATION ERRORS: " + str(errors))
 	quit(1 if errors > 0 else 0)
