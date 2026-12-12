@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="JESUS TYSON IPL GAME 2026"
+config/name="JESUS TYSON 2027"
 run/main_scene="res://scenes/main_menu.tscn"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 
