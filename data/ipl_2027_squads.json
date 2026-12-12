@@ -4835,19 +4835,19 @@
           "jersey_number": 56,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "2000-09-05",
             "batting_style": "Right-hand bat",
             "bowling_style": "Right-Arm Leg-Spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 86,
+            "runs": 45,
+            "wickets": 83,
+            "batting_average": 3.75,
+            "strike_rate": 65.22,
+            "economy": 8.36
           },
           "ratings": {
             "batting": null,
@@ -4863,7 +4863,11 @@
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
-          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/8adfc8aa-d61a-4324-abcf-9e07052e1ec9/ravi-bishnoi/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/8adfc8aa-d61a-4324-abcf-9e07052e1ec9/ravi-bishnoi/stats"
         },
         {
           "name": "Sandeep Sharma",
@@ -6514,19 +6518,19 @@
           "jersey_number": 3,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1990-07-23",
             "batting_style": "Right-Handed",
             "bowling_style": "Right-Arm Leg-Spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 188,
+            "runs": 37,
+            "wickets": 233,
+            "batting_average": 5.29,
+            "strike_rate": 43.02,
+            "economy": 8.05
           },
           "ratings": {
             "batting": null,
@@ -6542,7 +6546,11 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/9731c36a-21dd-4f26-aeb8-b54dbef5b432/yuzvendra-chahal/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/9731c36a-21dd-4f26-aeb8-b54dbef5b432/yuzvendra-chahal/stats"
         },
         {
           "name": "Marcus Stoinis",
@@ -8434,19 +8442,19 @@
           "jersey_number": 43,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1996-02-19",
             "batting_style": "Right Handed",
             "bowling_style": "Right-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 78,
+            "runs": 15,
+            "wickets": 90,
+            "batting_average": 5,
+            "strike_rate": 46.88,
+            "economy": 8.99
           },
           "ratings": {
             "batting": null,
@@ -8462,7 +8470,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/a59a1510497c37689aed5691a66e1918.jpg",
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
-          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/9231b458-2a37-46e5-8f0a-0afee38fc97b/prasidh-krishna/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/9231b458-2a37-46e5-8f0a-0afee38fc97b/prasidh-krishna/stats"
         },
         {
           "name": "Sai Sudharsan",
