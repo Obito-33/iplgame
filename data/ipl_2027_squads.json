@@ -417,7 +417,7 @@
           "name": "Quinton de Kock",
           "roster_status": "retained",
           "role": "Wicketkeeper-Batter",
-          "jersey_number": 27,
+          "jersey_number": 12,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -489,7 +489,7 @@
           "name": "Raj Bawa",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 12,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -516,7 +516,9 @@
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
-          "photo_url": "https://img.ipl.com/upload/20251219/6afc039cb9c8c91100521440a57865e2.jpg"
+          "photo_url": "https://img.ipl.com/upload/20251219/6afc039cb9c8c91100521440a57865e2.jpg",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Ashwani Kumar",
@@ -627,7 +629,7 @@
           "name": "Karun Nair",
           "roster_status": "bought",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 69,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -655,7 +657,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/0ec9ba224ab26f043c00274c16deda77.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Trent Boult",
@@ -697,7 +701,7 @@
           "name": "Nehal Wadhera",
           "roster_status": "bought",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 19,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -725,7 +729,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251107/9acdc77cda3bb27901076829a8bc6ffa.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Abishek Porel",
@@ -767,7 +773,7 @@
           "name": "Umran Malik",
           "roster_status": "bought",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 24,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -793,7 +799,9 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Simarjeet Singh",
@@ -832,7 +840,7 @@
           "name": "Ishant Sharma",
           "roster_status": "bought",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 29,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -858,7 +866,9 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Hardik Tamore",
@@ -980,7 +990,7 @@
           "name": "Kartik Sharma",
           "roster_status": "retained",
           "role": "Wicketkeeper-batter",
-          "jersey_number": null,
+          "jersey_number": 26,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -1008,7 +1018,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260812/519906bdc464bd37e2150dd09a26ec68.png",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Liam Livingstone",
@@ -1118,7 +1130,7 @@
           "name": "Rahul Chahar",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 17,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -1146,13 +1158,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251104/2d4b01611b06f4690439fc2038a97654.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Anshul Kamboj",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 47,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -1180,7 +1194,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/d06eece33de71202c0d32058ebc29cb0.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Jack Edwards",
@@ -1221,7 +1237,7 @@
           "name": "Gurjapneet Singh",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 9,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -1249,7 +1265,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251104/efe2728500087d85df0d7568a5df3d9b.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Dewald Brevis",
@@ -1289,7 +1307,7 @@
           "name": "Akeal Hosein",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 7,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -1317,7 +1335,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251230/a3c09b5de0eeca46abfee69764d37ba4.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Jamie Overton",
@@ -1421,7 +1441,7 @@
           "name": "Ayush Mhatre",
           "roster_status": "retained",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 56,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -1449,13 +1469,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251104/678aa72f11c728b247221b874e3b6521.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Ramakrishna Ghosh",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 1,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -1483,13 +1505,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260112/46b0cd7eb76ed453c534d4ec2310f9fb.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Urvil Patel",
           "roster_status": "retained",
           "role": "Wicketkeeper-batter",
-          "jersey_number": null,
+          "jersey_number": 37,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -1517,13 +1541,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/63f544e6d33ca834667b24b539a0478f.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Mukesh Choudhary",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 90,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -1551,7 +1577,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260402/e38ff5a327f9d6cd0d802eae8a7e844a.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Avesh Khan",
@@ -1992,7 +2020,7 @@
           "name": "Devdutt Padikkal",
           "roster_status": "retained",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 37,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -2020,7 +2048,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/781200914f29f36fdd1dbdb7b1a718e2.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Venkatesh Iyer",
@@ -2134,7 +2164,7 @@
           "name": "Kanishk Chouhan",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 15,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -2162,7 +2192,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/fdf84e42c1cf45232d5886eae8c18009.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Vicky Ostwal",
@@ -2238,7 +2270,7 @@
           "name": "Bhuvneshwar Kumar",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 15,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -2266,7 +2298,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260813/28a3ceca72914ab8657010a4cbc10c29.png",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Rasikh Salam Dar",
@@ -2586,7 +2620,7 @@
           "name": "Akash Madhwal",
           "roster_status": "possible",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 25,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -2614,7 +2648,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250926/992edc18de72fd5139ab46145d93f323.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         }
       ]
     },
@@ -2871,7 +2907,7 @@
           "name": "Mukul Choudhary",
           "roster_status": "retained",
           "role": "Wicketkeeper-batter",
-          "jersey_number": null,
+          "jersey_number": 11,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -2899,7 +2935,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/ca58211e6f3912fc6238b72911b0c0bb.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Sam Curran",
@@ -3186,7 +3224,7 @@
           "name": "Akash Singh",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 15,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3214,7 +3252,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/0a31e80711700e6a9a97e10604560a43.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Arjun Tendulkar",
@@ -3466,7 +3506,7 @@
           "name": "Cameron Green",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 42,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3494,7 +3534,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260206/d9be1e65bf16db344f42e3b25d54c773.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Rinku Singh",
@@ -3536,7 +3578,7 @@
           "name": "Sunil Narine",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 74,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3564,13 +3606,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250811/a46578c86befc0714d0a431bbd58573f.png",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Varun Chakravarthy",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 29,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3598,7 +3642,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/845ab75bbfb5d5319337a22e5e70a5f8.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Harshit Rana",
@@ -3637,7 +3683,7 @@
           "name": "Ramandeep Singh",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 17,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3665,13 +3711,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251031/3008b5340b79bcdc95b6aa87ce57a866.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Angkrish Raghuvanshi",
           "roster_status": "retained",
           "role": "Wicketkeeper-batter",
-          "jersey_number": null,
+          "jersey_number": 18,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3699,13 +3747,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251031/f71b89934cd9f214e18e348471abbe0c.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Finn Allen",
           "roster_status": "retained",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 16,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3733,13 +3783,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260209/900de5fb1816c935e5a6248274137223.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Vaibhav Arora",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 45,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3767,13 +3819,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/a31b89a26dc7a7fb3e08fc3d0955bd3c.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Tim Seifert",
           "roster_status": "retained",
           "role": "Wicketkeeper-batter",
-          "jersey_number": null,
+          "jersey_number": 43,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3801,13 +3855,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251104/77f7baecbc26ee4473496589f9ce093a.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Rovman Powell",
           "roster_status": "retained",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 52,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3835,13 +3891,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251113/023e1e031990864856654afe111d8e74.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Manish Pandey",
           "roster_status": "retained",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 9,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3869,13 +3927,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250918/0692398a568b3d8d7ac21b030e82e023.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Anukul Roy",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 6,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3903,13 +3963,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251031/1e143bc63ef202b782b9a4ac938f661f.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Kartik Tyagi",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 9,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3937,13 +3999,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/c62b931f31c1b0504f233a88c29e6f21.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Sarthak Ranjan",
           "roster_status": "retained",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 4,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -3971,13 +4035,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/56e88b118f1a6413e5f976744c5d17eb.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Prashant Solanki",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 45,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4005,13 +4071,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/66e3d31ee4dd0eca4bbaa00d56e4f562.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Saurabh Dubey",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 24,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4039,13 +4107,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260401/ba18012f3a41395c9a1e7b6240dfe680.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Shimron Hetmyer",
           "roster_status": "bought",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 2,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4073,7 +4143,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260407/207941cc18d6d4cea4baf87d06519cd3.jpg",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Bevon Jacobs",
@@ -4395,7 +4467,7 @@
           "name": "Ravindra Jadeja",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 8,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4423,13 +4495,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251222/0c9d20f83897a8dd8dfb6f657f71b22d.jpg",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Dhruv Jurel",
           "roster_status": "retained",
           "role": "Wicketkeeper-batter",
-          "jersey_number": null,
+          "jersey_number": 21,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4457,13 +4531,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251225/14dc8325f08e40007d67e6a2de210d97.jpg",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Jofra Archer",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 22,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4491,7 +4567,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260805/a43c15429e764684f8f5de1ee84b141f.png",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Mohammed Shami",
@@ -4531,7 +4609,7 @@
           "name": "Ravi Bishnoi",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 56,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4559,13 +4637,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20241017/4de0874f332bc0d1cefd2f7cbc58bae0.jpg",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Sandeep Sharma",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 20,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4593,13 +4673,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/65e8f8ec1b49cde654207c8aa3abf41d.jpg",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Nandre Burger",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 71,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4627,13 +4709,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251112/ae99d9adef1c550734f7f1bf09f26f2b.jpg",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Dasun Shanaka",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 7,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4659,13 +4743,15 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Vaibhav Sooryavanshi",
           "roster_status": "retained",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 12,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4693,13 +4779,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251017/201eb68b5b4c1e6abba472bb74c47379.jpg",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Sushant Mishra",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 32,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4725,13 +4813,15 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Shubham Dubey",
           "roster_status": "retained",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 27,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4759,7 +4849,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260407/530e07132c9ea74778101f979dcc1d97.jpg",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Donovan Ferreira",
@@ -4897,7 +4989,7 @@
           "name": "Yash Raj Punja",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 14,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4923,13 +5015,15 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Brijesh Sharma",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 16,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4955,13 +5049,15 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Rachin Ravindra",
           "roster_status": "bought",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 8,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -4987,7 +5083,9 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Deepak Hooda",
@@ -5090,7 +5188,7 @@
           "name": "Matheesha Pathirana",
           "roster_status": "bought",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 81,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -5116,7 +5214,9 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Uday Saharan",
@@ -5583,7 +5683,7 @@
           "name": "Madhav Tiwari",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 10,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -5611,7 +5711,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/02cd64cae109317fad57e51d9e37a327.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Zeeshan Ansari",
@@ -5651,7 +5753,7 @@
           "name": "Vipraj Nigam",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 28,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -5679,13 +5781,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251016/b64f3b8f00c75547ded934cd9139d21d.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Tripurana Vijay",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 50,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -5713,7 +5817,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/d258c9034cf58532b81f33ca417fa8b3.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Pathum Nissanka",
@@ -5857,7 +5963,7 @@
           "name": "Tushar Deshpande",
           "roster_status": "bought",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 24,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -5883,7 +5989,9 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Jaydev Unadkat",
@@ -5923,7 +6031,7 @@
           "name": "Himmat Singh",
           "roster_status": "bought",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 22,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -5951,13 +6059,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/d849c59a406976476346929e1fb07815.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Sahil Parakh",
           "roster_status": "bought",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 7,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -5985,13 +6095,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251222/2690d8e3e70b756b5fc20c8438daac7e.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Mayank Markande",
           "roster_status": "bought",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 22,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6017,7 +6129,9 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         }
       ]
     },
@@ -6107,7 +6221,7 @@
           "name": "Yuzvendra Chahal",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 3,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6135,13 +6249,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251222/9fd327e2be2c5f288262aeb863108070.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Marcus Stoinis",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 17,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6169,7 +6285,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251121/d2001510af0d231a23b497e97693aba1.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Marco Jansen",
@@ -6211,7 +6329,7 @@
           "name": "Shashank Singh",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 27,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6239,7 +6357,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251107/dcb79098997144549239d905f7bff507.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Ben Dwarshuis",
@@ -6277,7 +6397,7 @@
           "name": "Prabhsimran Singh",
           "roster_status": "retained",
           "role": "Wicketkeeper-batter",
-          "jersey_number": null,
+          "jersey_number": 84,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6305,13 +6425,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251107/3a852169369e34001e6fe41462c43af2.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Priyansh Arya",
           "roster_status": "retained",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 18,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6339,13 +6461,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251107/c608c2af8a56176db78d16f60e8d57b5.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Cooper Connolly",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 9,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6373,7 +6497,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251110/d72780546dfffb565ab6a7701d71c1d9.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Azmatullah Omarzai",
@@ -6415,7 +6541,7 @@
           "name": "Vijaykumar Vyshak",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 31,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6443,13 +6569,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251107/981b7b71ad3bebda206b463e70c9c176.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Yash Thakur",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 9,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6477,13 +6605,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251107/a5ebca40475b41244dc3b632787a4fef.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Harpreet Brar",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 95,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6511,13 +6641,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251107/6a113cc49ead8551563d50550117e277.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Vishnu Vinod",
           "roster_status": "retained",
           "role": "Wicketkeeper-batter",
-          "jersey_number": null,
+          "jersey_number": 22,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6545,7 +6677,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251107/a54322cc6903ad425d09fd7b38d9b353.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Xavier Bartlett",
@@ -6587,7 +6721,7 @@
           "name": "Musheer Khan",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 97,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6615,13 +6749,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251107/ddf1f3837dc4794e528fc43416f2d36a.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Harnoor Singh",
           "roster_status": "retained",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 40,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6650,13 +6786,15 @@
           "role_season": 2026,
           "profile_style_source": "https://www.icc-cricket.com/rankings/89196/harnoor-singh",
           "photo_url": "https://img.ipl.com/upload/20251202/23c1821655e7f6dbfd390f15f848f39c.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Suryansh Shedge",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 5,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -6684,7 +6822,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250922/c4636eb348f65e2289f52556c164220b.png",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Arab Gul",
@@ -7074,7 +7214,7 @@
           "name": "T Natarajan",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 4,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -7102,13 +7242,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/0b130719d8776f3f10660dbb1eba70b3.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Khaleel Ahmed",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 71,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -7136,7 +7278,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260629/dd2667064fd39e64fc8f72cf864e35e8.png",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Nathan Ellis",
@@ -7351,7 +7495,7 @@
           "name": "R Smaran",
           "roster_status": "retained",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 10,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -7382,7 +7526,9 @@
           "profile_source": "Player profile / cricket board listing",
           "profile_source_url": "https://www.bcci.tv/players/1bbc0f40-6802-4af3-bb36-034015a2aa2f/ravichandran-smaran/videos",
           "photo_url": "https://img.ipl.com/upload/20251106/f2fbfbd8e78f00f46b07235cccc44e07.jpg",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Praful Hinge",
@@ -7460,7 +7606,7 @@
           "name": "Shivang Kumar",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 8,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -7488,13 +7634,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/03f07d241f98766addc9bcfe1ef48dfe.jpg",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Krains Fuletra",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 12,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -7522,7 +7670,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/b5b17968f44e633dce68fd375e0c91fc.jpg",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Mayank Agarwal",
@@ -7884,7 +8034,7 @@
           "name": "Kagiso Rabada",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 25,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -7912,7 +8062,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/a939c542f94769bd7d9619745385ca61.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Prasidh Krishna",
@@ -7990,7 +8142,7 @@
           "name": "Jason Holder",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 8,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -8018,7 +8170,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/ae5b57d0c538491585a1db697f4de6ea.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Harshal Patel",
@@ -8058,7 +8212,7 @@
           "name": "Rahul Tewatia",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 46,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -8086,13 +8240,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251108/6e9826ff5d8d3a44b4d71578824d4cc9.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Washington Sundar",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 5,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -8120,13 +8276,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/0ba44ce89ce3b3d8c5a1f572d888b687.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Glenn Phillips",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 23,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -8154,7 +8312,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/70da20489154295a48a45194633aa222.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Tom Banton",
@@ -8256,7 +8416,7 @@
           "name": "Arshad Khan",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 20,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -8284,13 +8444,15 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251108/c71ef2f18a554c6f03e1082e9657bfbe.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Ashok Sharma",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 11,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -8318,7 +8480,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/909c9679f6de3cda3e4baf5c25221221.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Jayant Yadav",
@@ -8388,7 +8552,7 @@
           "name": "Manav Suthar",
           "roster_status": "retained",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 35,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -8416,7 +8580,9 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251108/b0c9f5122cd6aade2690deb741d73554.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Anuj Rawat",
