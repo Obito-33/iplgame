@@ -10,6 +10,8 @@ var player_list: VBoxContainer
 var jersey_name: Label
 var jersey_number: Label
 var selected_info: Label
+var player_portrait: TextureRect
+var portrait_fallback: Label
 var count_label: Label
 var filter_status := "all"
 var all_players: Array = []
@@ -143,6 +145,19 @@ func _build_screen() -> void:
 	jersey_box.alignment = BoxContainer.ALIGNMENT_CENTER
 	jersey_box.add_theme_constant_override("separation", 15)
 	jersey_panel.add_child(jersey_box)
+	player_portrait = TextureRect.new()
+	player_portrait.custom_minimum_size = Vector2(112, 112)
+	player_portrait.expand_mode = TextureRect.EXPAND_FIT_WIDTH_PROPORTIONAL
+	player_portrait.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+	player_portrait.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	jersey_box.add_child(player_portrait)
+	portrait_fallback = Label.new()
+	portrait_fallback.text = "PLAYER"
+	portrait_fallback.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	portrait_fallback.add_theme_color_override("font_color", Color.WHITE)
+	portrait_fallback.add_theme_font_size_override("font_size", 16)
+	jersey_box.add_child(portrait_fallback)
+
 	var team_code := Label.new()
 	team_code.text = str(team_data.get("short_name", ""))
 	team_code.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -195,9 +210,8 @@ func _refresh_players() -> void:
 		row.custom_minimum_size = Vector2(0, 48)
 		row.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		var role := str(player.get("role", ""))
-		var label := str(player.get("name", "Unknown"))
-		if not role.is_empty():
-			label += "  •  " + role
+		var role_text := role if not role.is_empty() else "Role not verified"
+		var label := str(player.get("name", "Unknown")) + "  •  " + role_text
 		label += "     [" + status.to_upper() + "]"
 		row.text = label
 		row.alignment = HORIZONTAL_ALIGNMENT_LEFT
@@ -212,7 +226,30 @@ func _select_player(player: Dictionary) -> void:
 	jersey_number.text = str(number) if number != null else "--"
 	var status := str(player.get("roster_status", "unknown")).to_upper()
 	var role := str(player.get("role", ""))
-	selected_info.text = status + ("  •  " + role if not role.is_empty() else "") + "\nJersey number: " + jersey_number.text
+	var role_text := role if not role.is_empty() else "Role not verified"
+	selected_info.text = status + "  •  " + role_text + "\nJersey number: " + jersey_number.text
+	_update_portrait(player)
+
+func _update_portrait(player: Dictionary) -> void:
+	var player_name := str(player.get("name", "Player"))
+	var name_parts := player_name.split(" ", false)
+	var initials := ""
+	for part in name_parts:
+		if not part.is_empty():
+			initials += part.substr(0, 1).to_upper()
+			if initials.length() >= 2:
+				break
+	portrait_fallback.text = initials if not initials.is_empty() else "?"
+	player_portrait.texture = null
+	player_portrait.visible = false
+	portrait_fallback.visible = true
+	var photo_path := str(player.get("photo", ""))
+	if not photo_path.is_empty() and ResourceLoader.exists(photo_path):
+		var texture = load(photo_path)
+		if texture is Texture2D:
+			player_portrait.texture = texture
+			player_portrait.visible = true
+			portrait_fallback.visible = false
 
 func _confirm_player() -> void:
 	if selected_player.is_empty():
