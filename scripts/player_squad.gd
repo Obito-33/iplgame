@@ -280,6 +280,9 @@ func _select_player(player: Dictionary) -> void:
 	var number_note := "Verified IPL number (" + number_season + ")" if number != null and not number_source.is_empty() else "Not verified"
 	selected_info.text += "\nJersey number: " + jersey_number.text + "  •  " + number_note
 	selected_info.text += "\nPhoto: " + ("Available" if not str(player.get("photo_url", "")).is_empty() or not str(player.get("photo", "")).is_empty() else "Not available")
+	var photo_credit := str(player.get("photo_credit", ""))
+	if not photo_credit.is_empty():
+		selected_info.text += "\nPhoto credit: " + photo_credit
 	_update_portrait(player)
 
 func _profile_value(profile: Dictionary, key: String) -> String:
