@@ -113,8 +113,7 @@ func _team_card(team: Dictionary) -> Button:
 	button.custom_minimum_size = Vector2(218, 190)
 	button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	button.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	button.text = team["short"] + "\n\n" + team["name"] + "\n" + team["colors"] + "\n\nSELECT"
-	button.add_theme_font_size_override("font_size", 15)
+	button.text = ""
 	button.add_theme_color_override("font_color", Color.WHITE)
 
 	var normal := StyleBoxFlat.new()
@@ -122,10 +121,10 @@ func _team_card(team: Dictionary) -> Button:
 	normal.border_color = team["accent"]
 	normal.set_border_width_all(2)
 	normal.set_corner_radius_all(14)
-	normal.content_margin_left = 10
-	normal.content_margin_right = 10
-	normal.content_margin_top = 12
-	normal.content_margin_bottom = 12
+	normal.content_margin_left = 8
+	normal.content_margin_right = 8
+	normal.content_margin_top = 8
+	normal.content_margin_bottom = 8
 	button.add_theme_stylebox_override("normal", normal)
 
 	var hover := normal.duplicate() as StyleBoxFlat
@@ -133,9 +132,64 @@ func _team_card(team: Dictionary) -> Button:
 	hover.border_color = team["accent"].lightened(0.25)
 	button.add_theme_stylebox_override("hover", hover)
 
-	var pressed := normal.duplicate() as StyleBoxFlat
-	pressed.bg_color = team["accent"].darkened(0.35)
-	button.add_theme_stylebox_override("pressed", pressed)
+	var selected_style := normal.duplicate() as StyleBoxFlat
+	selected_style.bg_color = team["accent"].darkened(0.38)
+	selected_style.border_color = team["accent"].lightened(0.3)
+	button.add_theme_stylebox_override("pressed", selected_style)
+
+	var content := VBoxContainer.new()
+	content.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	content.add_theme_constant_override("separation", 5)
+	content.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	button.add_child(content)
+
+	var badge_holder := CenterContainer.new()
+	badge_holder.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	badge_holder.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	content.add_child(badge_holder)
+
+	var badge := Label.new()
+	badge.text = team["short"]
+	badge.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	badge.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	badge.custom_minimum_size = Vector2(76, 76)
+	badge.add_theme_font_size_override("font_size", 25)
+	badge.add_theme_color_override("font_color", Color.WHITE)
+	badge.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var badge_style := StyleBoxFlat.new()
+	badge_style.bg_color = team["accent"]
+	badge_style.set_corner_radius_all(38)
+	badge_style.set_border_width_all(3)
+	badge_style.border_color = Color.WHITE
+	badge.add_theme_stylebox_override("normal", badge_style)
+	badge_holder.add_child(badge)
+
+	var name_label := Label.new()
+	name_label.text = team["name"]
+	name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	name_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	name_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	name_label.add_theme_font_size_override("font_size", 13)
+	name_label.add_theme_color_override("font_color", Color.WHITE)
+	name_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	content.add_child(name_label)
+
+	var colors_label := Label.new()
+	colors_label.text = team["colors"]
+	colors_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	colors_label.add_theme_font_size_override("font_size", 11)
+	colors_label.add_theme_color_override("font_color", team["accent"].lightened(0.35))
+	colors_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	content.add_child(colors_label)
+
+	var select_label := Label.new()
+	select_label.text = "SELECT TEAM"
+	select_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	select_label.add_theme_font_size_override("font_size", 10)
+	select_label.add_theme_color_override("font_color", Color("#B8C7DA"))
+	select_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	content.add_child(select_label)
+
 	return button
 
 func _select_team(team_name: String) -> void:
