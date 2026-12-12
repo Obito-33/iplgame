@@ -2975,19 +2975,19 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "Australia",
+            "date_of_birth": "1991-10-20",
             "batting_style": "",
             "bowling_style": "",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 68,
+            "runs": 1855,
+            "wickets": 37,
+            "batting_average": 30.92,
+            "strike_rate": 148.52,
+            "economy": 8.52
           },
           "ratings": {
             "batting": null,
@@ -2998,7 +2998,11 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/74998d14-9418-4452-8c45-91e706bfc9f2/mitch-marsh/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/74998d14-9418-4452-8c45-91e706bfc9f2/mitch-marsh/stats"
         },
         {
           "name": "Mukul Choudhary",
