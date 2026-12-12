@@ -45,6 +45,22 @@ func _run_test() -> void:
 		quit(1)
 		return
 
+	squad.call("_set_filter", "retained")
+	if not squad.count_label.text.begins_with("16 PLAYERS SHOWN"):
+		push_error("Retained filter should show 16 official MI players; got: " + squad.count_label.text)
+		quit(1)
+		return
+	squad.call("_set_filter", "unconfirmed")
+	if not squad.count_label.text.begins_with("9 PLAYERS SHOWN"):
+		push_error("Unconfirmed filter should show 9 MI candidates; got: " + squad.count_label.text)
+		quit(1)
+		return
+	squad.call("_set_filter", "all")
+	if not squad.count_label.text.begins_with("25 PLAYERS SHOWN"):
+		push_error("All filter should show all 25 MI records; got: " + squad.count_label.text)
+		quit(1)
+		return
+
 	print("PLAYER SQUAD INTERACTION CHECK PASSED")
 	squad.queue_free()
 	quit(0)
