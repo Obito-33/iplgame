@@ -1,0 +1,226 @@
+extends Control
+
+const NAVY := Color("#07152D")
+const PANEL := Color("#10294B")
+const GOLD := Color("#FFC928")
+
+var team_data: Dictionary = {}
+var selected_player: Dictionary = {}
+var player_list: VBoxContainer
+var jersey_name: Label
+var jersey_number: Label
+var selected_info: Label
+var count_label: Label
+var filter_status := "all"
+var all_players: Array = []
+
+func _ready() -> void:
+	_load_team()
+	_build_screen()
+	_refresh_players()
+
+func _load_team() -> void:
+	var selected_short := str(get_tree().root.get_meta("selected_team_short", "MI"))
+	var file := FileAccess.open("res://data/ipl_2027_squads.json", FileAccess.READ)
+	if file == null:
+		push_error("Could not open IPL squad database.")
+		return
+	var parsed = JSON.parse_string(file.get_as_text())
+	if typeof(parsed) != TYPE_DICTIONARY:
+		push_error("IPL squad database JSON is invalid.")
+		return
+	for team in parsed.get("teams", []):
+		if str(team.get("short_name", "")) == selected_short:
+			team_data = team
+			all_players = team.get("players", [])
+			break
+	if team_data.is_empty():
+		push_warning("Selected team was not found in squad database: " + selected_short)
+
+func _build_screen() -> void:
+	var bg := ColorRect.new()
+	bg.color = NAVY
+	bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	add_child(bg)
+
+	var margin := MarginContainer.new()
+	margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	margin.add_theme_constant_override("margin_left", 28)
+	margin.add_theme_constant_override("margin_right", 28)
+	margin.add_theme_constant_override("margin_top", 20)
+	margin.add_theme_constant_override("margin_bottom", 20)
+	add_child(margin)
+
+	var layout := VBoxContainer.new()
+	layout.add_theme_constant_override("separation", 12)
+	margin.add_child(layout)
+
+	var top := HBoxContainer.new()
+	layout.add_child(top)
+	var back := Button.new()
+	back.text = "‹  BACK TO JERSEY"
+	back.custom_minimum_size = Vector2(170, 42)
+	back.pressed.connect(_back_to_jersey)
+	top.add_child(back)
+	var spacer := Control.new()
+	spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	top.add_child(spacer)
+	var brand := Label.new()
+	brand.text = "JESUSTYSON  •  IPL 2027"
+	brand.add_theme_color_override("font_color", GOLD)
+	brand.add_theme_font_size_override("font_size", 17)
+	top.add_child(brand)
+
+	var heading := Label.new()
+	heading.text = str(team_data.get("name", "TEAM")).to_upper() + "  •  PLAYER SQUAD"
+	heading.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	heading.add_theme_color_override("font_color", Color.WHITE)
+	heading.add_theme_font_size_override("font_size", 27)
+	layout.add_child(heading)
+
+	var body := HBoxContainer.new()
+	body.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	body.add_theme_constant_override("separation", 18)
+	layout.add_child(body)
+
+	var left := PanelContainer.new()
+	left.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	left.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	left.custom_minimum_size = Vector2(570, 0)
+	var left_style := StyleBoxFlat.new()
+	left_style.bg_color = PANEL
+	left_style.set_corner_radius_all(14)
+	left.add_theme_stylebox_override("panel", left_style)
+	body.add_child(left)
+
+	var left_box := VBoxContainer.new()
+	left_box.add_theme_constant_override("separation", 9)
+	left.add_child(left_box)
+	var filters := HBoxContainer.new()
+	filters.add_theme_constant_override("separation", 6)
+	left_box.add_child(filters)
+	for item in [{"id":"all","label":"ALL"},{"id":"retained","label":"RETAINED"},{"id":"bought","label":"BOUGHT"},{"id":"possible","label":"POSSIBLE"}]:
+		var filter_button := Button.new()
+		filter_button.text = item["label"]
+		filter_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		filter_button.pressed.connect(func(): _set_filter(item["id"]))
+		filters.add_child(filter_button)
+
+	count_label = Label.new()
+	count_label.add_theme_color_override("font_color", GOLD)
+	left_box.add_child(count_label)
+
+	var scroll := ScrollContainer.new()
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	left_box.add_child(scroll)
+	player_list = VBoxContainer.new()
+	player_list.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	player_list.add_theme_constant_override("separation", 5)
+	scroll.add_child(player_list)
+
+	var right := VBoxContainer.new()
+	right.custom_minimum_size = Vector2(360, 0)
+	right.add_theme_constant_override("separation", 10)
+	body.add_child(right)
+	var preview_title := Label.new()
+	preview_title.text = "SELECTED PLAYER • JERSEY PREVIEW"
+	preview_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	preview_title.add_theme_color_override("font_color", GOLD)
+	right.add_child(preview_title)
+
+	var jersey_panel := PanelContainer.new()
+	jersey_panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	var jersey_style := StyleBoxFlat.new()
+	jersey_style.bg_color = Color(str(team_data.get("colors", {}).get("primary", "#1477E8")))
+	jersey_style.border_color = Color(str(team_data.get("colors", {}).get("secondary", "#F5C542")))
+	jersey_style.set_border_width_all(4)
+	jersey_style.set_corner_radius_all(24)
+	jersey_panel.add_theme_stylebox_override("panel", jersey_style)
+	right.add_child(jersey_panel)
+
+	var jersey_box := VBoxContainer.new()
+	jersey_box.alignment = BoxContainer.ALIGNMENT_CENTER
+	jersey_box.add_theme_constant_override("separation", 15)
+	jersey_panel.add_child(jersey_box)
+	var team_code := Label.new()
+	team_code.text = str(team_data.get("short_name", ""))
+	team_code.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	team_code.add_theme_color_override("font_color", Color.WHITE)
+	team_code.add_theme_font_size_override("font_size", 30)
+	jersey_box.add_child(team_code)
+	jersey_name = Label.new()
+	jersey_name.text = "SELECT PLAYER"
+	jersey_name.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	jersey_name.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	jersey_name.add_theme_color_override("font_color", Color.WHITE)
+	jersey_name.add_theme_font_size_override("font_size", 20)
+	jersey_box.add_child(jersey_name)
+	jersey_number = Label.new()
+	jersey_number.text = "--"
+	jersey_number.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	jersey_number.add_theme_color_override("font_color", Color(str(team_data.get("colors", {}).get("secondary", "#F5C542"))))
+	jersey_number.add_theme_font_size_override("font_size", 66)
+	jersey_box.add_child(jersey_number)
+
+	selected_info = Label.new()
+	selected_info.text = "Choose a player from the squad list."
+	selected_info.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	selected_info.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	selected_info.add_theme_color_override("font_color", Color("#B8C7DA"))
+	right.add_child(selected_info)
+
+	var confirm := Button.new()
+	confirm.text = "CONFIRM PLAYER"
+	confirm.custom_minimum_size = Vector2(0, 48)
+	confirm.pressed.connect(_confirm_player)
+	right.add_child(confirm)
+
+func _set_filter(value: String) -> void:
+	filter_status = value
+	_refresh_players()
+
+func _refresh_players() -> void:
+	if not is_instance_valid(player_list):
+		return
+	for child in player_list.get_children():
+		child.queue_free()
+	var shown := 0
+	for player in all_players:
+		var status := str(player.get("roster_status", ""))
+		if filter_status != "all" and status != filter_status:
+			continue
+		shown += 1
+		var row := Button.new()
+		row.custom_minimum_size = Vector2(0, 48)
+		row.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		var role := str(player.get("role", ""))
+		var label := str(player.get("name", "Unknown"))
+		if not role.is_empty():
+			label += "  •  " + role
+		label += "     [" + status.to_upper() + "]"
+		row.text = label
+		row.alignment = HORIZONTAL_ALIGNMENT_LEFT
+		row.pressed.connect(func(): _select_player(player))
+		player_list.add_child(row)
+	count_label.text = str(shown) + " PLAYERS SHOWN  •  " + str(all_players.size()) + " TOTAL"
+
+func _select_player(player: Dictionary) -> void:
+	selected_player = player
+	jersey_name.text = str(player.get("name", "PLAYER")).to_upper()
+	var number = player.get("jersey_number", null)
+	jersey_number.text = str(number) if number != null else "--"
+	var status := str(player.get("roster_status", "unknown")).to_upper()
+	var role := str(player.get("role", ""))
+	selected_info.text = status + ("  •  " + role if not role.is_empty() else "") + "\nJersey number: " + jersey_number.text
+
+func _confirm_player() -> void:
+	if selected_player.is_empty():
+		selected_info.text = "Please select a player first."
+		return
+	get_tree().root.set_meta("selected_player", selected_player)
+	selected_info.text = str(selected_player.get("name", "")) + " selected for " + str(team_data.get("short_name", "")) + "."
+
+func _back_to_jersey() -> void:
+	get_tree().change_scene_to_file("res://scenes/team_selection.tscn")
+
