@@ -71,10 +71,12 @@ func _add_hit_button(label_text: String, area: Rect2, action: String) -> void:
 	add_child(button)
 
 func _on_menu_action(action: String) -> void:
-	if is_instance_valid(status_label):
-		status_label.text = action + "  •  MODULE WILL OPEN IN THE NEXT DEVELOPMENT PHASE"
 	if action == "EXIT":
 		get_tree().quit()
+	elif action == "PLAY MATCH" or action == "QUICK MATCH":
+		get_tree().change_scene_to_file("res://scenes/team_selection.tscn")
+	elif is_instance_valid(status_label):
+		status_label.text = action + "  •  COMING SOON"
 
 func _load_menu_artwork() -> Texture2D:
 	var directory := DirAccess.open("res://assets")
