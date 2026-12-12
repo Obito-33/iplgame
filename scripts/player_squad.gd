@@ -139,7 +139,8 @@ func _build_screen() -> void:
 	right.add_child(preview_title)
 
 	var jersey_panel := PanelContainer.new()
-	jersey_panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	jersey_panel.custom_minimum_size = Vector2(0, 270)
+	jersey_panel.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	var jersey_style := StyleBoxFlat.new()
 	jersey_style.bg_color = Color(str(team_data.get("colors", {}).get("primary", "#1477E8")))
 	jersey_style.border_color = Color(str(team_data.get("colors", {}).get("secondary", "#F5C542")))
@@ -185,12 +186,30 @@ func _build_screen() -> void:
 	jersey_number.add_theme_font_size_override("font_size", 66)
 	jersey_box.add_child(jersey_number)
 
+	var detail_panel := PanelContainer.new()
+	detail_panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	detail_panel.custom_minimum_size = Vector2(0, 150)
+	var detail_style := StyleBoxFlat.new()
+	detail_style.bg_color = PANEL
+	detail_style.set_corner_radius_all(12)
+	detail_style.content_margin_left = 12
+	detail_style.content_margin_right = 12
+	detail_style.content_margin_top = 10
+	detail_style.content_margin_bottom = 10
+	detail_panel.add_theme_stylebox_override("panel", detail_style)
+	right.add_child(detail_panel)
+
+	var detail_scroll := ScrollContainer.new()
+	detail_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	detail_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	detail_panel.add_child(detail_scroll)
+
 	selected_info = Label.new()
 	selected_info.text = "Choose a player from the squad list."
-	selected_info.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	selected_info.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	selected_info.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	selected_info.add_theme_color_override("font_color", Color("#B8C7DA"))
-	right.add_child(selected_info)
+	detail_scroll.add_child(selected_info)
 
 	var confirm := Button.new()
 	confirm.text = "CONFIRM PLAYER"
@@ -222,7 +241,9 @@ func _refresh_players() -> void:
 		row.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		var role := str(player.get("role", ""))
 		var role_text := role if not role.is_empty() else "Role not verified"
-		var label := str(player.get("name", "Unknown")) + "  •  " + role_text
+		var number_value = player.get("jersey_number", null)
+		var number_text := "#" + str(number_value) if number_value != null else "No verified number"
+		var label := str(player.get("name", "Unknown")) + "  •  " + role_text + "  •  " + number_text
 		label += "     [" + status.to_upper() + "]"
 		row.text = label
 		row.alignment = HORIZONTAL_ALIGNMENT_LEFT
@@ -254,7 +275,11 @@ func _select_player(player: Dictionary) -> void:
 	selected_info.text += "\nBowling economy: " + _stat_value(stats, "economy", "")
 	var ratings: Dictionary = player.get("ratings", {})
 	selected_info.text += "\nRatings — BAT " + _stat_value(ratings, "batting", "") + "  BOWL " + _stat_value(ratings, "bowling", "") + "  FIELD " + _stat_value(ratings, "fielding", "")
-	selected_info.text += "\nJersey number: " + jersey_number.text
+	var number_source := str(player.get("jersey_number_source", ""))
+	var number_season := str(player.get("jersey_number_season", ""))
+	var number_note := "Verified IPL number (" + number_season + ")" if number != null and not number_source.is_empty() else "Not verified"
+	selected_info.text += "\nJersey number: " + jersey_number.text + "  •  " + number_note
+	selected_info.text += "\nPhoto: " + ("Available" if not str(player.get("photo_url", "")).is_empty() or not str(player.get("photo", "")).is_empty() else "Not available")
 	_update_portrait(player)
 
 func _profile_value(profile: Dictionary, key: String) -> String:
@@ -285,6 +310,30 @@ func _update_portrait(player: Dictionary) -> void:
 			player_portrait.texture = texture
 			player_portrait.visible = true
 			portrait_fallback.visible = false
+			return
+
+	var photo_url := str(player.get("photo_url", ""))
+	if photo_url.begins_with("https://"):
+		var request := HTTPRequest.new()
+		request.timeout = 15.0
+		add_child(request)
+		var requested_player_name := player_name
+		request.request_completed.connect(func(result: int, response_code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
+			request.queue_free()
+			if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300:
+				return
+			var image := Image.new()
+			var image_error := image.load_jpg_from_buffer(body)
+			if image_error != OK:
+				image_error = image.load_png_from_buffer(body)
+			if image_error == OK and is_instance_valid(player_portrait) and str(selected_player.get("name", "")) == requested_player_name:
+				player_portrait.texture = ImageTexture.create_from_image(image)
+				player_portrait.visible = true
+				portrait_fallback.visible = false
+		)
+		var request_error := request.request(photo_url)
+		if request_error != OK:
+			request.queue_free()
 
 func _confirm_player() -> void:
 	if selected_player.is_empty():
