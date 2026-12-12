@@ -3066,8 +3066,8 @@
           "jersey_number": 25,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1993-11-25",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm medium-fast",
             "height_cm": null
@@ -3094,10 +3094,17 @@
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.bcci.tv/players/87788332-24a6-47e0-8137-e140ec4d63cd/akash-madhwal/biography",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official cricket board / franchise player profile",
+          "profile_source_url": "https://www.bcci.tv/players/87788332-24a6-47e0-8137-e140ec4d63cd/akash-madhwal/biography",
+          "profile_source_season": 2026,
+          "nationality_source": "Official cricket board / franchise player profile",
+          "nationality_source_url": "https://www.bcci.tv/players/87788332-24a6-47e0-8137-e140ec4d63cd/akash-madhwal/biography",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026
         }
       ]
     },
@@ -4017,10 +4024,10 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "1996-12-15",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -4043,7 +4050,15 @@
           "role_season": 2026,
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official cricket board / franchise player profile",
+          "profile_source_url": "https://live-bccitv.epicon.in/players/1007/akash-deep?platform=international&type=men",
+          "profile_source_season": 2026,
+          "nationality_source": "Official cricket board / franchise player profile",
+          "nationality_source_url": "https://live-bccitv.epicon.in/players/1007/akash-deep?platform=international&type=men",
+          "nationality_source_season": 2026,
+          "profile_style_source": "https://live-bccitv.epicon.in/players/1007/akash-deep?platform=international&type=men",
+          "profile_style_season": 2026
         },
         {
           "name": "Yash Dhull",
@@ -4874,12 +4889,12 @@
         {
           "name": "Ben Stokes",
           "roster_status": "unconfirmed",
-          "role": "Allrounder",
+          "role": "All-rounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "England",
+            "date_of_birth": "1991-06-04",
             "batting_style": "Left-handed",
             "bowling_style": "Right-arm fast-medium",
             "height_cm": null
@@ -4902,10 +4917,17 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.ecb.co.uk/england/men/players/1154",
           "role_season": 2026,
-          "profile_style_source": "https://www.ecb.co.uk/england/men/players/1154",
+          "profile_style_source": "https://www.benstokes38.com/profile",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official cricket board / franchise player profile",
+          "profile_source_url": "https://www.benstokes38.com/profile",
+          "profile_source_season": 2026,
+          "nationality_source": "Official cricket board / franchise player profile",
+          "nationality_source_url": "https://www.benstokes38.com/profile",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026
         },
         {
           "name": "Vikalp Tiwari",
@@ -5067,14 +5089,14 @@
         {
           "name": "Robin Minz",
           "roster_status": "unconfirmed",
-          "role": "Wicketkeeper-batter",
+          "role": "Wicketkeeper",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "2002-09-13",
+            "batting_style": "Left-handed",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -5097,7 +5119,15 @@
           "role_season": 2026,
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official cricket board / franchise player profile",
+          "profile_source_url": "https://www.mumbaiindians.com/players/95322-robin-minz-profile",
+          "profile_source_season": 2026,
+          "nationality_source": "Official cricket board / franchise player profile",
+          "nationality_source_url": "https://www.mumbaiindians.com/players/95322-robin-minz-profile",
+          "nationality_source_season": 2026,
+          "profile_style_source": "https://www.mumbaiindians.com/players/95322-robin-minz-profile",
+          "profile_style_season": 2026
         }
       ]
     },
@@ -5892,19 +5922,19 @@
           "jersey_number": 8,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "New Zealand",
+            "date_of_birth": "1999-11-18",
             "batting_style": "Left-handed",
             "bowling_style": "Left-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 18,
+            "runs": 413,
+            "wickets": 0,
+            "batting_average": 24.29,
+            "strike_rate": 143.9,
+            "economy": 3.5
           },
           "ratings": {
             "batting": null,
@@ -5918,12 +5948,22 @@
           "role_season": 2026,
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.iplt20.com/players/68ae36e2-00d4-4d93-be51-1ccdcc056138/rachin-ravindra/stats",
           "photo_url": "https://img.ipl.com/upload/20260209/64ff01386c4345011d73e98a518a606c.jpg",
           "photo_source_url": "https://www.ipl.com/",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official cricket board / franchise player profile",
+          "profile_source_url": "https://www.iplt20.com/players/68ae36e2-00d4-4d93-be51-1ccdcc056138/rachin-ravindra/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "Official cricket board / franchise player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/68ae36e2-00d4-4d93-be51-1ccdcc056138/rachin-ravindra/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/68ae36e2-00d4-4d93-be51-1ccdcc056138/rachin-ravindra/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Deepak Hooda",
@@ -6831,8 +6871,8 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "South Africa",
+            "date_of_birth": "2000-05-01",
             "batting_style": "Right-handed",
             "bowling_style": "Left-arm fast-medium",
             "height_cm": null
@@ -6855,10 +6895,17 @@
           "role_source": "Player profile / franchise squad listing",
           "role_source_url": "https://www.windiescricket.com/players/duan-jansen-17916/",
           "role_season": 2026,
-          "profile_style_source": "https://www.windiescricket.com/players/duan-jansen-17916/",
+          "profile_style_source": "https://www.mumbaiindians.com/players/70815-duan-jansen-profile",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official cricket board / franchise player profile",
+          "profile_source_url": "https://www.mumbaiindians.com/players/70815-duan-jansen-profile",
+          "profile_source_season": 2026,
+          "nationality_source": "Official cricket board / franchise player profile",
+          "nationality_source_url": "https://www.mumbaiindians.com/players/70815-duan-jansen-profile",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026
         },
         {
           "name": "Kusal Mendis",
