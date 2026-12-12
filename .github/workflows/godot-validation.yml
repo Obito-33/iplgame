@@ -50,3 +50,6 @@ jobs:
 
       - name: Smoke-test team selection screen
         run: "$GODOT_BIN --headless --path . res://scenes/team_selection.tscn --quit-after 5"
+
+      - name: Test team selection persistence and jersey preview
+        run: "$GODOT_BIN --headless --path . --script res://scripts/test_team_selection.gd"
