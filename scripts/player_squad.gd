@@ -252,6 +252,8 @@ func _select_player(player: Dictionary) -> void:
 	selected_info.text += "\nCareer: " + _stat_value(stats, "matches", "matches") + " matches  •  " + _stat_value(stats, "runs", "runs") + " runs  •  " + _stat_value(stats, "wickets", "wickets") + " wickets"
 	selected_info.text += "\nBatting average: " + _stat_value(stats, "batting_average", "") + "  •  Strike rate: " + _stat_value(stats, "strike_rate", "")
 	selected_info.text += "\nBowling economy: " + _stat_value(stats, "economy", "")
+	var ratings: Dictionary = player.get("ratings", {})
+	selected_info.text += "\nRatings — BAT " + _stat_value(ratings, "batting", "") + "  BOWL " + _stat_value(ratings, "bowling", "") + "  FIELD " + _stat_value(ratings, "fielding", "")
 	selected_info.text += "\nJersey number: " + jersey_number.text
 	_update_portrait(player)
 
