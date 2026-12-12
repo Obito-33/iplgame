@@ -186,12 +186,12 @@
             "height_cm": 180
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 68,
+            "runs": 1883,
+            "wickets": 0,
+            "batting_average": 36.21,
+            "strike_rate": 144.07,
+            "economy": 7.64
           },
           "ratings": {
             "batting": null,
@@ -208,7 +208,9 @@
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "photo_url": "https://img.ipl.com/upload/20260806/2d63dae755f1f192b2e6f25e054580dd.png",
           "profile_source": "IPL.com player profile",
-          "profile_source_url": "https://www.ipl.com/player/tilak-varma"
+          "profile_source_url": "https://www.ipl.com/player/tilak-varma",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Naman Dhir",
@@ -224,12 +226,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 37,
+            "runs": 710,
+            "wickets": 0,
+            "batting_average": 27.31,
+            "strike_rate": 163.97,
+            "economy": 8.77
           },
           "ratings": {
             "batting": null,
@@ -246,7 +248,9 @@
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "photo_url": "https://img.ipl.com/upload/20251104/d3f212cf274d37b66bbf965efefb9a3f.jpg",
           "profile_source": "IPL.com player profile",
-          "profile_source_url": "https://www.ipl.com/player/naman-dhir"
+          "profile_source_url": "https://www.ipl.com/player/naman-dhir",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Will Jacks",
@@ -262,12 +266,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 28,
+            "runs": 602,
+            "wickets": 10,
+            "batting_average": 27.36,
+            "strike_rate": 158.84,
+            "economy": 9.86
           },
           "ratings": {
             "batting": null,
@@ -282,7 +286,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251202/db672cce485c22856b22ed5f11dd947e.jpg",
-          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Sherfane Rutherford",
@@ -298,12 +304,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 31,
+            "runs": 520,
+            "wickets": 1,
+            "batting_average": 24.76,
+            "strike_rate": 142.9,
+            "economy": 8.63
           },
           "ratings": {
             "batting": null,
@@ -318,7 +324,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20241016/028c9be84d0e54d6f256af75059f0860.png",
-          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Shardul Thakur",
@@ -334,12 +342,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 114,
+            "runs": 349,
+            "wickets": 119,
+            "batting_average": 11.63,
+            "strike_rate": 132.7,
+            "economy": 9.57
           },
           "ratings": {
             "batting": null,
@@ -354,7 +362,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260720/7cee945a63f208ff92115d26b53185a4.png",
-          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Mitchell Santner",
@@ -370,12 +380,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 35,
+            "runs": 136,
+            "wickets": 30,
+            "batting_average": 17,
+            "strike_rate": 110.6,
+            "economy": 7.51
           },
           "ratings": {
             "batting": null,
@@ -388,7 +398,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251104/37090e80ccf40b6ea3d7f9218434c6d9.jpg",
-          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Ryan Rickelton",
@@ -404,12 +416,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 26,
+            "runs": 836,
+            "wickets": 0,
+            "batting_average": 34.83,
+            "strike_rate": 168.2,
+            "economy": 0
           },
           "ratings": {
             "batting": null,
@@ -424,7 +436,9 @@
           "photo_url": "https://img.ipl.com/upload/20260224/d0d19e0bdf1b2aea893547edd1fba111.jpg",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Quinton de Kock",
@@ -440,12 +454,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 118,
+            "runs": 3441,
+            "wickets": 0,
+            "batting_average": 31.28,
+            "strike_rate": 134.94,
+            "economy": 0
           },
           "ratings": {
             "batting": null,
@@ -460,7 +474,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/d87d9be58058ce9c9d3fd8c3f0409cae.jpg",
-          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Corbin Bosch",
@@ -476,12 +492,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 9,
+            "runs": 97,
+            "wickets": 13,
+            "batting_average": 32.33,
+            "strike_rate": 154,
+            "economy": 9.2
           },
           "ratings": {
             "batting": null,
@@ -496,7 +512,9 @@
           "photo_url": "https://img.ipl.com/upload/20251219/332fbe4c11f031ac4a4adb869116883e.jpg",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Raj Bawa",
@@ -512,12 +530,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 8,
+            "runs": 35,
+            "wickets": 2,
+            "batting_average": 11.67,
+            "strike_rate": 109.4,
+            "economy": 12.5
           },
           "ratings": {
             "batting": null,
@@ -532,7 +550,9 @@
           "photo_url": "https://img.ipl.com/upload/20251219/6afc039cb9c8c91100521440a57865e2.jpg",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Ashwani Kumar",
@@ -548,12 +568,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 10,
+            "runs": 1,
+            "wickets": 17,
+            "batting_average": 1,
+            "strike_rate": 16.7,
+            "economy": 10.95
           },
           "ratings": {
             "batting": null,
@@ -568,7 +588,9 @@
           "photo_url": "https://img.ipl.com/upload/20260521/fbc0d2c9ac0572d7782893e51954fc76.png",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Raghu Sharma",
@@ -584,12 +606,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
+            "matches": 6,
+            "runs": 0,
+            "wickets": 1,
             "batting_average": null,
             "strike_rate": null,
-            "economy": null
+            "economy": 8.67
           },
           "ratings": {
             "batting": null,
@@ -604,7 +626,9 @@
           "photo_url": "https://img.ipl.com/upload/20251202/f511357b7f42c2f77665a7ea0b21f848.jpg",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Daryl Mitchell",
@@ -690,12 +714,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 124,
+            "runs": 93,
+            "wickets": 145,
+            "batting_average": 9.3,
+            "strike_rate": 109.4,
+            "economy": 8.49
           },
           "ratings": {
             "batting": null,
@@ -710,7 +734,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251226/5b347ac8211244940b60fdbe04e048d5.jpg",
-          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Nehal Wadhera",
@@ -3524,12 +3550,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 103,
+            "runs": 142,
+            "wickets": 96,
+            "batting_average": 14.2,
+            "strike_rate": 137.9,
+            "economy": 8.3
           },
           "ratings": {
             "batting": null,
@@ -3544,7 +3570,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250120/83c455367c93f60b5f8e9ea634d867f2.png",
-          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         },
         {
           "name": "Akash Deep",
@@ -6332,12 +6360,12 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 40,
+            "runs": 48,
+            "wickets": 37,
+            "batting_average": 16,
+            "strike_rate": 114.3,
+            "economy": 9.16
           },
           "ratings": {
             "batting": null,
@@ -6352,7 +6380,9 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
           "photo_url": "https://img.ipl.com/upload/20251202/f511357b7f42c2f77665a7ea0b21f848.jpg",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "career_stats_source": "Mumbai Indians player statistics",
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
         }
       ]
     },
