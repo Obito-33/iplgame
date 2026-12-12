@@ -18,11 +18,11 @@
           "jersey_number": 93,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1993-12-06",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm fast",
-            "height_cm": null
+            "height_cm": 178
           },
           "career_stats": {
             "matches": null,
@@ -45,7 +45,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
-          "photo_url": "https://img.ipl.com/upload/20251104/50db6df08624409d93a30f346bb76523.jpg"
+          "photo_url": "https://img.ipl.com/upload/20251104/50db6df08624409d93a30f346bb76523.jpg",
+          "profile_source": "IPL.com player profile",
+          "profile_source_url": "https://www.ipl.com/player/jasprit-bumrah"
         },
         {
           "name": "Arshdeep Singh",
@@ -88,8 +90,8 @@
           "jersey_number": 63,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1990-09-14",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm medium",
             "height_cm": null
@@ -115,7 +117,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
-          "photo_url": "https://img.ipl.com/upload/20241017/f2e89afde8aedc9537d3f392000a9eba.png"
+          "photo_url": "https://img.ipl.com/upload/20241017/f2e89afde8aedc9537d3f392000a9eba.png",
+          "profile_source": "IPL.com player profile",
+          "profile_source_url": "https://www.ipl.com/player/suryakumar-yadav"
         },
         {
           "name": "Rohit Sharma",
@@ -124,11 +128,11 @@
           "jersey_number": 45,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1987-04-30",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm off-spin",
-            "height_cm": null
+            "height_cm": 178
           },
           "career_stats": {
             "matches": null,
@@ -151,7 +155,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
-          "photo_url": "https://img.ipl.com/upload/20260813/0eb65a50eae9f9772b7c11e7aab0f0f6.png"
+          "photo_url": "https://img.ipl.com/upload/20260813/0eb65a50eae9f9772b7c11e7aab0f0f6.png",
+          "profile_source": "IPL.com player profile",
+          "profile_source_url": "https://www.ipl.com/player/rohit-sharma"
         },
         {
           "name": "Tilak Varma",
@@ -160,11 +166,11 @@
           "jersey_number": 72,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "2002-11-08",
             "batting_style": "Left-handed",
             "bowling_style": "Right-arm off-spin",
-            "height_cm": null
+            "height_cm": 180
           },
           "career_stats": {
             "matches": null,
@@ -187,7 +193,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
-          "photo_url": "https://img.ipl.com/upload/20260806/2d63dae755f1f192b2e6f25e054580dd.png"
+          "photo_url": "https://img.ipl.com/upload/20260806/2d63dae755f1f192b2e6f25e054580dd.png",
+          "profile_source": "IPL.com player profile",
+          "profile_source_url": "https://www.ipl.com/player/tilak-varma"
         },
         {
           "name": "Naman Dhir",
@@ -196,8 +204,8 @@
           "jersey_number": 61,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1999-12-31",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm off-break",
             "height_cm": null
@@ -223,7 +231,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
-          "photo_url": "https://img.ipl.com/upload/20251104/d3f212cf274d37b66bbf965efefb9a3f.jpg"
+          "photo_url": "https://img.ipl.com/upload/20251104/d3f212cf274d37b66bbf965efefb9a3f.jpg",
+          "profile_source": "IPL.com player profile",
+          "profile_source_url": "https://www.ipl.com/player/naman-dhir"
         },
         {
           "name": "Will Jacks",
@@ -5758,11 +5768,11 @@
           "jersey_number": 33,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1993-10-11",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm medium-fast",
-            "height_cm": null
+            "height_cm": 183
           },
           "career_stats": {
             "matches": null,
@@ -5785,7 +5795,9 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
-          "photo_url": "https://img.ipl.com/upload/20251220/4b705f255e22cbe6b47beb8b613296dd.jpg"
+          "photo_url": "https://img.ipl.com/upload/20251220/4b705f255e22cbe6b47beb8b613296dd.jpg",
+          "profile_source": "IPL.com player profile",
+          "profile_source_url": "https://www.ipl.com/player/hardik-pandya"
         },
         {
           "name": "Yuzvendra Chahal",
