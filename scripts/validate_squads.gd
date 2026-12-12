@@ -74,7 +74,7 @@ func _validate_database() -> void:
 			else:
 				seen[player_name.to_lower()] = true
 
-			if not ["retained", "bought", "possible"].has(str(player.get("roster_status", ""))):
+			if not ["retained", "unconfirmed"].has(str(player.get("roster_status", ""))):
 				push_error("Invalid roster status for " + player_name)
 				errors += 1
 
