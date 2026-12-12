@@ -5077,7 +5077,7 @@
           "name": "Ben Stokes",
           "roster_status": "unconfirmed",
           "role": "All-rounder",
-          "jersey_number": null,
+          "jersey_number": 55,
           "photo": "",
           "profile": {
             "nationality": "England",
@@ -5118,7 +5118,9 @@
           "profile_style_season": 2026,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/9e939816-7094-4b70-a456-97d193244d5e/ben-stokes/stats?metric=economy",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/9e939816-7094-4b70-a456-97d193244d5e/ben-stokes",
+          "jersey_number_season": 2026
         },
         {
           "name": "Vikalp Tiwari",
@@ -6283,7 +6285,7 @@
           "name": "Rahul Tripathi",
           "roster_status": "unconfirmed",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 52,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -6306,7 +6308,7 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "Official IPLT20 player profile image",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
@@ -6323,7 +6325,11 @@
           "profile_style_season": 2026,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/c9a740e1-9bf6-4cc4-90a7-676cf99f64a5/rahul-tripathi/stats",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/c9a740e1-9bf6-4cc4-90a7-676cf99f64a5/rahul-tripathi",
+          "jersey_number_season": 2026,
+          "photo_url": "https://www.iplt20.com/_next/image?q=75&url=%2Fapi%2Fteam-assets%3Fpathname%3Dplayer%252F8903%252F1873%252F22692.png%26brand%3Dipl%26fallback%3Dfallback-player-men&w=1080",
+          "photo_source_url": "https://www.iplt20.com/players/c9a740e1-9bf6-4cc4-90a7-676cf99f64a5/rahul-tripathi"
         },
         {
           "name": "Matheesha Pathirana",
@@ -9353,7 +9359,7 @@
           "name": "Anmolpreet Singh",
           "roster_status": "unconfirmed",
           "role": "Batter",
-          "jersey_number": null,
+          "jersey_number": 63,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -9388,7 +9394,9 @@
           "roster_status_season": 2027,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/2008230e-9545-41a7-ae4e-5e082457d50f/anmolpreet-singh/stats?timeline=career",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/2008230e-9545-41a7-ae4e-5e082457d50f/anmolpreet-singh",
+          "jersey_number_season": 2026
         },
         {
           "name": "Chetan Sakariya",
@@ -9535,7 +9543,7 @@
           "name": "Krishnappa Gowtham",
           "roster_status": "unconfirmed",
           "role": "Allrounder",
-          "jersey_number": null,
+          "jersey_number": 7,
           "photo": "",
           "profile": {
             "nationality": "India",
@@ -9571,7 +9579,9 @@
           "roster_status_season": 2027,
           "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/52dab0c2-2732-4b53-bcaf-31d62c5ee1a2/krishnappa-gowtham/stats",
-          "career_stats_season": 2026
+          "career_stats_season": 2026,
+          "jersey_number_source": "https://www.iplt20.com/players/52dab0c2-2732-4b53-bcaf-31d62c5ee1a2/krishnappa-gowtham",
+          "jersey_number_season": 2026
         }
       ]
     },
