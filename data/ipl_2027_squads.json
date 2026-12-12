@@ -1730,7 +1730,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/f18eab7970a9ca81ee35f7bbaea725ef.jpg",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad"
         },
         {
           "name": "Mahipal Lomror",
@@ -3458,7 +3459,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/6898e42e4fe818998234301a87faa566.jpg",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad"
         },
         {
           "name": "Jake Fraser-McGurk",
@@ -4840,7 +4842,8 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/0170bba0-ca72-4022-9351-3556801aed49/mohammed-shami/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/0170bba0-ca72-4022-9351-3556801aed49/mohammed-shami/stats"
+          "profile_source_url": "https://www.iplt20.com/players/0170bba0-ca72-4022-9351-3556801aed49/mohammed-shami/stats",
+          "profile_style_source": "https://www.iplt20.com/players/0170bba0-ca72-4022-9351-3556801aed49/mohammed-shami/stats"
         },
         {
           "name": "Ravi Bishnoi",
@@ -6051,7 +6054,8 @@
           "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad"
         },
         {
           "name": "Vipraj Nigam",
@@ -6332,7 +6336,8 @@
           "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad"
         },
         {
           "name": "Himmat Singh",
@@ -8359,7 +8364,8 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/687b3266-5916-46b1-87f1-47547efe2399/shubman-gill/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/687b3266-5916-46b1-87f1-47547efe2399/shubman-gill/stats"
+          "profile_source_url": "https://www.iplt20.com/players/687b3266-5916-46b1-87f1-47547efe2399/shubman-gill/stats",
+          "profile_style_source": "https://www.iplt20.com/players/687b3266-5916-46b1-87f1-47547efe2399/shubman-gill/stats"
         },
         {
           "name": "Jos Buttler",
@@ -8639,7 +8645,8 @@
           "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad"
         },
         {
           "name": "Rahul Tewatia",
