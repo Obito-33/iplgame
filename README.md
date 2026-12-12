@@ -1,11 +1,13 @@
-# JESUS TYSON IPL GAME 2026
+# JESUS TYSON 2027
 
-A separate cricket game project built with Godot 4 and GDScript.
+An original, unofficial cricket game project built with Godot 4 and GDScript.
 
 ## Current milestone
-- Godot 4 project configuration
+- Godot 4 project configuration and launch scene
 - Cinematic 2D main menu foundation
-- Menu modules are visual placeholders until their gameplay systems are implemented
+- Ten-team selection screen with team-colour styling
+- Initial front/back jersey concept preview with JESUSTYSON branding
+- Menu modules and player squad flow remain under development
 
 ## Open the project
 Open this repository folder in Godot 4. The project file is `project.godot`.
