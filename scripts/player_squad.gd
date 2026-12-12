@@ -329,6 +329,8 @@ func _update_portrait(player: Dictionary) -> void:
 			var image_error := image.load_jpg_from_buffer(body)
 			if image_error != OK:
 				image_error = image.load_png_from_buffer(body)
+			if image_error != OK:
+				image_error = image.load_webp_from_buffer(body)
 			if image_error == OK and is_instance_valid(player_portrait) and str(selected_player.get("name", "")) == requested_player_name:
 				player_portrait.texture = ImageTexture.create_from_image(image)
 				player_portrait.visible = true
