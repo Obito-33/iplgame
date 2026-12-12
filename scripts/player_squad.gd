@@ -343,5 +343,6 @@ func _confirm_player() -> void:
 	selected_info.text = str(selected_player.get("name", "")) + " selected for " + str(team_data.get("short_name", "")) + "."
 
 func _back_to_jersey() -> void:
+	get_tree().root.set_meta("return_to_jersey", true)
 	get_tree().change_scene_to_file("res://scenes/team_selection.tscn")
 
