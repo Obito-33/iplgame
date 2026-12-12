@@ -860,9 +860,9 @@
           "jersey_number": 19,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "Left Handed Bat",
+            "nationality": "India",
+            "date_of_birth": "2000-09-04",
+            "batting_style": "Left-handed",
             "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
@@ -888,10 +888,17 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.cricbuzz.com/profiles/13915/nehal-wadhera",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Cricbuzz player profile",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/13915/nehal-wadhera",
+          "profile_source_season": 2026,
+          "profile_style_season": 2026,
+          "nationality_source": "Cricbuzz player profile",
+          "nationality_source_url": "https://www.cricbuzz.com/profiles/13915/nehal-wadhera",
+          "nationality_source_season": 2026
         },
         {
           "name": "Abishek Porel",
@@ -5138,7 +5145,7 @@
             "nationality": "India",
             "date_of_birth": "2002-09-13",
             "batting_style": "Left-handed",
-            "bowling_style": "Slow left-arm orthodox",
+            "bowling_style": "Left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -5162,13 +5169,13 @@
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
           "roster_status_season": 2027,
-          "profile_source": "Official cricket board / franchise player profile",
-          "profile_source_url": "https://www.mumbaiindians.com/players/95322-robin-minz-profile",
+          "profile_source": "CREX player profile",
+          "profile_source_url": "https://crex.com/player/robin-minz-D9S",
           "profile_source_season": 2026,
-          "nationality_source": "Official cricket board / franchise player profile",
-          "nationality_source_url": "https://www.mumbaiindians.com/players/95322-robin-minz-profile",
+          "nationality_source": "CREX player profile",
+          "nationality_source_url": "https://crex.com/player/robin-minz-D9S",
           "nationality_source_season": 2026,
-          "profile_style_source": "https://www.mumbaiindians.com/players/95322-robin-minz-profile",
+          "profile_style_source": "https://crex.com/player/robin-minz-D9S",
           "profile_style_season": 2026
         }
       ]
@@ -6014,8 +6021,8 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1995-04-19",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm off-break",
             "height_cm": null
@@ -6038,10 +6045,17 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats",
           "role_season": 2026,
-          "profile_style_source": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats",
+          "profile_style_source": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats?format=t20i",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "BCCI player profile",
+          "profile_source_url": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats?format=t20i",
+          "profile_source_season": 2026,
+          "profile_style_season": 2026,
+          "nationality_source": "BCCI player profile",
+          "nationality_source_url": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats?format=t20i",
+          "nationality_source_season": 2026
         },
         {
           "name": "Connor Esterhuizen",
@@ -10203,8 +10217,8 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "West Indies",
+            "date_of_birth": "1997-11-26",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm fast-medium",
             "height_cm": null
@@ -10230,7 +10244,14 @@
           "profile_style_source": "https://www.icc-cricket.com/rankings/65287/shamar-springer",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "ICC player profile",
+          "profile_source_url": "https://www.icc-cricket.com/rankings/65287/shamar-springer",
+          "profile_source_season": 2026,
+          "profile_style_season": 2026,
+          "nationality_source": "ICC player profile",
+          "nationality_source_url": "https://www.icc-cricket.com/rankings/65287/shamar-springer",
+          "nationality_source_season": 2026
         },
         {
           "name": "Sukhdeep Singh Bajwa",
