@@ -106,7 +106,7 @@ func _build_screen() -> void:
 	var filters := HBoxContainer.new()
 	filters.add_theme_constant_override("separation", 6)
 	left_box.add_child(filters)
-	for item in [{"id":"all","label":"ALL"},{"id":"retained","label":"RETAINED"},{"id":"bought","label":"BOUGHT"},{"id":"possible","label":"POSSIBLE"}]:
+	for item in [{"id":"all","label":"ALL"},{"id":"retained","label":"RETAINED"},{"id":"unconfirmed","label":"UNCONFIRMED"}]:
 		var filter_button := Button.new()
 		filter_button.text = item["label"]
 		filter_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
