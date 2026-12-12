@@ -306,6 +306,7 @@ func _update_portrait(player: Dictionary) -> void:
 	player_portrait.texture = null
 	player_portrait.visible = false
 	portrait_fallback.visible = true
+
 	var photo_path := str(player.get("photo", ""))
 	if not photo_path.is_empty() and ResourceLoader.exists(photo_path):
 		var texture = load(photo_path)
@@ -316,32 +317,58 @@ func _update_portrait(player: Dictionary) -> void:
 			return
 
 	var photo_url := str(player.get("photo_url", ""))
-	if photo_url.begins_with("https://") or photo_url.begins_with("http://"):
-		var request := HTTPRequest.new()
-		request.timeout = 25.0
-		request.max_redirects = 8
-		add_child(request)
-		var requested_player_name := player_name
-		request.request_completed.connect(func(result: int, response_code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
-			request.queue_free()
-			if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300:
-				return
-			var image := Image.new()
-			var image_error: int = ERR_UNAVAILABLE
-			if body.size() >= 3 and body[0] == 0xFF and body[1] == 0xD8 and body[2] == 0xFF:
-				image_error = image.load_jpg_from_buffer(body)
-			elif body.size() >= 8 and body[0] == 0x89 and body[1] == 0x50 and body[2] == 0x4E and body[3] == 0x47:
-				image_error = image.load_png_from_buffer(body)
-			elif body.size() >= 12 and body[0] == 0x52 and body[1] == 0x49 and body[2] == 0x46 and body[3] == 0x46 and body[8] == 0x57 and body[9] == 0x45 and body[10] == 0x42 and body[11] == 0x50:
-				image_error = image.load_webp_from_buffer(body)
-			if image_error == OK and is_instance_valid(player_portrait) and str(selected_player.get("name", "")) == requested_player_name:
-				player_portrait.texture = ImageTexture.create_from_image(image)
-				player_portrait.visible = true
-				portrait_fallback.visible = false
-		)
-		var request_error := request.request(photo_url)
-		if request_error != OK:
-			request.queue_free()
+	if not (photo_url.begins_with("https://") or photo_url.begins_with("http://")):
+		return
+
+	# Reuse a locally cached copy so this player's portrait opens instantly next time.
+	var cache_dir := "user://player_portraits"
+	var cache_file := cache_dir + "/" + str(hash(photo_url)) + ".img"
+	if FileAccess.file_exists(cache_file):
+		var cached_bytes := FileAccess.get_file_as_bytes(cache_file)
+		_apply_portrait_bytes(cached_bytes, player_name)
+		return
+
+	var request := HTTPRequest.new()
+	request.timeout = 25.0
+	request.max_redirects = 8
+	add_child(request)
+	var requested_player_name := player_name
+	request.request_completed.connect(func(result: int, response_code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
+		request.queue_free()
+		if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300:
+			return
+		if body.is_empty():
+			return
+		var directory := DirAccess.open("user://")
+		if directory != null:
+			if not directory.dir_exists("player_portraits"):
+				directory.make_dir("player_portraits")
+			var cache_path := cache_dir + "/" + str(hash(photo_url)) + ".img"
+			var cache := FileAccess.open(cache_path, FileAccess.WRITE)
+			if cache != null:
+				cache.store_buffer(body)
+				cache.close()
+		_apply_portrait_bytes(body, requested_player_name)
+	)
+	var request_error := request.request(photo_url)
+	if request_error != OK:
+		request.queue_free()
+
+func _apply_portrait_bytes(body: PackedByteArray, requested_player_name: String) -> void:
+	if body.is_empty():
+		return
+	var image := Image.new()
+	var image_error: int = ERR_UNAVAILABLE
+	if body.size() >= 3 and body[0] == 0xFF and body[1] == 0xD8 and body[2] == 0xFF:
+		image_error = image.load_jpg_from_buffer(body)
+	elif body.size() >= 8 and body[0] == 0x89 and body[1] == 0x50 and body[2] == 0x4E and body[3] == 0x47:
+		image_error = image.load_png_from_buffer(body)
+	elif body.size() >= 12 and body[0] == 0x52 and body[1] == 0x49 and body[2] == 0x46 and body[3] == 0x46 and body[8] == 0x57 and body[9] == 0x45 and body[10] == 0x42 and body[11] == 0x50:
+		image_error = image.load_webp_from_buffer(body)
+	if image_error == OK and is_instance_valid(player_portrait) and str(selected_player.get("name", "")) == requested_player_name:
+		player_portrait.texture = ImageTexture.create_from_image(image)
+		player_portrait.visible = true
+		portrait_fallback.visible = false
 
 func _confirm_player() -> void:
 	if selected_player.is_empty():
