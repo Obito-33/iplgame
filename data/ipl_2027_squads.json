@@ -1080,17 +1080,18 @@
           "profile": {
             "nationality": "India",
             "date_of_birth": "1988-09-02",
-            "batting_style": "Right Handed Bat",
-            "bowling_style": "Right-Arm Fast Seam",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 117,
+            "runs": 57,
+            "wickets": 96,
+            "batting_average": 9.5,
+            "strike_rate": 82.61,
+            "economy": 8.38,
+            "bowling_average": 35.18
           },
           "ratings": {
             "batting": null,
@@ -1104,12 +1105,20 @@
           "role_season": 2026,
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
-          "profile_style_source": "https://www.cricket.com.au/players/CA%3A10944/ishant-sharma",
-          "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.cricket.com.au/players/CA%3A10944/ishant-sharma",
+          "profile_style_source": "https://www.iplt20.com/players/970b06bf-2a42-4c1a-8157-93036d0700bf/ishant-sharma/stats",
+          "profile_source": "Official IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/970b06bf-2a42-4c1a-8157-93036d0700bf/ishant-sharma/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source_season": 2026,
+          "nationality_source": "Official IPLT20 player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/970b06bf-2a42-4c1a-8157-93036d0700bf/ishant-sharma/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "Official IPLT20 career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/970b06bf-2a42-4c1a-8157-93036d0700bf/ishant-sharma/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Hardik Tamore",
@@ -2018,16 +2027,17 @@
             "nationality": "India",
             "date_of_birth": "1999-11-16",
             "batting_style": "Left-handed",
-            "bowling_style": "Slow left-arm orthodox",
+            "bowling_style": "Left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
             "matches": 40,
             "runs": 527,
-            "wickets": null,
+            "wickets": 1,
             "batting_average": 18.17,
             "strike_rate": 141.29,
-            "economy": null
+            "economy": 8.47,
+            "batting_high_score": 54
           },
           "ratings": {
             "batting": null,
@@ -2046,14 +2056,14 @@
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
           "roster_status_season": 2027,
-          "profile_source": "IPLT20 official player profile",
+          "profile_source": "Official IPLT20 player profile",
           "profile_source_url": "https://www.iplt20.com/players/bd6945ff-904f-4e4b-af8b-7cb7b3e371a3/mahipal-lomror/stats",
           "profile_source_season": 2026,
-          "nationality_source": "IPLT20 official player profile",
+          "nationality_source": "Official IPLT20 player profile",
           "nationality_source_url": "https://www.iplt20.com/players/bd6945ff-904f-4e4b-af8b-7cb7b3e371a3/mahipal-lomror/stats",
           "nationality_source_season": 2026,
           "profile_style_season": 2026,
-          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source": "Official IPLT20 career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/bd6945ff-904f-4e4b-af8b-7cb7b3e371a3/mahipal-lomror/stats",
           "career_stats_season": 2026
         },
@@ -4122,16 +4132,17 @@
             "nationality": "India",
             "date_of_birth": "1996-12-15",
             "batting_style": "Right-handed",
-            "bowling_style": "Right-arm medium-fast",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 14,
+            "runs": 25,
+            "wickets": 10,
+            "batting_average": 8.33,
+            "strike_rate": 178.57,
+            "economy": 11.83,
+            "bowling_average": 54.8
           },
           "ratings": {
             "batting": null,
@@ -4146,14 +4157,17 @@
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
           "roster_status_season": 2027,
-          "profile_source": "Official cricket board / franchise player profile",
-          "profile_source_url": "https://live-bccitv.epicon.in/players/1007/akash-deep?platform=international&type=men",
+          "profile_source": "Official IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/5bdb8d0b-74d6-498b-860c-b740d36961dc/akash-deep/stats",
           "profile_source_season": 2026,
-          "nationality_source": "Official cricket board / franchise player profile",
-          "nationality_source_url": "https://live-bccitv.epicon.in/players/1007/akash-deep?platform=international&type=men",
+          "nationality_source": "Official IPLT20 player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/5bdb8d0b-74d6-498b-860c-b740d36961dc/akash-deep/stats",
           "nationality_source_season": 2026,
-          "profile_style_source": "https://live-bccitv.epicon.in/players/1007/akash-deep?platform=international&type=men",
-          "profile_style_season": 2026
+          "profile_style_source": "https://www.iplt20.com/players/5bdb8d0b-74d6-498b-860c-b740d36961dc/akash-deep/stats",
+          "profile_style_season": 2026,
+          "career_stats_source": "Official IPLT20 career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/5bdb8d0b-74d6-498b-860c-b740d36961dc/akash-deep/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Yash Dhull",
@@ -6074,12 +6088,13 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 125,
+            "runs": 1496,
+            "wickets": 10,
+            "batting_average": 17.6,
+            "strike_rate": 127.65,
+            "economy": 8.64,
+            "bowling_average": 54.6
           },
           "ratings": {
             "batting": null,
@@ -6091,17 +6106,20 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats",
           "role_season": 2026,
-          "profile_style_source": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats?format=t20i",
+          "profile_style_source": "https://www.iplt20.com/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats?timeline=career",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
           "roster_status_season": 2027,
-          "profile_source": "BCCI player profile",
-          "profile_source_url": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats?format=t20i",
+          "profile_source": "Official IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats?timeline=career",
           "profile_source_season": 2026,
           "profile_style_season": 2026,
-          "nationality_source": "BCCI player profile",
-          "nationality_source_url": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats?format=t20i",
-          "nationality_source_season": 2026
+          "nationality_source": "Official IPLT20 player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats?timeline=career",
+          "nationality_source_season": 2026,
+          "career_stats_source": "Official IPLT20 career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats?timeline=career",
+          "career_stats_season": 2026
         },
         {
           "name": "Connor Esterhuizen",
@@ -9183,19 +9201,20 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1998-02-28",
             "batting_style": "Left-handed",
             "bowling_style": "Left-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 20,
+            "runs": 20,
+            "wickets": 20,
+            "batting_average": 3.33,
+            "strike_rate": 64.52,
+            "economy": 8.62,
+            "bowling_average": 31.9
           },
           "ratings": {
             "batting": null,
@@ -9207,10 +9226,20 @@
           "role_source": "Player profile / franchise squad listing",
           "role_source_url": "https://www.delhicapitals.in/players/68173-chetan-sakariya-profile",
           "role_season": 2026,
-          "profile_style_source": "https://www.delhicapitals.in/players/68173-chetan-sakariya-profile",
+          "profile_style_source": "https://www.iplt20.com/players/b8bbca97-fd1f-4914-9a27-55171187f061/chetan-sakariya/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/b8bbca97-fd1f-4914-9a27-55171187f061/chetan-sakariya/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "Official IPLT20 player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/b8bbca97-fd1f-4914-9a27-55171187f061/chetan-sakariya/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "Official IPLT20 career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/b8bbca97-fd1f-4914-9a27-55171187f061/chetan-sakariya/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Abhimanyu Easwaran",
