@@ -1,0 +1,1836 @@
+{
+  "schema_version": 1,
+  "game": "JESUS TYSON 2027",
+  "note": "User-supplied roster list. Possible players are unconfirmed candidates, not official signings. Roles and jersey numbers are intentionally blank until verified.",
+  "teams": [
+    {
+      "short_name": "MI",
+      "name": "Mumbai Indians",
+      "colors": {
+        "primary": "#1477E8",
+        "secondary": "#F5C542"
+      },
+      "players": [
+        {
+          "name": "Jasprit Bumrah",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Arshdeep Singh",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Suryakumar Yadav",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Rohit Sharma",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Tilak Varma",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Naman Dhir",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Will Jacks",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sherfane Rutherford",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shardul Thakur",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Mitchell Santner",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ryan Rickelton",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Quinton de Kock",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Corbin Bosch",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Raj Bawa",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ashwani Kumar",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Raghu Sharma",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Daryl Mitchell",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Karun Nair",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Trent Boult",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Nehal Wadhera",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Abishek Porel",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Umran Malik",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Simarjeet Singh",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ishant Sharma",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Hardik Tamore",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "short_name": "CSK",
+      "name": "Chennai Super Kings",
+      "colors": {
+        "primary": "#F5C400",
+        "secondary": "#173A73"
+      },
+      "players": [
+        {
+          "name": "Ruturaj Gaikwad",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sanju Samson",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Kartik Sharma",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Liam Livingstone",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shivam Dube",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Noor Ahmad",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Rahul Chahar",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Anshul Kamboj",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Jack Edwards",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Gurjapneet Singh",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Dewald Brevis",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Akeal Hosein",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Jamie Overton",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sarfaraz Khan",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shreyas Gopal",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ayush Mhatre",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ramakrishna Ghosh",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Urvil Patel",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Mukesh Choudhary",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Avesh Khan",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Anrich Nortje",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Mahipal Lomror",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Nitish Rana",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shahrukh Khan",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Yash Dalal",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "short_name": "RCB",
+      "name": "Royal Challengers Bengaluru",
+      "colors": {
+        "primary": "#C62836",
+        "secondary": "#D9A441"
+      },
+      "players": [
+        {
+          "name": "Phil Salt",
+          "roster_status": "retained",
+          "role": "Wicket-Keeper",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Jitesh Sharma",
+          "roster_status": "retained",
+          "role": "Wicket-Keeper",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Jordan Cox",
+          "roster_status": "retained",
+          "role": "Wicket-Keeper",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Virat Kohli",
+          "roster_status": "retained",
+          "role": "Batsman",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Rajat Patidar",
+          "roster_status": "retained",
+          "role": "Batsman",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Tim David",
+          "roster_status": "retained",
+          "role": "Batsman",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Devdutt Padikkal",
+          "roster_status": "retained",
+          "role": "Batsman",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Venkatesh Iyer",
+          "roster_status": "retained",
+          "role": "All-Rounder",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Krunal Pandya",
+          "roster_status": "retained",
+          "role": "All-Rounder",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Romario Shepherd",
+          "roster_status": "retained",
+          "role": "All-Rounder",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Kanishk Chouhan",
+          "roster_status": "retained",
+          "role": "All-Rounder",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Vicky Ostwal",
+          "roster_status": "retained",
+          "role": "All-Rounder",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Josh Hazlewood",
+          "roster_status": "retained",
+          "role": "Bowler",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Bhuvneshwar Kumar",
+          "roster_status": "retained",
+          "role": "Bowler",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Rasikh Salam Dar",
+          "roster_status": "retained",
+          "role": "Bowler",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Yash Dayal",
+          "roster_status": "retained",
+          "role": "Bowler",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Suyash Sharma",
+          "roster_status": "retained",
+          "role": "Bowler",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Jacob Duffy",
+          "roster_status": "retained",
+          "role": "Bowler",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Nuwan Thushara",
+          "roster_status": "retained",
+          "role": "Bowler",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Abhinandan Singh",
+          "roster_status": "retained",
+          "role": "Bowler",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Manoj Bhandage",
+          "roster_status": "possible",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Swapnil Singh",
+          "roster_status": "possible",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Suyash Prabhudessai",
+          "roster_status": "possible",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Akash Madhwal",
+          "roster_status": "possible",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "short_name": "LSG",
+      "name": "Lucknow Super Giants",
+      "colors": {
+        "primary": "#25A9D6",
+        "secondary": "#F07822"
+      },
+      "players": [
+        {
+          "name": "Nicholas Pooran",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Kuldeep Yadav",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Mayank Yadav",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Josh Inglis",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Abdul Samad",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ayush Badoni",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Mitchell Marsh",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Mukul Choudhary",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sam Curran",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shahbaz Ahmed",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Akshat Raghuwanshi",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Aiden Markram",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Mohsin Khan",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Arshin Kulkarni",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Digvesh Rathi",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Prince Yadav",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Akash Singh",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Arjun Tendulkar",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Jake Fraser-McGurk",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Wanindu Hasaranga",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Dian Forrester",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Deepak Chahar",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Akash Deep",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Yash Dhull",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "short_name": "KKR",
+      "name": "Kolkata Knight Riders",
+      "colors": {
+        "primary": "#713A91",
+        "secondary": "#E2B84B"
+      },
+      "players": [
+        {
+          "name": "Cameron Green",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Rinku Singh",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sunil Narine",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Varun Chakravarthy",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Harshit Rana",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ramandeep Singh",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Angkrish Raghuvanshi",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Finn Allen",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Vaibhav Arora",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Tim Seifert",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Rovman Powell",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Manish Pandey",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Anukul Roy",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Kartik Tyagi",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sarthak Ranjan",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Prashant Solanki",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Saurabh Dubey",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shimron Hetmyer",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Bevon Jacobs",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ben Stokes",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Vikalp Tiwari",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Krish Bhagat",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Manvanth Kumar",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ravi Singh",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Robin Minz",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "short_name": "RR",
+      "name": "Rajasthan Royals",
+      "colors": {
+        "primary": "#E65B9A",
+        "secondary": "#2876C7"
+      },
+      "players": [
+        {
+          "name": "Yashasvi Jaiswal",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Riyan Parag",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ravindra Jadeja",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Dhruv Jurel",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Jofra Archer",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Mohammed Shami",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ravi Bishnoi",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sandeep Sharma",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Nandre Burger",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Dasun Shanaka",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Vaibhav Sooryavanshi",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sushant Mishra",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shubham Dubey",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Donovan Ferreira",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "M Siddharth",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Aman Rao",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Lhuan-dre Pretorius",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Yash Raj Punja",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Brijesh Sharma",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Rachin Ravindra",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Deepak Hooda",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Connor Esterhuizen",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Rahul Tripathi",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Matheesha Pathirana",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Uday Saharan",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "short_name": "DC",
+      "name": "Delhi Capitals",
+      "colors": {
+        "primary": "#1767B2",
+        "secondary": "#D62839"
+      },
+      "players": [
+        {
+          "name": "Axar Patel",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Rishabh Pant",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "KL Rahul",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Tristan Stubbs",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Auqib Nabi",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Mukesh Kumar",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ashutosh Sharma",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "David Miller",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Lungi Ngidi",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Kyle Jamieson",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sameer Rizvi",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Prithvi Shaw",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Madhav Tiwari",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Zeeshan Ansari",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Vipraj Nigam",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Tripurana Vijay",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Pathum Nissanka",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Duan Jansen",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Kusal Mendis",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shai Hope",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Tushar Deshpande",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Jaydev Unadkat",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Himmat Singh",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sahil Parakh",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Mayank Markande",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "short_name": "PBKS",
+      "name": "Punjab Kings",
+      "colors": {
+        "primary": "#D62839",
+        "secondary": "#D9DDE4"
+      },
+      "players": [
+        {
+          "name": "Shreyas Iyer",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Hardik Pandya",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Yuzvendra Chahal",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Marcus Stoinis",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Marco Jansen",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shashank Singh",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ben Dwarshuis",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Prabhsimran Singh",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Priyansh Arya",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Cooper Connolly",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Azmatullah Omarzai",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Vijaykumar Vyshak",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Yash Thakur",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Harpreet Brar",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Vishnu Vinod",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Xavier Bartlett",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Musheer Khan",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Harnoor Singh",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Suryansh Shedge",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Arab Gul",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Allah Mohammad Ghazanfar",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Khilan Patel",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "M Hemanth Reddy",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Prashant Veer",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Aryan Juyal",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "short_name": "SRH",
+      "name": "Sunrisers Hyderabad",
+      "colors": {
+        "primary": "#F07822",
+        "secondary": "#17191F"
+      },
+      "players": [
+        {
+          "name": "Heinrich Klaasen",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Pat Cummins",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Abhishek Sharma",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ishan Kishan",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Nitish Kumar Reddy",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "T Natarajan",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Khaleel Ahmed",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Nathan Ellis",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Salil Arora",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Eshan Malinga",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Brydon Carse",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Aniket Verma",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Harsh Dubey",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "R Smaran",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Praful Hinge",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sakib Hussain",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shivang Kumar",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Krains Fuletra",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Mayank Agarwal",
+          "roster_status": "possible",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Rahul Tripathi",
+          "roster_status": "possible",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Abdul Samad",
+          "roster_status": "possible",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shahbaz Ahmed",
+          "roster_status": "possible",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Umran Malik",
+          "roster_status": "possible",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Kartik Tyagi",
+          "roster_status": "possible",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "short_name": "GT",
+      "name": "Gujarat Titans",
+      "colors": {
+        "primary": "#4A8CCB",
+        "secondary": "#D6E0EA"
+      },
+      "players": [
+        {
+          "name": "Rashid Khan",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shubman Gill",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Jos Buttler",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Mohammed Siraj",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Kagiso Rabada",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Prasidh Krishna",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sai Sudharsan",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Jason Holder",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Harshal Patel",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Rahul Tewatia",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Washington Sundar",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Glenn Phillips",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Tom Banton",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "R Sai Kishore",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Gurnoor Brar",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Arshad Khan",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Ashok Sharma",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Jayant Yadav",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Kumar Kushagra",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Manav Suthar",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Anuj Rawat",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Nishant Sindhu",
+          "roster_status": "retained",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sineth Jayawardena",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Shamar Springer",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        },
+        {
+          "name": "Sukhdeep Singh Bajwa",
+          "roster_status": "bought",
+          "role": "",
+          "jersey_number": null,
+          "photo": ""
+        }
+      ]
+    }
+  ]
+}
