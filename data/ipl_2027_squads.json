@@ -715,19 +715,19 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "New Zealand",
+            "date_of_birth": "1991-05-20",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 15,
+            "runs": 351,
+            "wickets": 1,
+            "batting_average": 27,
+            "strike_rate": 131.46,
+            "economy": 12.13
           },
           "ratings": {
             "batting": null,
@@ -739,10 +739,20 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.cricbuzz.com/profiles/10713/mitchell",
           "role_season": 2026,
-          "profile_style_source": "https://www.cricbuzz.com/profiles/10713/mitchell",
+          "profile_style_source": "https://www.iplt20.com/players/aa2bd15c-bcc4-40aa-9518-215caaa6039b/daryl-mitchell/stats?timeline=career",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/aa2bd15c-bcc4-40aa-9518-215caaa6039b/daryl-mitchell/stats?timeline=career",
+          "profile_source_season": 2026,
+          "nationality_source": "IPLT20 official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/aa2bd15c-bcc4-40aa-9518-215caaa6039b/daryl-mitchell/stats?timeline=career",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/aa2bd15c-bcc4-40aa-9518-215caaa6039b/daryl-mitchell/stats?timeline=career",
+          "career_stats_season": 2026
         },
         {
           "name": "Karun Nair",
@@ -791,18 +801,18 @@
           "jersey_number": 18,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "New Zealand",
+            "date_of_birth": "1989-07-22",
             "batting_style": "Right-hand bat",
             "bowling_style": "Left-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
-            "matches": 124,
+            "matches": 125,
             "runs": 93,
             "wickets": 145,
             "batting_average": 9.3,
-            "strike_rate": 109.4,
+            "strike_rate": 109.41,
             "economy": 8.49
           },
           "ratings": {
@@ -818,12 +828,20 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251226/5b347ac8211244940b60fdbe04e048d5.jpg",
-          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
-          "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "profile_style_source": "https://www.iplt20.com/players/684afa6e-59c8-4425-bcef-8d95659af6af/trent-boult/stats",
+          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/684afa6e-59c8-4425-bcef-8d95659af6af/trent-boult/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/684afa6e-59c8-4425-bcef-8d95659af6af/trent-boult/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "IPLT20 official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/684afa6e-59c8-4425-bcef-8d95659af6af/trent-boult/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_season": 2026
         },
         {
           "name": "Nehal Wadhera",
@@ -1852,14 +1870,20 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/66b596157ac2d1312c94fcee8b5134a2.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
-          "career_stats_source": "IPLT20 player career statistics",
+          "profile_style_source": "https://www.iplt20.com/players/8ff6d6c1-e5a9-41c2-9453-e451c85d1813/avesh-khan/stats",
+          "career_stats_source": "IPLT20 official player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/8ff6d6c1-e5a9-41c2-9453-e451c85d1813/avesh-khan/stats",
           "profile_source": "IPLT20 player profile",
           "profile_source_url": "https://www.iplt20.com/players/8ff6d6c1-e5a9-41c2-9453-e451c85d1813/avesh-khan/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source_season": 2026,
+          "nationality_source": "IPLT20 official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/8ff6d6c1-e5a9-41c2-9453-e451c85d1813/avesh-khan/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_season": 2026
         },
         {
           "name": "Anrich Nortje",
@@ -1947,18 +1971,18 @@
           "jersey_number": 36,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1993-12-27",
             "batting_style": "Left Handed Bat",
             "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
+            "matches": 127,
+            "runs": 3078,
             "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
+            "batting_average": 27.73,
+            "strike_rate": 137.72,
             "economy": null
           },
           "ratings": {
@@ -1975,10 +1999,20 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250124/8c8e63ed6b8e7a26b3a3ad05059f2a83.png",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.iplt20.com/players/610a260d-3195-4760-84d8-5354607a832c/nitish-rana/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/610a260d-3195-4760-84d8-5354607a832c/nitish-rana/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "IPLT20 official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/610a260d-3195-4760-84d8-5354607a832c/nitish-rana/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/610a260d-3195-4760-84d8-5354607a832c/nitish-rana/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Shahrukh Khan",
@@ -3775,18 +3809,18 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "Australia",
+            "date_of_birth": "2002-04-11",
             "batting_style": "Right-handed",
             "bowling_style": "Leg-break googly",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
+            "matches": 15,
+            "runs": 385,
+            "wickets": 0,
+            "batting_average": 25.67,
+            "strike_rate": 199.48,
             "economy": null
           },
           "ratings": {
@@ -3799,10 +3833,20 @@
           "role_source": "Player profile / franchise squad listing",
           "role_source_url": "https://www.icc-cricket.com/rankings/70746/jake-fraser-mcgurk",
           "role_season": 2026,
-          "profile_style_source": "https://www.icc-cricket.com/rankings/70746/jake-fraser-mcgurk",
+          "profile_style_source": "https://www.iplt20.com/players/82ffffe2-f99e-4799-a029-b37dbb2d5c16/jake-fraser-mcgurk/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/82ffffe2-f99e-4799-a029-b37dbb2d5c16/jake-fraser-mcgurk/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "IPLT20 official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/82ffffe2-f99e-4799-a029-b37dbb2d5c16/jake-fraser-mcgurk/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/82ffffe2-f99e-4799-a029-b37dbb2d5c16/jake-fraser-mcgurk/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Wanindu Hasaranga",
@@ -3886,8 +3930,8 @@
           "jersey_number": 56,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1992-08-07",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm medium",
             "height_cm": null
@@ -3897,7 +3941,7 @@
             "runs": 142,
             "wickets": 96,
             "batting_average": 14.2,
-            "strike_rate": 137.9,
+            "strike_rate": 137.86,
             "economy": 8.3
           },
           "ratings": {
@@ -3913,12 +3957,20 @@
           "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250120/83c455367c93f60b5f8e9ea634d867f2.png",
-          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
-          "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "profile_style_source": "https://www.iplt20.com/players/1cda4d55-ae58-4bd0-9eef-a689660cb59b/deepak-chahar/stats",
+          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/1cda4d55-ae58-4bd0-9eef-a689660cb59b/deepak-chahar/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/1cda4d55-ae58-4bd0-9eef-a689660cb59b/deepak-chahar/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "IPLT20 official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/1cda4d55-ae58-4bd0-9eef-a689660cb59b/deepak-chahar/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_season": 2026
         },
         {
           "name": "Akash Deep",
@@ -4700,18 +4752,18 @@
           "jersey_number": 2,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "West Indies",
+            "date_of_birth": "1996-12-26",
             "batting_style": "Left-Handed",
             "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
+            "matches": 94,
+            "runs": 1560,
             "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
+            "batting_average": 27.37,
+            "strike_rate": 149.28,
             "economy": null
           },
           "ratings": {
@@ -4728,10 +4780,20 @@
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
-          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.iplt20.com/players/c7f6b263-8041-461f-8b3a-82c070d68510/shimron-hetmyer/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/c7f6b263-8041-461f-8b3a-82c070d68510/shimron-hetmyer/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "IPLT20 official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/c7f6b263-8041-461f-8b3a-82c070d68510/shimron-hetmyer/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/c7f6b263-8041-461f-8b3a-82c070d68510/shimron-hetmyer/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Bevon Jacobs",
@@ -4852,19 +4914,19 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "2004-11-06",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 3,
+            "runs": 10,
+            "wickets": 0,
+            "batting_average": 10,
+            "strike_rate": 47.62,
+            "economy": 10.5
           },
           "ratings": {
             "batting": null,
@@ -4878,7 +4940,18 @@
           "role_season": 2026,
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/ec280c77-b2ea-428a-9863-69f71c25e788/krish-bhagat/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "IPLT20 official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/ec280c77-b2ea-428a-9863-69f71c25e788/krish-bhagat/stats",
+          "nationality_source_season": 2026,
+          "profile_style_source": "https://www.iplt20.com/players/ec280c77-b2ea-428a-9863-69f71c25e788/krish-bhagat/stats",
+          "profile_style_season": 2026,
+          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/ec280c77-b2ea-428a-9863-69f71c25e788/krish-bhagat/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Manvanth Kumar",
@@ -6848,19 +6921,19 @@
           "jersey_number": 7,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1991-10-18",
             "batting_style": "Right-hand bat",
             "bowling_style": "Left-arm fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
+            "matches": 116,
             "runs": null,
-            "wickets": null,
+            "wickets": 114,
             "batting_average": null,
             "strike_rate": null,
-            "economy": null
+            "economy": 8.94
           },
           "ratings": {
             "batting": null,
@@ -6874,10 +6947,20 @@
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
-          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "profile_style_source": "https://www.iplt20.com/players/48aa5dc3-9990-4f47-bd84-bd6902667da2/jaydev-unadkat/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/48aa5dc3-9990-4f47-bd84-bd6902667da2/jaydev-unadkat/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "IPLT20 official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/48aa5dc3-9990-4f47-bd84-bd6902667da2/jaydev-unadkat/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/48aa5dc3-9990-4f47-bd84-bd6902667da2/jaydev-unadkat/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Himmat Singh",
@@ -7936,19 +8019,19 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "2005-11-24",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 6,
+            "runs": 90,
+            "wickets": 0,
+            "batting_average": 45,
+            "strike_rate": 134.33,
+            "economy": 12.5
           },
           "ratings": {
             "batting": null,
@@ -7962,7 +8045,18 @@
           "role_season": 2026,
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/00cacbc7-9653-4040-9ff3-03f6b4fb114b/prashant-veer/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "IPLT20 official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/00cacbc7-9653-4040-9ff3-03f6b4fb114b/prashant-veer/stats",
+          "nationality_source_season": 2026,
+          "profile_style_source": "https://www.iplt20.com/players/00cacbc7-9653-4040-9ff3-03f6b4fb114b/prashant-veer/stats",
+          "profile_style_season": 2026,
+          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/00cacbc7-9653-4040-9ff3-03f6b4fb114b/prashant-veer/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Aryan Juyal",
@@ -8758,18 +8852,18 @@
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1991-02-16",
             "batting_style": "Right-handed",
             "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
+            "matches": 131,
+            "runs": 2756,
             "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
+            "batting_average": 22.97,
+            "strike_rate": 133.53,
             "economy": null
           },
           "ratings": {
@@ -8782,10 +8876,20 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.cricbuzz.com/profiles/2195/Mayank-Agarwal",
           "role_season": 2026,
-          "profile_style_source": "https://www.cricbuzz.com/profiles/2195/Mayank-Agarwal",
+          "profile_style_source": "https://www.iplt20.com/players/03509458-4ece-44c7-b959-a04ed68fe312/mayank-agarwal/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/03509458-4ece-44c7-b959-a04ed68fe312/mayank-agarwal/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "IPLT20 official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/03509458-4ece-44c7-b959-a04ed68fe312/mayank-agarwal/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "IPLT20 official player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/03509458-4ece-44c7-b959-a04ed68fe312/mayank-agarwal/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Anmolpreet Singh",
