@@ -13,6 +13,7 @@ var selected_info: Label
 var player_portrait: TextureRect
 var portrait_fallback: Label
 var count_label: Label
+var search_input: LineEdit
 var filter_status := "all"
 var all_players: Array = []
 
@@ -107,6 +108,12 @@ func _build_screen() -> void:
 		filter_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		filter_button.pressed.connect(func(): _set_filter(item["id"]))
 		filters.add_child(filter_button)
+
+	search_input = LineEdit.new()
+	search_input.placeholder_text = "Search player name..."
+	search_input.clear_button_enabled = true
+	search_input.text_changed.connect(_on_search_changed)
+	left_box.add_child(search_input)
 
 	count_label = Label.new()
 	count_label.add_theme_color_override("font_color", GOLD)
@@ -205,6 +212,10 @@ func _refresh_players() -> void:
 		var status := str(player.get("roster_status", ""))
 		if filter_status != "all" and status != filter_status:
 			continue
+		var query := search_input.text.strip_edges().to_lower() if is_instance_valid(search_input) else ""
+		var player_name := str(player.get("name", "")).to_lower()
+		if not query.is_empty() and not player_name.contains(query):
+			continue
 		shown += 1
 		var row := Button.new()
 		row.custom_minimum_size = Vector2(0, 48)
@@ -219,6 +230,9 @@ func _refresh_players() -> void:
 		player_list.add_child(row)
 	count_label.text = str(shown) + " PLAYERS SHOWN  •  " + str(all_players.size()) + " TOTAL"
 
+func _on_search_changed(_value: String) -> void:
+	_refresh_players()
+
 func _select_player(player: Dictionary) -> void:
 	selected_player = player
 	jersey_name.text = str(player.get("name", "PLAYER")).to_upper()
@@ -231,9 +245,13 @@ func _select_player(player: Dictionary) -> void:
 	var stats: Dictionary = player.get("career_stats", {})
 	selected_info.text = status + "  •  " + role_text
 	selected_info.text += "\nNationality: " + _profile_value(profile, "nationality")
+	selected_info.text += "\nDate of birth: " + _profile_value(profile, "date_of_birth")
 	selected_info.text += "\nBatting: " + _profile_value(profile, "batting_style")
 	selected_info.text += "\nBowling: " + _profile_value(profile, "bowling_style")
+	selected_info.text += "\nHeight: " + _stat_value(profile, "height_cm", "cm") + " cm"
 	selected_info.text += "\nCareer: " + _stat_value(stats, "matches", "matches") + " matches  •  " + _stat_value(stats, "runs", "runs") + " runs  •  " + _stat_value(stats, "wickets", "wickets") + " wickets"
+	selected_info.text += "\nBatting average: " + _stat_value(stats, "batting_average", "") + "  •  Strike rate: " + _stat_value(stats, "strike_rate", "")
+	selected_info.text += "\nBowling economy: " + _stat_value(stats, "economy", "")
 	selected_info.text += "\nJersey number: " + jersey_number.text
 	_update_portrait(player)
 
