@@ -58,19 +58,19 @@
           "jersey_number": 2,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1999-02-05",
             "batting_style": "Left-Handed",
             "bowling_style": "Left-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 96,
+            "runs": 32,
+            "wickets": 111,
+            "batting_average": 5.33,
+            "strike_rate": 68.09,
+            "economy": 9.19
           },
           "ratings": {
             "batting": null,
@@ -86,7 +86,11 @@
           "role_season": 2026,
           "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
           "photo_url": "https://img.ipl.com/upload/20251223/7ef32ff683739f8ca4bd1a5caa043582.jpg",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/9421928e-793b-488e-8b97-c5746ecef946/arshdeep-singh/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/9421928e-793b-488e-8b97-c5746ecef946/arshdeep-singh/stats"
         },
         {
           "name": "Suryakumar Yadav",
@@ -2747,19 +2751,19 @@
           "jersey_number": 29,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "West Indies",
+            "date_of_birth": "1995-10-02",
             "batting_style": "Left-hand",
             "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 104,
+            "runs": 2527,
+            "wickets": 0,
+            "batting_average": 31.59,
+            "strike_rate": 164.2,
+            "economy": 0
           },
           "ratings": {
             "batting": null,
@@ -2775,7 +2779,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/7e8d2b567b51e8b98c875786e1c1b698.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/26601efd-f23c-4df8-8083-fa50f40922ea/nicholas-pooran/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/26601efd-f23c-4df8-8083-fa50f40922ea/nicholas-pooran/stats"
         },
         {
           "name": "Kuldeep Yadav",
@@ -2784,19 +2792,19 @@
           "jersey_number": 23,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1994-12-14",
             "batting_style": "Left-Handed",
             "bowling_style": "Left-Arm Wrist-Spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 110,
+            "runs": 210,
+            "wickets": 112,
+            "batting_average": 11.67,
+            "strike_rate": 83.33,
+            "economy": 8.26
           },
           "ratings": {
             "batting": null,
@@ -2812,7 +2820,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260806/9b270a9bff5f97c454471cb7f978f5a6.png",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/a4d693fd-c189-41df-a59c-544032c2bea6/kuldeep-yadav/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/a4d693fd-c189-41df-a59c-544032c2bea6/kuldeep-yadav/stats"
         },
         {
           "name": "Mayank Yadav",
@@ -5474,19 +5486,19 @@
           "jersey_number": 17,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1997-10-04",
             "batting_style": "Left-Hand Bat",
             "bowling_style": "Left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 139,
+            "runs": 3865,
+            "wickets": 0,
+            "batting_average": 33.61,
+            "strike_rate": 146.79,
+            "economy": 0
           },
           "ratings": {
             "batting": null,
@@ -5499,7 +5511,11 @@
           "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/",
           "photo_url": "https://img.ipl.com/upload/20260824/b7c1c8c1cd0c5a2bae60fdc5a0f94524.png",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/7ab8f25f-7187-45ca-b6cc-f3e966d7bf54/rishabh-pant/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/7ab8f25f-7187-45ca-b6cc-f3e966d7bf54/rishabh-pant/stats"
         },
         {
           "name": "KL Rahul",
@@ -6343,19 +6359,19 @@
           "jersey_number": 96,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1994-12-06",
             "batting_style": "Right-handed",
             "bowling_style": "Right-Arm Leg-Spin",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 147,
+            "runs": 4229,
+            "wickets": 0,
+            "batting_average": 35.84,
+            "strike_rate": 136.73,
+            "economy": 7
           },
           "ratings": {
             "batting": null,
@@ -6371,7 +6387,11 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20241022/11bb9e90cb43dcf316a0b624ae0aea59.png",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/cef1971a-977f-4ede-aa47-ea51659d659b/shreyas-iyer/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/cef1971a-977f-4ede-aa47-ea51659d659b/shreyas-iyer/stats"
         },
         {
           "name": "Hardik Pandya",
@@ -7299,19 +7319,19 @@
           "jersey_number": 30,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "Australia",
+            "date_of_birth": "1993-05-08",
             "batting_style": "Right-hand bat",
             "bowling_style": "Right arm Fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 80,
+            "runs": 642,
+            "wickets": 87,
+            "batting_average": 19.45,
+            "strike_rate": 152.49,
+            "economy": 8.89
           },
           "ratings": {
             "batting": null,
@@ -7324,7 +7344,11 @@
           "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "photo_url": "https://img.ipl.com/upload/20251220/5236db69d962a0e8c621e5543344621d.jpg",
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
-          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/159a6337-5b3b-4246-9443-e96965339d21/pat-cummins/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/159a6337-5b3b-4246-9443-e96965339d21/pat-cummins/stats"
         },
         {
           "name": "Abhishek Sharma",
@@ -7374,19 +7398,19 @@
           "jersey_number": 23,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
+            "nationality": "India",
+            "date_of_birth": "1998-07-18",
             "batting_style": "Left-Handed",
             "bowling_style": "Right-arm leg break",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 134,
+            "runs": 3600,
+            "wickets": 0,
+            "batting_average": 30.51,
+            "strike_rate": 143.54,
+            "economy": 24
           },
           "ratings": {
             "batting": null,
@@ -7399,7 +7423,11 @@
           "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "photo_url": "https://img.ipl.com/upload/20260806/d08d07f8ddd518f92e1454c96d23102d.png",
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
-          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "career_stats_source": "IPLT20 player career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/5f081518-ee31-4108-b762-87e555effb73/ishan-kishan/stats",
+          "profile_source": "IPLT20 player profile",
+          "profile_source_url": "https://www.iplt20.com/players/5f081518-ee31-4108-b762-87e555effb73/ishan-kishan/stats"
         },
         {
           "name": "Nitish Kumar Reddy",
