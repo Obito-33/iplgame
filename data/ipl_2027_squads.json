@@ -58,8 +58,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-handed",
-            "bowling_style": "Left-arm fast",
+            "batting_style": "Left-Handed",
+            "bowling_style": "Left-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -81,7 +81,8 @@
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Suryakumar Yadav",
@@ -494,8 +495,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -518,7 +519,8 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/6afc039cb9c8c91100521440a57865e2.jpg",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Ashwani Kumar",
@@ -634,8 +636,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -659,7 +661,8 @@
           "photo_url": "https://img.ipl.com/upload/20251106/0ec9ba224ab26f043c00274c16deda77.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Trent Boult",
@@ -706,8 +709,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -731,7 +734,8 @@
           "photo_url": "https://img.ipl.com/upload/20251107/9acdc77cda3bb27901076829a8bc6ffa.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Abishek Porel",
@@ -742,7 +746,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-handed",
+            "batting_style": "Left-Handed",
             "bowling_style": "",
             "height_cm": null
           },
@@ -778,8 +782,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-Hand Bat",
+            "bowling_style": "Right-Arm Medium",
             "height_cm": null
           },
           "career_stats": {
@@ -801,7 +805,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Simarjeet Singh",
@@ -948,7 +953,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/2e711bdfc9f372595f3081c9f2255d5a.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Sanju Samson",
@@ -984,7 +990,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20241016/45c430ec258b66b9e13e938a55e62dbb.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Kartik Sharma",
@@ -995,7 +1002,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
+            "batting_style": "Right-handed",
             "bowling_style": "",
             "height_cm": null
           },
@@ -1088,7 +1095,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251225/fa585cd974ea490579608c9f249b607c.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Noor Ahmad",
@@ -1124,7 +1132,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260206/15a173497cfcfbf63ce12550cb59a909.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Rahul Chahar",
@@ -1135,8 +1144,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -1160,7 +1169,8 @@
           "photo_url": "https://img.ipl.com/upload/20251104/2d4b01611b06f4690439fc2038a97654.jpg",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Anshul Kamboj",
@@ -1171,8 +1181,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -1196,7 +1206,8 @@
           "photo_url": "https://img.ipl.com/upload/20251103/d06eece33de71202c0d32058ebc29cb0.jpg",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Jack Edwards",
@@ -1242,8 +1253,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Left-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -1267,7 +1278,8 @@
           "photo_url": "https://img.ipl.com/upload/20251104/efe2728500087d85df0d7568a5df3d9b.jpg",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Dewald Brevis",
@@ -1312,8 +1324,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -1337,7 +1349,8 @@
           "photo_url": "https://img.ipl.com/upload/20251230/a3c09b5de0eeca46abfee69764d37ba4.jpg",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Jamie Overton",
@@ -1446,8 +1459,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -1471,7 +1484,8 @@
           "photo_url": "https://img.ipl.com/upload/20251104/678aa72f11c728b247221b874e3b6521.jpg",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Ramakrishna Ghosh",
@@ -1482,8 +1496,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -1507,7 +1521,8 @@
           "photo_url": "https://img.ipl.com/upload/20260112/46b0cd7eb76ed453c534d4ec2310f9fb.jpg",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Urvil Patel",
@@ -1518,8 +1533,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium seam",
             "height_cm": null
           },
           "career_stats": {
@@ -1543,7 +1558,8 @@
           "photo_url": "https://img.ipl.com/upload/20251219/63f544e6d33ca834667b24b539a0478f.jpg",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Mukesh Choudhary",
@@ -1554,8 +1570,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -1579,7 +1595,8 @@
           "photo_url": "https://img.ipl.com/upload/20260402/e38ff5a327f9d6cd0d802eae8a7e844a.jpg",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Avesh Khan",
@@ -1590,8 +1607,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm fast",
+            "batting_style": "Right hand Bat",
+            "bowling_style": "Right-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -1615,7 +1632,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/66b596157ac2d1312c94fcee8b5134a2.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Anrich Nortje",
@@ -1696,8 +1714,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-hand bat",
-            "bowling_style": "Right-arm off-spin",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -1721,7 +1739,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250124/8c8e63ed6b8e7a26b3a3ad05059f2a83.png",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Shahrukh Khan",
@@ -1810,7 +1829,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm medium",
+            "bowling_style": "Right-Arm Medium",
             "height_cm": null
           },
           "career_stats": {
@@ -1834,7 +1853,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/b02f1a78acdc6de273794c9ae1957ea0.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Jitesh Sharma",
@@ -1845,8 +1865,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm off-spin",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -1870,7 +1890,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251104/940d1a1998229384d7423d8f67f1c60d.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Jordan Cox",
@@ -1906,7 +1927,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/b84697c22ebc33694ff3f921f8afb611.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Virat Kohli",
@@ -1942,7 +1964,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251222/6a637ab1b55193691878e82292833298.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Rajat Patidar",
@@ -1978,7 +2001,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251104/04a370389ccd9aabe6da50afe99e4d6e.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Tim David",
@@ -2014,7 +2038,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260127/eee193650deda8014c6101969b1f8fed.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Devdutt Padikkal",
@@ -2025,8 +2050,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -2050,7 +2075,8 @@
           "photo_url": "https://img.ipl.com/upload/20251219/781200914f29f36fdd1dbdb7b1a718e2.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Venkatesh Iyer",
@@ -2061,7 +2087,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-hand bat",
+            "batting_style": "Left Handed Bat",
             "bowling_style": "Right-arm medium",
             "height_cm": null
           },
@@ -2086,7 +2112,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251031/5c936812e5f60dd0a6174e126fc32b00.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Krunal Pandya",
@@ -2097,8 +2124,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-hand bat",
-            "bowling_style": "Slow left-arm orthodox",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Slow Left arm Orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -2122,7 +2149,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251104/9de7c1fa84cbbb7d7aae649dce1fca06.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Romario Shepherd",
@@ -2134,7 +2162,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Right-handed",
-            "bowling_style": "Right-arm fast",
+            "bowling_style": "Right-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -2158,7 +2186,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/727886341e7d8241186a628930dfc42f.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Kanishk Chouhan",
@@ -2169,8 +2198,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm Offbreak",
             "height_cm": null
           },
           "career_stats": {
@@ -2194,7 +2223,8 @@
           "photo_url": "https://img.ipl.com/upload/20251219/fdf84e42c1cf45232d5886eae8c18009.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Vicky Ostwal",
@@ -2239,8 +2269,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-handed",
-            "bowling_style": "Right-arm fast",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Right-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -2264,7 +2294,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/a8f23e51ca68d8031df0c17240191a8d.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Bhuvneshwar Kumar",
@@ -2275,8 +2306,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -2300,7 +2331,8 @@
           "photo_url": "https://img.ipl.com/upload/20260813/28a3ceca72914ab8657010a4cbc10c29.png",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Rasikh Salam Dar",
@@ -2311,7 +2343,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
@@ -2336,7 +2368,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/2eaef49a3ca1b6201ba8ef5bea5a26ed.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Yash Dayal",
@@ -2347,7 +2380,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "Left-arm fast-medium",
             "height_cm": null
           },
@@ -2372,7 +2405,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/4ec00b6b24f4c25efb98a1300f9f10ea.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Suyash Sharma",
@@ -2383,8 +2417,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm leg-spin",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm leg spin",
             "height_cm": null
           },
           "career_stats": {
@@ -2408,7 +2442,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/d1d7b22ed9e2eec2b681fff3652a3661.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Jacob Duffy",
@@ -2453,7 +2488,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
@@ -2478,7 +2513,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/47b57bcec2121c3d5b4e4170f5c2e7b6.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Abhinandan Singh",
@@ -2489,7 +2525,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
@@ -2514,7 +2550,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/0e1749ef2b72f3e553cb1f57abb1a23c.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Manoj Bhandage",
@@ -2557,7 +2594,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
@@ -2582,7 +2619,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/e00735b504b2c8edff360dbd69956c90.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
         },
         {
           "name": "Suyash Prabhudessai",
@@ -2625,8 +2663,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -2650,7 +2688,8 @@
           "photo_url": "https://img.ipl.com/upload/20250926/992edc18de72fd5139ab46145d93f323.jpg",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         }
       ]
     },
@@ -2672,7 +2711,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Left-hand",
-            "bowling_style": "Right-arm off-spin",
+            "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -2696,7 +2735,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/7e8d2b567b51e8b98c875786e1c1b698.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Kuldeep Yadav",
@@ -2707,8 +2747,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-handed",
-            "bowling_style": "Left-arm wrist-spin",
+            "batting_style": "Left-Handed",
+            "bowling_style": "Left-Arm Wrist-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -2732,7 +2772,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260806/9b270a9bff5f97c454471cb7f978f5a6.png",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Mayank Yadav",
@@ -2743,8 +2784,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm medium-fast",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right arm Medium fast",
             "height_cm": null
           },
           "career_stats": {
@@ -2768,7 +2809,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251016/bfd700a9972dc6f751e8e8c86737afff.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Josh Inglis",
@@ -2836,7 +2878,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/dc740625f8894e6327900782bb8c9f8a.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Ayush Badoni",
@@ -2848,7 +2891,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Right-handed",
-            "bowling_style": "Right-arm off-break",
+            "bowling_style": "Right-arm off break",
             "height_cm": null
           },
           "career_stats": {
@@ -2869,7 +2912,8 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/",
           "photo_url": "https://img.ipl.com/upload/20251103/e40cf858dbdc90803397b18952d07725.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Mitchell Marsh",
@@ -2912,7 +2956,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "",
             "height_cm": null
           },
@@ -2981,7 +3025,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Left-handed",
-            "bowling_style": "Slow left-arm orthodox",
+            "bowling_style": "Slow Left-arm Orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -3005,7 +3049,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/085f1ee900eb6e7bf6c2a12b502bb7a3.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Akshat Raghuwanshi",
@@ -3016,8 +3061,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm off-break",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm off break",
             "height_cm": null
           },
           "career_stats": {
@@ -3038,7 +3083,8 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/",
           "photo_url": "https://img.ipl.com/upload/20251223/daa2a90fcef7cae2c94d435dbc45054d.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Aiden Markram",
@@ -3050,7 +3096,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm off-spin",
+            "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -3074,7 +3120,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/9ad9a45eb9dc5351c8bc6b7285d97c33.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Mohsin Khan",
@@ -3085,7 +3132,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-hand bat",
+            "batting_style": "Left Handed Bat",
             "bowling_style": "Left-arm fast-medium",
             "height_cm": null
           },
@@ -3110,7 +3157,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/907186b14d552e89945ac16242e8d86c.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Arshin Kulkarni",
@@ -3146,7 +3194,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/506d179f75473f428157ebee3d3c28e7.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Digvesh Rathi",
@@ -3157,8 +3206,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm leg-break",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm Legbreak",
             "height_cm": null
           },
           "career_stats": {
@@ -3182,7 +3231,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/98ace43572a6f3c3ac13843a0e85253c.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Prince Yadav",
@@ -3193,7 +3243,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "Right-arm fast",
             "height_cm": null
           },
@@ -3218,7 +3268,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/570c6503ba9039ceb92e290e4de79827.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Akash Singh",
@@ -3229,8 +3280,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Left-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -3254,7 +3305,8 @@
           "photo_url": "https://img.ipl.com/upload/20251103/0a31e80711700e6a9a97e10604560a43.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Arjun Tendulkar",
@@ -3333,7 +3385,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Right-handed",
-            "bowling_style": "Right-arm leg-spin",
+            "bowling_style": "Right-Arm Leg-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -3357,7 +3409,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/acab8f869ea34b6f08cc794f144f384d.jpg",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Dian Forrester",
@@ -3511,8 +3564,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right arm Fast medium",
             "height_cm": null
           },
           "career_stats": {
@@ -3536,7 +3589,8 @@
           "photo_url": "https://img.ipl.com/upload/20260206/d9be1e65bf16db344f42e3b25d54c773.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Rinku Singh",
@@ -3547,8 +3601,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-handed",
-            "bowling_style": "Right-arm off-spin",
+            "batting_style": "Left-Handed",
+            "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -3572,7 +3626,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20241016/c190c535c9f93ab07287e2206ad4980d.jpg",
-          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Sunil Narine",
@@ -3583,8 +3638,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm offbreak",
             "height_cm": null
           },
           "career_stats": {
@@ -3608,7 +3663,8 @@
           "photo_url": "https://img.ipl.com/upload/20250811/a46578c86befc0714d0a431bbd58573f.png",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Varun Chakravarthy",
@@ -3619,8 +3675,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -3644,7 +3700,8 @@
           "photo_url": "https://img.ipl.com/upload/20251105/845ab75bbfb5d5319337a22e5e70a5f8.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Harshit Rana",
@@ -3688,8 +3745,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -3713,7 +3770,8 @@
           "photo_url": "https://img.ipl.com/upload/20251031/3008b5340b79bcdc95b6aa87ce57a866.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Angkrish Raghuvanshi",
@@ -3724,8 +3782,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Left-arm orthodox spin",
             "height_cm": null
           },
           "career_stats": {
@@ -3749,7 +3807,8 @@
           "photo_url": "https://img.ipl.com/upload/20251031/f71b89934cd9f214e18e348471abbe0c.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Finn Allen",
@@ -3760,8 +3819,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Hand Bat",
+            "bowling_style": "Right Arm Off Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -3785,7 +3844,8 @@
           "photo_url": "https://img.ipl.com/upload/20260209/900de5fb1816c935e5a6248274137223.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Vaibhav Arora",
@@ -3796,8 +3856,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -3821,7 +3881,8 @@
           "photo_url": "https://img.ipl.com/upload/20251105/a31b89a26dc7a7fb3e08fc3d0955bd3c.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Tim Seifert",
@@ -3832,8 +3893,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -3857,7 +3918,8 @@
           "photo_url": "https://img.ipl.com/upload/20251104/77f7baecbc26ee4473496589f9ce093a.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Rovman Powell",
@@ -3868,8 +3930,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right arm Medium fast",
             "height_cm": null
           },
           "career_stats": {
@@ -3893,7 +3955,8 @@
           "photo_url": "https://img.ipl.com/upload/20251113/023e1e031990864856654afe111d8e74.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Manish Pandey",
@@ -3904,8 +3967,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-Handed",
+            "bowling_style": "Right-Arm Medium",
             "height_cm": null
           },
           "career_stats": {
@@ -3929,7 +3992,8 @@
           "photo_url": "https://img.ipl.com/upload/20250918/0692398a568b3d8d7ac21b030e82e023.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Anukul Roy",
@@ -3940,8 +4004,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -3965,7 +4029,8 @@
           "photo_url": "https://img.ipl.com/upload/20251031/1e143bc63ef202b782b9a4ac938f661f.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Kartik Tyagi",
@@ -3976,8 +4041,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -4001,7 +4066,8 @@
           "photo_url": "https://img.ipl.com/upload/20251219/c62b931f31c1b0504f233a88c29e6f21.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Sarthak Ranjan",
@@ -4012,8 +4078,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm legbreak",
             "height_cm": null
           },
           "career_stats": {
@@ -4037,7 +4103,8 @@
           "photo_url": "https://img.ipl.com/upload/20251220/56e88b118f1a6413e5f976744c5d17eb.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Prashant Solanki",
@@ -4048,8 +4115,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-Arm Leg-Break",
             "height_cm": null
           },
           "career_stats": {
@@ -4073,7 +4140,8 @@
           "photo_url": "https://img.ipl.com/upload/20251220/66e3d31ee4dd0eca4bbaa00d56e4f562.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Saurabh Dubey",
@@ -4084,8 +4152,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Left-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -4109,7 +4177,8 @@
           "photo_url": "https://img.ipl.com/upload/20260401/ba18012f3a41395c9a1e7b6240dfe680.jpg",
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Shimron Hetmyer",
@@ -4120,8 +4189,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-Handed",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -4145,7 +4214,8 @@
           "photo_url": "https://img.ipl.com/upload/20260407/207941cc18d6d4cea4baf87d06519cd3.jpg",
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Bevon Jacobs",
@@ -4400,8 +4470,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-hand bat",
-            "bowling_style": "Right-arm leg-spin",
+            "batting_style": "Left-Hand Bat",
+            "bowling_style": "Right-arm Leg Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -4425,7 +4495,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20241017/d3d73abc4b3f4ed3ce0167b0201d375f.jpg",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Riyan Parag",
@@ -4437,7 +4508,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Right-handed",
-            "bowling_style": "Right-arm leg-spin",
+            "bowling_style": "Right-arm Leg Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -4461,7 +4532,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/d162ec4cfa9e6547c12e8cce8d137346.jpg",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Ravindra Jadeja",
@@ -4472,8 +4544,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -4497,7 +4569,8 @@
           "photo_url": "https://img.ipl.com/upload/20251222/0c9d20f83897a8dd8dfb6f657f71b22d.jpg",
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Dhruv Jurel",
@@ -4508,8 +4581,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-Handed",
+            "bowling_style": "Right-Arm Medium",
             "height_cm": null
           },
           "career_stats": {
@@ -4533,7 +4606,8 @@
           "photo_url": "https://img.ipl.com/upload/20251225/14dc8325f08e40007d67e6a2de210d97.jpg",
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Jofra Archer",
@@ -4544,8 +4618,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -4569,7 +4643,8 @@
           "photo_url": "https://img.ipl.com/upload/20260805/a43c15429e764684f8f5de1ee84b141f.png",
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Mohammed Shami",
@@ -4614,8 +4689,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-hand bat",
+            "bowling_style": "Right-Arm Leg-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -4639,7 +4714,8 @@
           "photo_url": "https://img.ipl.com/upload/20241017/4de0874f332bc0d1cefd2f7cbc58bae0.jpg",
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Sandeep Sharma",
@@ -4650,8 +4726,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm medium pace",
             "height_cm": null
           },
           "career_stats": {
@@ -4675,7 +4751,8 @@
           "photo_url": "https://img.ipl.com/upload/20251106/65e8f8ec1b49cde654207c8aa3abf41d.jpg",
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Nandre Burger",
@@ -4686,8 +4763,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand bat",
+            "bowling_style": "Left arm Medium fast",
             "height_cm": null
           },
           "career_stats": {
@@ -4711,7 +4788,8 @@
           "photo_url": "https://img.ipl.com/upload/20251112/ae99d9adef1c550734f7f1bf09f26f2b.jpg",
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Dasun Shanaka",
@@ -4722,8 +4800,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm medium",
             "height_cm": null
           },
           "career_stats": {
@@ -4745,7 +4823,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Vaibhav Sooryavanshi",
@@ -4756,8 +4835,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Slow left-arm spinner",
             "height_cm": null
           },
           "career_stats": {
@@ -4781,7 +4860,8 @@
           "photo_url": "https://img.ipl.com/upload/20251017/201eb68b5b4c1e6abba472bb74c47379.jpg",
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Sushant Mishra",
@@ -4792,8 +4872,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Left-arm medium fast",
             "height_cm": null
           },
           "career_stats": {
@@ -4815,7 +4895,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Shubham Dubey",
@@ -4826,8 +4907,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-Handed",
+            "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -4851,7 +4932,8 @@
           "photo_url": "https://img.ipl.com/upload/20260407/530e07132c9ea74778101f979dcc1d97.jpg",
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Donovan Ferreira",
@@ -4862,8 +4944,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -4885,7 +4967,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251222/423747f73570527126483522b33ad73f.jpg",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "M Siddharth",
@@ -4960,7 +5043,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
+            "batting_style": "Left Handed Bat",
             "bowling_style": "",
             "height_cm": null
           },
@@ -4994,8 +5077,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Right-Arm Leg-Break",
             "height_cm": null
           },
           "career_stats": {
@@ -5017,7 +5100,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Brijesh Sharma",
@@ -5028,8 +5112,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -5051,7 +5135,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Rachin Ravindra",
@@ -5062,8 +5147,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -5085,7 +5170,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Deepak Hooda",
@@ -5193,8 +5279,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-Handed",
+            "bowling_style": "Right-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -5216,7 +5302,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
         },
         {
           "name": "Uday Saharan",
@@ -5272,8 +5359,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-handed",
-            "bowling_style": "Left-arm off-spin",
+            "batting_style": "Left-Handed",
+            "bowling_style": "Left-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -5294,7 +5381,8 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
           "photo_url": "https://img.ipl.com/upload/20251220/c2f53ae723cdb614237e9b44f2f3847f.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Rishabh Pant",
@@ -5305,7 +5393,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-hand bat",
+            "batting_style": "Left-Hand Bat",
             "bowling_style": "Left-arm orthodox",
             "height_cm": null
           },
@@ -5327,7 +5415,8 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/",
           "photo_url": "https://img.ipl.com/upload/20260824/b7c1c8c1cd0c5a2bae60fdc5a0f94524.png",
-          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/"
+          "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "KL Rahul",
@@ -5338,7 +5427,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-handed",
+            "batting_style": "Right-Handed",
             "bowling_style": "Right-arm medium",
             "height_cm": null
           },
@@ -5363,7 +5452,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/d993c030d237204a1a86c0d466d07f4c.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Tristan Stubbs",
@@ -5374,8 +5464,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-handed",
-            "bowling_style": "Right-arm off-spin",
+            "batting_style": "Right-Handed",
+            "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -5399,7 +5489,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/ff049ce33b4c404861fdca7028f6b2e0.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Auqib Nabi",
@@ -5443,7 +5534,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm fast",
+            "bowling_style": "Right-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -5464,7 +5555,8 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
           "photo_url": "https://img.ipl.com/upload/20251220/6da265f4a0dc7cddcb46cab624269fb4.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Ashutosh Sharma",
@@ -5475,8 +5567,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-handed",
-            "bowling_style": "Right-arm medium",
+            "batting_style": "Right-Handed",
+            "bowling_style": "Right-Arm Medium",
             "height_cm": null
           },
           "career_stats": {
@@ -5500,7 +5592,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/c1e9065f26d4d8c079d94e4847749739.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "David Miller",
@@ -5512,7 +5605,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Left-hand bat",
-            "bowling_style": "Right-arm off-spin",
+            "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -5536,7 +5629,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250811/e787fa6208b297e2e41f5dc3fbfa8197.png",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Lungi Ngidi",
@@ -5548,7 +5642,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm fast",
+            "bowling_style": "Right-arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -5572,7 +5666,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/900b90237fae29302cf64a5fac555b60.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Kyle Jamieson",
@@ -5605,7 +5700,8 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
           "photo_url": "https://img.ipl.com/upload/20251220/4c50719c63654a6b824d738eaa300f60.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Sameer Rizvi",
@@ -5616,8 +5712,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-handed",
-            "bowling_style": "Right-arm off-spin",
+            "batting_style": "Right-Handed",
+            "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -5641,7 +5737,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/33a0babf74ee84217b24cffc8070e804.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Prithvi Shaw",
@@ -5652,8 +5749,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-handed",
-            "bowling_style": "Right-arm off-break",
+            "batting_style": "Right Handed",
+            "bowling_style": "Right arm off break",
             "height_cm": null
           },
           "career_stats": {
@@ -5677,7 +5774,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250912/4a8d6a51d83c84d29b737f8ab37f7222.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Madhav Tiwari",
@@ -5688,8 +5786,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -5713,7 +5811,8 @@
           "photo_url": "https://img.ipl.com/upload/20251106/02cd64cae109317fad57e51d9e37a327.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Zeeshan Ansari",
@@ -5758,8 +5857,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -5783,7 +5882,8 @@
           "photo_url": "https://img.ipl.com/upload/20251016/b64f3b8f00c75547ded934cd9139d21d.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Tripurana Vijay",
@@ -5794,8 +5894,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -5819,7 +5919,8 @@
           "photo_url": "https://img.ipl.com/upload/20251106/d258c9034cf58532b81f33ca417fa8b3.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Pathum Nissanka",
@@ -5968,8 +6069,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -5991,7 +6092,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
         },
         {
           "name": "Jaydev Unadkat",
@@ -6036,8 +6138,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right arm Offbreak",
             "height_cm": null
           },
           "career_stats": {
@@ -6061,7 +6163,8 @@
           "photo_url": "https://img.ipl.com/upload/20251103/d849c59a406976476346929e1fb07815.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
         },
         {
           "name": "Sahil Parakh",
@@ -6072,8 +6175,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm Legbreak",
             "height_cm": null
           },
           "career_stats": {
@@ -6097,7 +6200,8 @@
           "photo_url": "https://img.ipl.com/upload/20251222/2690d8e3e70b756b5fc20c8438daac7e.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Mayank Markande",
@@ -6153,7 +6257,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Right-handed",
-            "bowling_style": "Right-arm leg-spin",
+            "bowling_style": "Right-Arm Leg-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -6177,7 +6281,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20241022/11bb9e90cb43dcf316a0b624ae0aea59.png",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Hardik Pandya",
@@ -6226,8 +6331,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-Handed",
+            "bowling_style": "Right-Arm Leg-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -6251,7 +6356,8 @@
           "photo_url": "https://img.ipl.com/upload/20251222/9fd327e2be2c5f288262aeb863108070.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Marcus Stoinis",
@@ -6262,8 +6368,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right arm Medium",
             "height_cm": null
           },
           "career_stats": {
@@ -6287,7 +6393,8 @@
           "photo_url": "https://img.ipl.com/upload/20251121/d2001510af0d231a23b497e97693aba1.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Marco Jansen",
@@ -6298,8 +6405,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-handed",
-            "bowling_style": "Left-arm fast",
+            "batting_style": "Left-Handed",
+            "bowling_style": "Left arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -6323,7 +6430,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/043b1353ff8287bf78d94b43fc84421c.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Shashank Singh",
@@ -6334,8 +6442,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm off-spin",
             "height_cm": null
           },
           "career_stats": {
@@ -6359,7 +6467,8 @@
           "photo_url": "https://img.ipl.com/upload/20251107/dcb79098997144549239d905f7bff507.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Ben Dwarshuis",
@@ -6402,7 +6511,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "",
             "height_cm": null
           },
@@ -6438,8 +6547,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -6463,7 +6572,8 @@
           "photo_url": "https://img.ipl.com/upload/20251107/c608c2af8a56176db78d16f60e8d57b5.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Cooper Connolly",
@@ -6474,8 +6584,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -6499,7 +6609,8 @@
           "photo_url": "https://img.ipl.com/upload/20251110/d72780546dfffb565ab6a7701d71c1d9.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Azmatullah Omarzai",
@@ -6510,8 +6621,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-handed",
-            "bowling_style": "Right-arm medium",
+            "batting_style": "Right-handed bat",
+            "bowling_style": "Right-Arm Medium",
             "height_cm": null
           },
           "career_stats": {
@@ -6535,7 +6646,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/9b4c6866779191bc419b66c093b8fa02.jpg",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Vijaykumar Vyshak",
@@ -6546,8 +6658,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -6571,7 +6683,8 @@
           "photo_url": "https://img.ipl.com/upload/20251107/981b7b71ad3bebda206b463e70c9c176.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Yash Thakur",
@@ -6582,8 +6695,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -6607,7 +6720,8 @@
           "photo_url": "https://img.ipl.com/upload/20251107/a5ebca40475b41244dc3b632787a4fef.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Harpreet Brar",
@@ -6618,8 +6732,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -6643,7 +6757,8 @@
           "photo_url": "https://img.ipl.com/upload/20251107/6a113cc49ead8551563d50550117e277.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Vishnu Vinod",
@@ -6654,8 +6769,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm medium pacer",
             "height_cm": null
           },
           "career_stats": {
@@ -6679,7 +6794,8 @@
           "photo_url": "https://img.ipl.com/upload/20251107/a54322cc6903ad425d09fd7b38d9b353.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Xavier Bartlett",
@@ -6690,8 +6806,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-handed",
-            "bowling_style": "Right-arm fast",
+            "batting_style": "Right-Handed",
+            "bowling_style": "Right-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -6715,7 +6831,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20241016/be597939f4a93da3d2d4caaa2102069c.png",
-          "photo_source_url": "https://www.ipl.com/team/punjab-kings/"
+          "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Musheer Khan",
@@ -6726,8 +6843,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Left-arm orthodox spinner",
             "height_cm": null
           },
           "career_stats": {
@@ -6751,7 +6868,8 @@
           "photo_url": "https://img.ipl.com/upload/20251107/ddf1f3837dc4794e528fc43416f2d36a.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Harnoor Singh",
@@ -6762,8 +6880,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-handed",
-            "bowling_style": "Leg-break",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Right-arm legbreak",
             "height_cm": null
           },
           "career_stats": {
@@ -6784,7 +6902,7 @@
           "role_source": "Player profile / franchise squad listing",
           "role_source_url": "https://www.icc-cricket.com/rankings/89196/harnoor-singh",
           "role_season": 2026,
-          "profile_style_source": "https://www.icc-cricket.com/rankings/89196/harnoor-singh",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
           "photo_url": "https://img.ipl.com/upload/20251202/23c1821655e7f6dbfd390f15f848f39c.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
@@ -6799,8 +6917,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -6824,7 +6942,8 @@
           "photo_url": "https://img.ipl.com/upload/20250922/c4636eb348f65e2289f52556c164220b.png",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
         },
         {
           "name": "Arab Gul",
@@ -7070,7 +7189,8 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "photo_url": "https://img.ipl.com/upload/20251220/075a41b932d23bdf70ca12be71d2a780.jpg",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Pat Cummins",
@@ -7082,7 +7202,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm fast",
+            "bowling_style": "Right arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -7103,7 +7223,8 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "photo_url": "https://img.ipl.com/upload/20251220/5236db69d962a0e8c621e5543344621d.jpg",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Abhishek Sharma",
@@ -7115,7 +7236,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Left-handed",
-            "bowling_style": "Left-arm off-spin",
+            "bowling_style": "Left-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -7139,7 +7260,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20241017/f66831a683cd09a86235e230bbbfbbfb.png",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Ishan Kishan",
@@ -7150,8 +7272,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-handed",
-            "bowling_style": "Right-arm leg-break",
+            "batting_style": "Left-Handed",
+            "bowling_style": "Right-arm leg break",
             "height_cm": null
           },
           "career_stats": {
@@ -7172,7 +7294,8 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "photo_url": "https://img.ipl.com/upload/20260806/d08d07f8ddd518f92e1454c96d23102d.png",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Nitish Kumar Reddy",
@@ -7183,7 +7306,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
@@ -7208,7 +7331,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/0109c84b6cd25c1a70c8c5a69c95de08.jpg",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "T Natarajan",
@@ -7219,8 +7343,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Left-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -7244,7 +7368,8 @@
           "photo_url": "https://img.ipl.com/upload/20251106/0b130719d8776f3f10660dbb1eba70b3.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/"
+          "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
         },
         {
           "name": "Khaleel Ahmed",
@@ -7255,8 +7380,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Left-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -7280,7 +7405,8 @@
           "photo_url": "https://img.ipl.com/upload/20260629/dd2667064fd39e64fc8f72cf864e35e8.png",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
         },
         {
           "name": "Nathan Ellis",
@@ -7326,8 +7452,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm medium",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right Arm Medium Seam",
             "height_cm": null
           },
           "career_stats": {
@@ -7348,7 +7474,8 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "photo_url": "https://img.ipl.com/upload/20251220/ea5fcf7cfdd8f39f2cf4ff4d38ca3131.jpg",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Eshan Malinga",
@@ -7359,7 +7486,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-hand bat",
+            "batting_style": "Left Handed Bat",
             "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
@@ -7384,7 +7511,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/8da724d69664911bcb56501d785668e9.jpg",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Brydon Carse",
@@ -7396,7 +7524,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm fast",
+            "bowling_style": "Right arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -7420,7 +7548,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/429ccdbb406609e296d9bd98a2e503bd.jpg",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Aniket Verma",
@@ -7431,7 +7560,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
@@ -7453,7 +7582,8 @@
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "photo_url": "https://img.ipl.com/upload/20251105/4665366b382d67f1a0ce23f4605f0eac.jpg",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Harsh Dubey",
@@ -7464,7 +7594,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Left-hand bat",
+            "batting_style": "Left Handed Bat",
             "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
@@ -7489,7 +7619,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250922/c36e4d354df9c6d53f349ef74da1128e.png",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "R Smaran",
@@ -7500,8 +7631,8 @@
           "profile": {
             "nationality": "India",
             "date_of_birth": "2003-05-05",
-            "batting_style": "Left-handed",
-            "bowling_style": "Right-arm medium pace",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -7522,7 +7653,7 @@
           "role_source": "Player profile / cricket board listing",
           "role_source_url": "https://www.bcci.tv/players/1bbc0f40-6802-4af3-bb36-034015a2aa2f/ravichandran-smaran/videos",
           "role_season": 2026,
-          "profile_style_source": "https://www.bcci.tv/players/1bbc0f40-6802-4af3-bb36-034015a2aa2f/ravichandran-smaran/videos",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "profile_source": "Player profile / cricket board listing",
           "profile_source_url": "https://www.bcci.tv/players/1bbc0f40-6802-4af3-bb36-034015a2aa2f/ravichandran-smaran/videos",
           "photo_url": "https://img.ipl.com/upload/20251106/f2fbfbd8e78f00f46b07235cccc44e07.jpg",
@@ -7539,7 +7670,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
@@ -7564,7 +7695,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/f906c8977d493f41f993565c44fe2fd1.jpg",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Sakib Hussain",
@@ -7575,7 +7707,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
+            "batting_style": "Right Handed Bat",
             "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
@@ -7600,7 +7732,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260819/b50902ed4948a688b86c6cdac2094b7a.png",
-          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Shivang Kumar",
@@ -7611,8 +7744,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Slow Left-arm Orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -7636,7 +7769,8 @@
           "photo_url": "https://img.ipl.com/upload/20251220/03f07d241f98766addc9bcfe1ef48dfe.jpg",
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Krains Fuletra",
@@ -7647,8 +7781,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -7672,7 +7806,8 @@
           "photo_url": "https://img.ipl.com/upload/20251220/b5b17968f44e633dce68fd375e0c91fc.jpg",
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
         },
         {
           "name": "Mayank Agarwal",
@@ -7895,8 +8030,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm leg-spin",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-Arm Leg-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -7920,7 +8055,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/2e6f8dfcd441280f29e02f3b2f26ec4e.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Shubman Gill",
@@ -7968,7 +8104,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm off-spin",
+            "bowling_style": "Right Arm Off Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -7992,7 +8128,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/32c1ab6ffa7ae0cb7d20e6445d537eaf.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Mohammed Siraj",
@@ -8003,8 +8140,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
-            "bowling_style": "Right-arm fast",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -8028,7 +8165,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/da567e46b18d03cc24357bf10c4ef34e.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Kagiso Rabada",
@@ -8039,8 +8177,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-hand bat",
+            "bowling_style": "Right-arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -8064,7 +8202,8 @@
           "photo_url": "https://img.ipl.com/upload/20251224/a939c542f94769bd7d9619745385ca61.jpg",
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Prasidh Krishna",
@@ -8075,8 +8214,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-handed",
-            "bowling_style": "Right-arm fast",
+            "batting_style": "Right Handed",
+            "bowling_style": "Right-Arm Fast",
             "height_cm": null
           },
           "career_stats": {
@@ -8100,7 +8239,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/a59a1510497c37689aed5691a66e1918.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Sai Sudharsan",
@@ -8112,7 +8252,7 @@
             "nationality": "",
             "date_of_birth": "",
             "batting_style": "Left-hand bat",
-            "bowling_style": "Right-arm leg-spin",
+            "bowling_style": "Right-Arm Leg-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -8136,7 +8276,8 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251224/38e79428f92e0f48cd37825812c41987.jpg",
-          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/"
+          "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Jason Holder",
@@ -8147,8 +8288,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -8172,7 +8313,8 @@
           "photo_url": "https://img.ipl.com/upload/20251224/ae5b57d0c538491585a1db697f4de6ea.jpg",
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Harshal Patel",
@@ -8217,8 +8359,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Right-arm leg-break.",
             "height_cm": null
           },
           "career_stats": {
@@ -8242,7 +8384,8 @@
           "photo_url": "https://img.ipl.com/upload/20251108/6e9826ff5d8d3a44b4d71578824d4cc9.jpg",
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Washington Sundar",
@@ -8253,8 +8396,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-Handed",
+            "bowling_style": "Right-Arm Off-Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -8278,7 +8421,8 @@
           "photo_url": "https://img.ipl.com/upload/20251224/0ba44ce89ce3b3d8c5a1f572d888b687.jpg",
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Glenn Phillips",
@@ -8289,8 +8433,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm Off Spin",
             "height_cm": null
           },
           "career_stats": {
@@ -8314,7 +8458,8 @@
           "photo_url": "https://img.ipl.com/upload/20251224/70da20489154295a48a45194633aa222.jpg",
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Tom Banton",
@@ -8421,8 +8566,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Left-arm fast medium",
             "height_cm": null
           },
           "career_stats": {
@@ -8446,7 +8591,8 @@
           "photo_url": "https://img.ipl.com/upload/20251108/c71ef2f18a554c6f03e1082e9657bfbe.jpg",
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Ashok Sharma",
@@ -8457,8 +8603,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right Handed Bat",
+            "bowling_style": "Right-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -8482,7 +8628,8 @@
           "photo_url": "https://img.ipl.com/upload/20251224/909c9679f6de3cda3e4baf5c25221221.jpg",
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Jayant Yadav",
@@ -8557,8 +8704,8 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left Handed Bat",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -8582,7 +8729,8 @@
           "photo_url": "https://img.ipl.com/upload/20251108/b0c9f5122cd6aade2690deb741d73554.jpg",
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/"
+          "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
         },
         {
           "name": "Anuj Rawat",
