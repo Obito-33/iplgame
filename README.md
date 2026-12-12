@@ -1,18 +1,44 @@
 # JESUS TYSON 2027
 
-An original, unofficial cricket game project built with Godot 4 and GDScript.
+An original, unofficial cricket game project built with Godot 4.8 and GDScript.
 
-## Current milestone
-- Godot 4 project configuration and launch scene
-- Cinematic 2D main menu foundation
-- Ten-team selection screen with team-colour styling
-- Initial front/back jersey concept preview with JESUSTYSON branding
-- Menu modules and player squad flow remain under development
+## Phase 1 — Foundation
+
+Implemented:
+- Godot 4.8 project configuration and main-menu launch scene.
+- Cinematic stadium-themed main menu foundation.
+- Ten-team selection screen.
+- Team-colour front/back jersey concept preview.
+- Team selection persistence when returning from the jersey preview.
+- IPL 2027 game-roster dataset supplied for this project: 10 teams and 247 player entries.
+- Player squad screen with All / Retained / Bought / Possible filters and name search.
+- Player profile panel, jersey preview, and photo fallback.
+- Source-aware fields for roles, jersey numbers, player styles, biography, career statistics, and photo attribution.
+- Godot headless validation and automated scene / player-selection checks in GitHub Actions.
+
+## Data coverage
+
+The roster is a project dataset, not an official or confirmed IPL 2027 squad announcement. Entries marked `possible` are candidates, not confirmed signings.
+
+At the latest validation:
+- 247 players across 10 teams.
+- 247 role labels with source references.
+- 180 verified-number entries with source references.
+- 211 players with both batting and bowling styles and source references.
+- 79 players with at least one sourced biography field; 9 have all three tracked biography fields.
+- 63 players with sourced matches, runs, and wickets.
+- 182 player portrait URLs after removing a broken image link; photo availability is checked separately in CI.
+
+Missing information is intentionally left unverified rather than guessed. Player data may need updating before a public release. Confirm image licensing and attribution rights before distributing the game.
 
 ## Open the project
-Open this repository folder in Godot 4. The project file is `project.godot`.
 
-## Design direction
-Night-stadium atmosphere with a premium dark interface and gold highlights.
+Open the repository root folder in Godot 4.8. The project file is `project.godot`.
+
+## Current scope
+
+Phase 1 is a foundation milestone. Full 3D match gameplay, fixtures, tournament administration, online multiplayer, commentary, and release builds are not implemented yet.
+
+## Disclaimer
 
 This is an unofficial fan-made cricket game project. It is not affiliated with or endorsed by the IPL, BCCI, or any cricket franchise.
