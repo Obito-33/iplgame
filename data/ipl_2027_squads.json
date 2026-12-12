@@ -897,9 +897,9 @@
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
+            "matches": 31,
+            "runs": 784,
+            "wickets": 0,
             "batting_average": null,
             "strike_rate": null,
             "economy": null
@@ -918,17 +918,20 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.cricbuzz.com/profiles/13915/nehal-wadhera",
+          "profile_style_source": "https://www.ipl.com/player/nehal-wadhera",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
           "roster_status_season": 2027,
-          "profile_source": "Cricbuzz player profile",
-          "profile_source_url": "https://www.cricbuzz.com/profiles/13915/nehal-wadhera",
+          "profile_source": "Official IPLT20 / IPL player profile",
+          "profile_source_url": "https://www.ipl.com/player/nehal-wadhera",
           "profile_source_season": 2026,
           "profile_style_season": 2026,
-          "nationality_source": "Cricbuzz player profile",
-          "nationality_source_url": "https://www.cricbuzz.com/profiles/13915/nehal-wadhera",
-          "nationality_source_season": 2026
+          "nationality_source": "Official player profile",
+          "nationality_source_url": "https://www.ipl.com/player/nehal-wadhera",
+          "nationality_source_season": 2026,
+          "career_stats_source": "Official IPL career statistics",
+          "career_stats_source_url": "https://www.ipl.com/player/nehal-wadhera",
+          "career_stats_season": 2026
         },
         {
           "name": "Abishek Porel",
@@ -987,19 +990,21 @@
           "jersey_number": 24,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "Right-Hand Bat",
-            "bowling_style": "Right-Arm Medium",
+            "nationality": "India",
+            "date_of_birth": "1999-11-22",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast",
             "height_cm": null
           },
           "career_stats": {
-            "matches": null,
-            "runs": null,
-            "wickets": null,
-            "batting_average": null,
-            "strike_rate": null,
-            "economy": null
+            "matches": 26,
+            "runs": 23,
+            "wickets": 29,
+            "batting_average": 11.5,
+            "strike_rate": 143.75,
+            "economy": 9.4,
+            "batting_high_score": 19,
+            "bowling_average": 26.62
           },
           "ratings": {
             "batting": null,
@@ -1013,12 +1018,22 @@
           "role_season": 2026,
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "profile_style_source": "https://www.iplt20.com/players/ae1abc5f-f213-44af-9d0a-04c84b951b50/umran-malik/stats",
           "photo_url": "https://img.ipl.com/upload/20260825/ad97119c7fd6742f297220fbbc9a364c.png",
           "photo_source_url": "https://www.ipl.com/",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
-          "roster_status_season": 2027
+          "roster_status_season": 2027,
+          "profile_source": "Official IPLT20 / IPL player profile",
+          "profile_source_url": "https://www.iplt20.com/players/ae1abc5f-f213-44af-9d0a-04c84b951b50/umran-malik/stats",
+          "profile_source_season": 2026,
+          "nationality_source": "Official player profile",
+          "nationality_source_url": "https://www.iplt20.com/players/ae1abc5f-f213-44af-9d0a-04c84b951b50/umran-malik/stats",
+          "nationality_source_season": 2026,
+          "profile_style_season": 2026,
+          "career_stats_source": "Official IPL career statistics",
+          "career_stats_source_url": "https://www.iplt20.com/players/ae1abc5f-f213-44af-9d0a-04c84b951b50/umran-malik/stats",
+          "career_stats_season": 2026
         },
         {
           "name": "Simarjeet Singh",
@@ -2111,7 +2126,8 @@
             "wickets": 0,
             "batting_average": 20.39,
             "strike_rate": 147.9,
-            "economy": null
+            "economy": null,
+            "batting_high_score": 58
           },
           "ratings": {
             "batting": null,
@@ -2124,17 +2140,17 @@
           "role_source_url": "https://www.cricbuzz.com/profiles/10226/m-shahrukh-khan",
           "role_season": 2026,
           "profile_style_source": "https://www.iplt20.com/players/78688c2f-c599-4d53-a33d-5019d6c48253/shahrukh-khan/stats",
-          "profile_source": "Official IPLT20 player profile",
+          "profile_source": "Official IPLT20 / IPL player profile",
           "profile_source_url": "https://www.iplt20.com/players/78688c2f-c599-4d53-a33d-5019d6c48253/shahrukh-khan/stats",
           "roster_status_source": "Official IPL 2027 player retention announcement",
           "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
           "roster_status_season": 2027,
           "profile_source_season": 2026,
-          "nationality_source": "Official IPLT20 player profile",
+          "nationality_source": "Official player profile",
           "nationality_source_url": "https://www.iplt20.com/players/78688c2f-c599-4d53-a33d-5019d6c48253/shahrukh-khan/stats",
           "nationality_source_season": 2026,
           "profile_style_season": 2026,
-          "career_stats_source": "Official IPLT20 career statistics",
+          "career_stats_source": "Official IPL career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/78688c2f-c599-4d53-a33d-5019d6c48253/shahrukh-khan/stats",
           "career_stats_season": 2026
         },
