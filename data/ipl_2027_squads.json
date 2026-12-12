@@ -1160,15 +1160,15 @@
         {
           "name": "Jack Edwards",
           "roster_status": "retained",
-          "role": "",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
-            "height_cm": null
+            "nationality": "Australia",
+            "date_of_birth": "2000-04-19",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium-fast",
+            "height_cm": 194
           },
           "career_stats": {
             "matches": null,
@@ -1184,7 +1184,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.icc-cricket.com/rankings/67266/jack-edwards",
+          "role_season": 2026,
+          "profile_style_source": "https://www.icc-cricket.com/rankings/67266/jack-edwards",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.icc-cricket.com/rankings/67266/jack-edwards"
         },
         {
           "name": "Gurjapneet Singh",
@@ -3913,15 +3919,15 @@
         {
           "name": "Bevon Jacobs",
           "roster_status": "bought",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
-            "height_cm": null
+            "nationality": "New Zealand",
+            "date_of_birth": "2002-05-06",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm medium",
+            "height_cm": 178
           },
           "career_stats": {
             "matches": null,
@@ -3937,7 +3943,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.aucklandcricket.co.nz/our-teams/aces-player-profiles/bevon-jacobs",
+          "role_season": 2026,
+          "profile_style_source": "https://www.aucklandcricket.co.nz/our-teams/aces-player-profiles/bevon-jacobs",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.aucklandcricket.co.nz/our-teams/aces-player-profiles/bevon-jacobs"
         },
         {
           "name": "Ben Stokes",
@@ -4914,14 +4926,14 @@
         {
           "name": "Uday Saharan",
           "roster_status": "bought",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "2004-09-08",
+            "batting_style": "Right-handed",
+            "bowling_style": "Off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -4938,7 +4950,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.icc-cricket.com/rankings/88257/uday-saharan",
+          "role_season": 2026,
+          "profile_style_source": "https://www.icc-cricket.com/rankings/88257/uday-saharan",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.icc-cricket.com/rankings/88257/uday-saharan"
         }
       ]
     },
@@ -5544,14 +5562,14 @@
         {
           "name": "Kusal Mendis",
           "roster_status": "bought",
-          "role": "",
+          "role": "Wicketkeeper-Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "Sri Lanka",
+            "date_of_birth": "1995-02-02",
+            "batting_style": "Right-handed",
+            "bowling_style": "Leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -5568,18 +5586,24 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/teams/8/players/63882/kusal-mendis",
+          "role_season": 2026,
+          "profile_style_source": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/teams/8/players/63882/kusal-mendis",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/teams/8/players/63882/kusal-mendis"
         },
         {
           "name": "Shai Hope",
           "roster_status": "bought",
-          "role": "",
+          "role": "Wicketkeeper-Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
+            "nationality": "West Indies",
             "date_of_birth": "",
-            "batting_style": "",
+            "batting_style": "Right-handed",
             "bowling_style": "",
             "height_cm": null
           },
@@ -5597,7 +5621,12 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.windiescricket.com/players/shai-hope-3445/",
+          "role_season": 2026,
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.windiescricket.com/players/shai-hope-3445/"
         },
         {
           "name": "Tushar Deshpande",
@@ -6397,14 +6426,14 @@
         {
           "name": "Arab Gul",
           "roster_status": "bought",
-          "role": "",
+          "role": "Bowler",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "Afghanistan",
+            "date_of_birth": "2005-09-01",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -6421,7 +6450,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.miemirates.com/Squad/arab-gul",
+          "role_season": 2026,
+          "profile_style_source": "https://www.miemirates.com/Squad/arab-gul",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.miemirates.com/Squad/arab-gul"
         },
         {
           "name": "Allah Mohammad Ghazanfar",
@@ -6458,14 +6493,14 @@
         {
           "name": "Khilan Patel",
           "roster_status": "bought",
-          "role": "",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "2006-11-26",
+            "batting_style": "Left-handed",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -6482,7 +6517,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.icc-cricket.com/rankings/133196/khilan-a.-patel",
+          "role_season": 2026,
+          "profile_style_source": "https://www.icc-cricket.com/rankings/133196/khilan-a.-patel",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.icc-cricket.com/rankings/133196/khilan-a.-patel"
         },
         {
           "name": "M Hemanth Reddy",
@@ -6548,13 +6589,13 @@
         {
           "name": "Aryan Juyal",
           "roster_status": "bought",
-          "role": "",
+          "role": "Wicketkeeper-Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
+            "nationality": "India",
+            "date_of_birth": "2001-11-11",
+            "batting_style": "Right-handed",
             "bowling_style": "",
             "height_cm": null
           },
@@ -6572,7 +6613,12 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.mumbaiindians.com/players/68003-aryan-juyal-profile",
+          "role_season": 2026,
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.mumbaiindians.com/players/68003-aryan-juyal-profile"
         }
       ]
     },
@@ -6812,15 +6858,15 @@
         {
           "name": "Nathan Ellis",
           "roster_status": "retained",
-          "role": "",
+          "role": "Bowler",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
-            "height_cm": null
+            "nationality": "Australia",
+            "date_of_birth": "1994-09-22",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast-medium",
+            "height_cm": 175
           },
           "career_stats": {
             "matches": null,
@@ -6836,7 +6882,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.icc-cricket.com/rankings/70324/nathan-ellis",
+          "role_season": 2026,
+          "profile_style_source": "https://www.icc-cricket.com/rankings/70324/nathan-ellis",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.icc-cricket.com/rankings/70324/nathan-ellis"
         },
         {
           "name": "Salil Arora",
@@ -7005,14 +7057,14 @@
         {
           "name": "R Smaran",
           "roster_status": "retained",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "2003-05-05",
+            "batting_style": "Left-handed",
+            "bowling_style": "Right-arm medium pace",
             "height_cm": null
           },
           "career_stats": {
@@ -7029,7 +7081,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.bcci.tv/players/1bbc0f40-6802-4af3-bb36-034015a2aa2f/ravichandran-smaran/videos",
+          "role_season": 2026,
+          "profile_style_source": "https://www.bcci.tv/players/1bbc0f40-6802-4af3-bb36-034015a2aa2f/ravichandran-smaran/videos",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.bcci.tv/players/1bbc0f40-6802-4af3-bb36-034015a2aa2f/ravichandran-smaran/videos"
         },
         {
           "name": "Praful Hinge",
@@ -7199,14 +7257,14 @@
         {
           "name": "Anmolpreet Singh",
           "roster_status": "possible",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "1998-03-28",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-break",
             "height_cm": null
           },
           "career_stats": {
@@ -7223,7 +7281,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.cricbuzz.com/profiles/10947/anmolpreet-singh",
+          "role_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/10947/anmolpreet-singh",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/10947/anmolpreet-singh"
         },
         {
           "name": "Chetan Sakariya",
@@ -7327,15 +7391,15 @@
         {
           "name": "Krishnappa Gowtham",
           "roster_status": "possible",
-          "role": "",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
-            "height_cm": null
+            "nationality": "India",
+            "date_of_birth": "1988-10-20",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm off-break",
+            "height_cm": 170
           },
           "career_stats": {
             "matches": null,
@@ -7351,7 +7415,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.cricbuzz.com/profiles/8925/k-gowtham-c",
+          "role_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/8925/k-gowtham-c",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/8925/k-gowtham-c"
         }
       ]
     },
@@ -8146,14 +8216,14 @@
         {
           "name": "Sukhdeep Singh Bajwa",
           "roster_status": "bought",
-          "role": "",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "nationality": "India",
+            "date_of_birth": "2000-11-11",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -8170,7 +8240,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "Player profile / cricket board listing",
+          "role_source_url": "https://www.cricbuzz.com/profiles/1446953/sukhdeep-bajwa",
+          "role_season": 2026,
+          "profile_style_source": "https://www.cricbuzz.com/profiles/1446953/sukhdeep-bajwa",
+          "profile_source": "Player profile / cricket board listing",
+          "profile_source_url": "https://www.cricbuzz.com/profiles/1446953/sukhdeep-bajwa"
         }
       ]
     }
