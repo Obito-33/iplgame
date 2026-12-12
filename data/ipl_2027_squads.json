@@ -1690,13 +1690,13 @@
         {
           "name": "Yash Dalal",
           "roster_status": "bought",
-          "role": "",
+          "role": "Wicketkeeper-Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
-            "nationality": "",
-            "date_of_birth": "",
-            "batting_style": "",
+            "nationality": "India",
+            "date_of_birth": "2005-07-20",
+            "batting_style": "Right-handed",
             "bowling_style": "",
             "height_cm": null
           },
@@ -1714,7 +1714,13 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "IPL 2027 auction player list",
+          "role_source_url": "https://economictimes.indiatimes.com/photo/136426719.cms",
+          "role_season": 2027,
+          "profile_source": "IPL 2027 auction list / player profile",
+          "profile_source_url": "https://www.mykhel.com/cricket/players/x-p19269/",
+          "profile_style_source": "https://www.mykhel.com/cricket/players/x-p19269/"
         }
       ]
     },
