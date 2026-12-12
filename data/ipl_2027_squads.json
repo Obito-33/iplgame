@@ -612,7 +612,7 @@
         {
           "name": "Karun Nair",
           "roster_status": "bought",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
@@ -636,7 +636,10 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "IPL.com IPL 2026 squad role listing",
+          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "role_season": 2026
         },
         {
           "name": "Trent Boult",
@@ -4416,7 +4419,7 @@
         {
           "name": "Vaibhav Sooryavanshi",
           "roster_status": "retained",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
@@ -4440,7 +4443,10 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "IPL.com IPL 2026 squad role listing",
+          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "role_season": 2026
         },
         {
           "name": "Sushant Mishra",
@@ -4541,7 +4547,7 @@
         {
           "name": "M Siddharth",
           "roster_status": "retained",
-          "role": "",
+          "role": "Bowler",
           "jersey_number": null,
           "photo": "",
           "profile": {
@@ -4565,7 +4571,10 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "IPL.com IPL 2026 squad role listing",
+          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "role_season": 2026
         },
         {
           "name": "Aman Rao",
@@ -5605,7 +5614,7 @@
         {
           "name": "Himmat Singh",
           "roster_status": "bought",
-          "role": "",
+          "role": "Batter",
           "jersey_number": null,
           "photo": "",
           "profile": {
@@ -5629,7 +5638,10 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "IPL.com IPL 2026 squad role listing",
+          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "role_season": 2026
         },
         {
           "name": "Sahil Parakh",
@@ -6070,7 +6082,7 @@
         {
           "name": "Vijaykumar Vyshak",
           "roster_status": "retained",
-          "role": "",
+          "role": "Bowler",
           "jersey_number": null,
           "photo": "",
           "profile": {
@@ -6094,7 +6106,10 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "IPL.com IPL 2026 squad role listing",
+          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "role_season": 2026
         },
         {
           "name": "Yash Thakur",
@@ -6673,7 +6688,7 @@
         {
           "name": "T Natarajan",
           "roster_status": "retained",
-          "role": "",
+          "role": "Bowler",
           "jersey_number": null,
           "photo": "",
           "profile": {
@@ -6697,7 +6712,10 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "IPL.com IPL 2026 squad role listing",
+          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "role_season": 2026
         },
         {
           "name": "Khaleel Ahmed",
@@ -7702,7 +7720,7 @@
         {
           "name": "R Sai Kishore",
           "roster_status": "retained",
-          "role": "",
+          "role": "Bowler",
           "jersey_number": null,
           "photo": "",
           "profile": {
@@ -7726,7 +7744,10 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": ""
+          "photo_credit": "",
+          "role_source": "IPL.com IPL 2026 squad role listing",
+          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "role_season": 2026
         },
         {
           "name": "Gurnoor Brar",
