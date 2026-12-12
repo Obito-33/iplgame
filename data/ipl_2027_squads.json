@@ -49,7 +49,10 @@
           "profile_source": "Official / specialist player profile",
           "profile_source_url": "https://www.ipl.com/player/jasprit-bumrah",
           "career_stats_source": "IPL career statistics",
-          "career_stats_source_url": "https://www.ipl.com/player/jasprit-bumrah"
+          "career_stats_source_url": "https://www.ipl.com/player/jasprit-bumrah",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Arshdeep Singh",
@@ -90,7 +93,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/9421928e-793b-488e-8b97-c5746ecef946/arshdeep-singh/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/9421928e-793b-488e-8b97-c5746ecef946/arshdeep-singh/stats"
+          "profile_source_url": "https://www.iplt20.com/players/9421928e-793b-488e-8b97-c5746ecef946/arshdeep-singh/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Suryakumar Yadav",
@@ -130,7 +136,10 @@
           "profile_source": "Official / specialist player profile",
           "profile_source_url": "https://www.iplt20.com/players/43655c81-eccb-4b7b-9f30-93d3ec933619/suryakumar-yadav/stats",
           "career_stats_source": "IPL career statistics",
-          "career_stats_source_url": "https://www.iplt20.com/players/43655c81-eccb-4b7b-9f30-93d3ec933619/suryakumar-yadav/stats"
+          "career_stats_source_url": "https://www.iplt20.com/players/43655c81-eccb-4b7b-9f30-93d3ec933619/suryakumar-yadav/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Rohit Sharma",
@@ -170,7 +179,10 @@
           "profile_source": "Official / specialist player profile",
           "profile_source_url": "https://www.iplt20.com/players/b78c195f-b149-4136-9803-24209696c4c3/rohit-sharma/stats",
           "career_stats_source": "IPL career statistics",
-          "career_stats_source_url": "https://www.iplt20.com/players/b78c195f-b149-4136-9803-24209696c4c3/rohit-sharma/stats"
+          "career_stats_source_url": "https://www.iplt20.com/players/b78c195f-b149-4136-9803-24209696c4c3/rohit-sharma/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Tilak Varma",
@@ -210,7 +222,10 @@
           "profile_source": "IPL.com player profile",
           "profile_source_url": "https://www.ipl.com/player/tilak-varma",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Naman Dhir",
@@ -250,7 +265,10 @@
           "profile_source": "IPL.com player profile",
           "profile_source_url": "https://www.ipl.com/player/naman-dhir",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Will Jacks",
@@ -291,7 +309,10 @@
           "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
           "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
           "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
-          "nationality_source_season": 2026
+          "nationality_source_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sherfane Rutherford",
@@ -332,7 +353,10 @@
           "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
           "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
           "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
-          "nationality_source_season": 2026
+          "nationality_source_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Shardul Thakur",
@@ -373,7 +397,10 @@
           "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
           "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
           "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
-          "nationality_source_season": 2026
+          "nationality_source_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Mitchell Santner",
@@ -412,7 +439,10 @@
           "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
           "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
           "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
-          "nationality_source_season": 2026
+          "nationality_source_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ryan Rickelton",
@@ -453,7 +483,10 @@
           "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
           "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
           "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
-          "nationality_source_season": 2026
+          "nationality_source_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Quinton de Kock",
@@ -494,7 +527,10 @@
           "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
           "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
           "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
-          "nationality_source_season": 2026
+          "nationality_source_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Corbin Bosch",
@@ -535,10 +571,13 @@
           "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
           "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
           "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
-          "nationality_source_season": 2026
+          "nationality_source_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "Raj Bawa",
+          "name": "Raj Angad Bawa",
           "roster_status": "retained",
           "role": "All-rounder",
           "jersey_number": 12,
@@ -576,7 +615,10 @@
           "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
           "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
           "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
-          "nationality_source_season": 2026
+          "nationality_source_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ashwani Kumar",
@@ -617,7 +659,10 @@
           "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
           "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
           "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
-          "nationality_source_season": 2026
+          "nationality_source_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Raghu Sharma",
@@ -658,11 +703,14 @@
           "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
           "nationality_source": "Sky Sports IPL 2026 squad nationality listing",
           "nationality_source_url": "https://www.skysports.com/cricket/news/13484623/ipl-squads-2026-jos-buttler-jofra-archer-phil-salt-and-liam-livingstone-among-england-players-signed",
-          "nationality_source_season": 2026
+          "nationality_source_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Daryl Mitchell",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
@@ -691,11 +739,14 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.cricbuzz.com/profiles/10713/mitchell",
           "role_season": 2026,
-          "profile_style_source": "https://www.cricbuzz.com/profiles/10713/mitchell"
+          "profile_style_source": "https://www.cricbuzz.com/profiles/10713/mitchell",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Karun Nair",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": 69,
           "photo": "",
@@ -728,11 +779,14 @@
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Trent Boult",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": 18,
           "photo": "",
@@ -766,11 +820,14 @@
           "photo_url": "https://img.ipl.com/upload/20251226/5b347ac8211244940b60fdbe04e048d5.jpg",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Nehal Wadhera",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": 19,
           "photo": "",
@@ -803,11 +860,14 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Abishek Porel",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Wicketkeeper-batter",
           "jersey_number": 24,
           "photo": "",
@@ -839,11 +899,14 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/5644de69a91835dc374af65f4f3a13b9.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Umran Malik",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": 24,
           "photo": "",
@@ -876,11 +939,14 @@
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
           "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
           "photo_url": "https://img.ipl.com/upload/20260825/ad97119c7fd6742f297220fbbc9a364c.png",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Simarjeet Singh",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": null,
           "photo": "",
@@ -909,11 +975,14 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://crex.com/player/simarjeet-singh-5PC/info",
           "role_season": 2026,
-          "profile_style_source": "https://crex.com/player/simarjeet-singh-5PC/info"
+          "profile_style_source": "https://crex.com/player/simarjeet-singh-5PC/info",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ishant Sharma",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": 29,
           "photo": "",
@@ -946,11 +1015,14 @@
           "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
           "profile_style_source": "https://www.cricket.com.au/players/CA%3A10944/ishant-sharma",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.cricket.com.au/players/CA%3A10944/ishant-sharma"
+          "profile_source_url": "https://www.cricket.com.au/players/CA%3A10944/ishant-sharma",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Hardik Tamore",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Wicketkeeper-Batter",
           "jersey_number": null,
           "photo": "",
@@ -980,7 +1052,10 @@
           "role_source_url": "https://www.bcci.tv/players/ed073131-e982-4cdd-b555-1ece2524e9ec/hardik-tamore/videos",
           "role_season": 2026,
           "profile_source": "Cricket board / player profile",
-          "profile_source_url": "https://www.bcci.tv/players/ed073131-e982-4cdd-b555-1ece2524e9ec/hardik-tamore/videos"
+          "profile_source_url": "https://www.bcci.tv/players/ed073131-e982-4cdd-b555-1ece2524e9ec/hardik-tamore/videos",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         }
       ]
     },
@@ -1031,7 +1106,10 @@
           "career_stats_source": "IPL career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/8896ead7-bac4-452d-bad8-251abc420267/ruturaj-gaikwad/stats",
           "profile_source": "Official / specialist player profile",
-          "profile_source_url": "https://www.iplt20.com/players/8896ead7-bac4-452d-bad8-251abc420267/ruturaj-gaikwad/stats"
+          "profile_source_url": "https://www.iplt20.com/players/8896ead7-bac4-452d-bad8-251abc420267/ruturaj-gaikwad/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sanju Samson",
@@ -1072,7 +1150,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/ab7a3956-c283-4d8c-a6f3-8c9c8df105ba/sanju-samson/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/ab7a3956-c283-4d8c-a6f3-8c9c8df105ba/sanju-samson/stats"
+          "profile_source_url": "https://www.iplt20.com/players/ab7a3956-c283-4d8c-a6f3-8c9c8df105ba/sanju-samson/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Kartik Sharma",
@@ -1108,7 +1189,10 @@
           "photo_url": "https://img.ipl.com/upload/20260812/519906bdc464bd37e2150dd09a26ec68.png",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Liam Livingstone",
@@ -1143,7 +1227,10 @@
           "role_season": 2026,
           "profile_style_source": "https://www.cricbuzz.com/profiles/10045/liam-livingstone",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.cricbuzz.com/profiles/10045/liam-livingstone"
+          "profile_source_url": "https://www.cricbuzz.com/profiles/10045/liam-livingstone",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Shivam Dube",
@@ -1180,7 +1267,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251225/fa585cd974ea490579608c9f249b607c.jpg",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Noor Ahmad",
@@ -1217,7 +1307,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260206/15a173497cfcfbf63ce12550cb59a909.jpg",
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Rahul Chahar",
@@ -1254,7 +1347,10 @@
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Anshul Kamboj",
@@ -1291,7 +1387,10 @@
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Jack Edwards",
@@ -1326,7 +1425,10 @@
           "role_season": 2026,
           "profile_style_source": "https://www.icc-cricket.com/rankings/67266/jack-edwards",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.icc-cricket.com/rankings/67266/jack-edwards"
+          "profile_source_url": "https://www.icc-cricket.com/rankings/67266/jack-edwards",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Gurjapneet Singh",
@@ -1363,7 +1465,10 @@
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Dewald Brevis",
@@ -1397,7 +1502,10 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251202/07a17c4566a1b79a6053fe4a20c89983.jpg",
-          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/"
+          "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Akeal Hosein",
@@ -1434,7 +1542,10 @@
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Jamie Overton",
@@ -1471,7 +1582,10 @@
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "profile_style_source": "https://www.ecb.co.uk/england/men/players/1300/jamie-overton",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.ecb.co.uk/england/men/players/1300/jamie-overton"
+          "profile_source_url": "https://www.ecb.co.uk/england/men/players/1300/jamie-overton",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sarfaraz Khan",
@@ -1503,7 +1617,10 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Shreyas Gopal",
@@ -1535,7 +1652,10 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ayush Mhatre",
@@ -1572,7 +1692,10 @@
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ramakrishna Ghosh",
@@ -1609,7 +1732,10 @@
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Urvil Patel",
@@ -1646,7 +1772,10 @@
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Mukesh Choudhary",
@@ -1683,11 +1812,14 @@
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Avesh Khan",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": 6,
           "photo": "",
@@ -1724,11 +1856,14 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/8ff6d6c1-e5a9-41c2-9453-e451c85d1813/avesh-khan/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/8ff6d6c1-e5a9-41c2-9453-e451c85d1813/avesh-khan/stats"
+          "profile_source_url": "https://www.iplt20.com/players/8ff6d6c1-e5a9-41c2-9453-e451c85d1813/avesh-khan/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Anrich Nortje",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": 20,
           "photo": "",
@@ -1761,11 +1896,14 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/f18eab7970a9ca81ee35f7bbaea725ef.jpg",
           "photo_source_url": "https://www.ipl.com/",
-          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad"
+          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Mahipal Lomror",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Allrounder",
           "jersey_number": 6,
           "photo": "",
@@ -1797,11 +1935,14 @@
           "photo_url": "https://img.ipl.com/upload/20251202/a1a234ac255017b4a2d2ec7367e595ac.jpg",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Nitish Rana",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": 36,
           "photo": "",
@@ -1834,11 +1975,14 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250124/8c8e63ed6b8e7a26b3a3ad05059f2a83.png",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Shahrukh Khan",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -1869,11 +2013,14 @@
           "role_season": 2026,
           "profile_style_source": "https://www.cricbuzz.com/profiles/10226/m-shahrukh-khan",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.cricbuzz.com/profiles/10226/m-shahrukh-khan"
+          "profile_source_url": "https://www.cricbuzz.com/profiles/10226/m-shahrukh-khan",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Yash Dalal",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Wicketkeeper-Batter",
           "jersey_number": null,
           "photo": "",
@@ -1904,7 +2051,10 @@
           "role_season": 2027,
           "profile_source": "IPL 2027 auction list / player profile",
           "profile_source_url": "https://www.mykhel.com/cricket/players/x-p19269/",
-          "profile_style_source": "https://www.mykhel.com/cricket/players/x-p19269/"
+          "profile_style_source": "https://www.mykhel.com/cricket/players/x-p19269/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         }
       ]
     },
@@ -1955,7 +2105,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/efe7c777-fac5-494b-ae47-f4f9dbed3e16/phil-salt/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/efe7c777-fac5-494b-ae47-f4f9dbed3e16/phil-salt/stats"
+          "profile_source_url": "https://www.iplt20.com/players/efe7c777-fac5-494b-ae47-f4f9dbed3e16/phil-salt/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Jitesh Sharma",
@@ -1996,7 +2149,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/a2a6b85c-f29c-46e3-9c0d-2e52fd8216b5/jitesh-sharma/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/a2a6b85c-f29c-46e3-9c0d-2e52fd8216b5/jitesh-sharma/stats"
+          "profile_source_url": "https://www.iplt20.com/players/a2a6b85c-f29c-46e3-9c0d-2e52fd8216b5/jitesh-sharma/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Jordan Cox",
@@ -2033,7 +2189,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/b84697c22ebc33694ff3f921f8afb611.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Virat Kohli",
@@ -2074,7 +2233,10 @@
           "career_stats_source": "IPL career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/3c2267a5-45fa-4fac-8a29-9b78947f5f6c/virat-kohli/stats",
           "profile_source": "Official / specialist player profile",
-          "profile_source_url": "https://www.iplt20.com/players/3c2267a5-45fa-4fac-8a29-9b78947f5f6c/virat-kohli/stats"
+          "profile_source_url": "https://www.iplt20.com/players/3c2267a5-45fa-4fac-8a29-9b78947f5f6c/virat-kohli/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Rajat Patidar",
@@ -2111,7 +2273,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251104/04a370389ccd9aabe6da50afe99e4d6e.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Tim David",
@@ -2152,7 +2317,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/975975b3-d61c-4772-8271-a50be4e607d9/tim-david/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/975975b3-d61c-4772-8271-a50be4e607d9/tim-david/stats"
+          "profile_source_url": "https://www.iplt20.com/players/975975b3-d61c-4772-8271-a50be4e607d9/tim-david/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Devdutt Padikkal",
@@ -2189,7 +2357,10 @@
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Venkatesh Iyer",
@@ -2226,7 +2397,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251031/5c936812e5f60dd0a6174e126fc32b00.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Krunal Pandya",
@@ -2267,7 +2441,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/d7c0cca0-4505-4479-911b-6d5f91e016ce/krunal-pandya/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/d7c0cca0-4505-4479-911b-6d5f91e016ce/krunal-pandya/stats"
+          "profile_source_url": "https://www.iplt20.com/players/d7c0cca0-4505-4479-911b-6d5f91e016ce/krunal-pandya/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Romario Shepherd",
@@ -2304,7 +2481,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/727886341e7d8241186a628930dfc42f.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Kanishk Chouhan",
@@ -2341,7 +2521,10 @@
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Vicky Ostwal",
@@ -2375,7 +2558,10 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/8c6b14eaaa9625049f9602c08d01f3fa.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Josh Hazlewood",
@@ -2412,7 +2598,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/a8f23e51ca68d8031df0c17240191a8d.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Bhuvneshwar Kumar",
@@ -2453,10 +2642,13 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/ee74cd78-7380-41f7-bea9-1b9c448f0cb8/bhuvneshwar-kumar/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/ee74cd78-7380-41f7-bea9-1b9c448f0cb8/bhuvneshwar-kumar/stats"
+          "profile_source_url": "https://www.iplt20.com/players/ee74cd78-7380-41f7-bea9-1b9c448f0cb8/bhuvneshwar-kumar/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "Rasikh Salam Dar",
+          "name": "Rasikh Dar",
           "roster_status": "retained",
           "role": "Bowler",
           "jersey_number": 66,
@@ -2490,7 +2682,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/2eaef49a3ca1b6201ba8ef5bea5a26ed.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Yash Dayal",
@@ -2527,7 +2722,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/4ec00b6b24f4c25efb98a1300f9f10ea.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Suyash Sharma",
@@ -2564,7 +2762,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/d1d7b22ed9e2eec2b681fff3652a3661.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Jacob Duffy",
@@ -2598,7 +2799,10 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251219/a172ce3c59b076290ceb279ee82502bb.jpg",
-          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Nuwan Thushara",
@@ -2635,7 +2839,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/47b57bcec2121c3d5b4e4170f5c2e7b6.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Abhinandan Singh",
@@ -2672,11 +2879,14 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/0e1749ef2b72f3e553cb1f57abb1a23c.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Manoj Bhandage",
-          "roster_status": "possible",
+          "roster_status": "unconfirmed",
           "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
@@ -2707,11 +2917,14 @@
           "role_season": 2026,
           "profile_style_source": "https://crex.com/player/manoj-s-bhandage-5I5",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://crex.com/player/manoj-s-bhandage-5I5"
+          "profile_source_url": "https://crex.com/player/manoj-s-bhandage-5I5",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Swapnil Singh",
-          "roster_status": "possible",
+          "roster_status": "unconfirmed",
           "role": "All-rounder",
           "jersey_number": 24,
           "photo": "",
@@ -2744,11 +2957,14 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/e00735b504b2c8edff360dbd69956c90.jpg",
           "photo_source_url": "https://www.ipl.com/team/royal-challengers-bengaluru/",
-          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/"
+          "profile_style_source": "https://www.ipl.com/team/royal-challengers-bengaluru/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Suyash Prabhudessai",
-          "roster_status": "possible",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -2776,11 +2992,14 @@
           "photo_credit": "",
           "role_source": "Player profile / franchise squad listing",
           "role_source_url": "https://uat.royalchallengers.com/rcb-squad-men",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Akash Madhwal",
-          "roster_status": "possible",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": 25,
           "photo": "",
@@ -2813,7 +3032,10 @@
           "photo_source_url": "https://www.ipl.com/team/chennai-super-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         }
       ]
     },
@@ -2864,7 +3086,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/26601efd-f23c-4df8-8083-fa50f40922ea/nicholas-pooran/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/26601efd-f23c-4df8-8083-fa50f40922ea/nicholas-pooran/stats"
+          "profile_source_url": "https://www.iplt20.com/players/26601efd-f23c-4df8-8083-fa50f40922ea/nicholas-pooran/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Kuldeep Yadav",
@@ -2905,7 +3130,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/a4d693fd-c189-41df-a59c-544032c2bea6/kuldeep-yadav/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/a4d693fd-c189-41df-a59c-544032c2bea6/kuldeep-yadav/stats"
+          "profile_source_url": "https://www.iplt20.com/players/a4d693fd-c189-41df-a59c-544032c2bea6/kuldeep-yadav/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Mayank Yadav",
@@ -2942,7 +3170,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251016/bfd700a9972dc6f751e8e8c86737afff.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Josh Inglis",
@@ -2976,7 +3207,10 @@
           "role_source_url": "https://www.cricket.com.au/players/CA%3A1151/josh-inglis",
           "role_season": 2026,
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.cricket.com.au/players/CA%3A1151/josh-inglis"
+          "profile_source_url": "https://www.cricket.com.au/players/CA%3A1151/josh-inglis",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Abdul Samad",
@@ -3013,7 +3247,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/dc740625f8894e6327900782bb8c9f8a.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ayush Badoni",
@@ -3050,7 +3287,10 @@
           "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
           "role_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
           "role_source": "IPL 2026 player profile / franchise squad listing",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Mitchell Marsh",
@@ -3086,7 +3326,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/74998d14-9418-4452-8c45-91e706bfc9f2/mitch-marsh/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/74998d14-9418-4452-8c45-91e706bfc9f2/mitch-marsh/stats"
+          "profile_source_url": "https://www.iplt20.com/players/74998d14-9418-4452-8c45-91e706bfc9f2/mitch-marsh/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Mukul Choudhary",
@@ -3122,7 +3365,10 @@
           "photo_url": "https://img.ipl.com/upload/20251223/ca58211e6f3912fc6238b72911b0c0bb.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sam Curran",
@@ -3157,7 +3403,10 @@
           "role_season": 2026,
           "profile_style_source": "https://www.cricket.com.au/players/CA%3A223",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.cricket.com.au/players/CA%3A223"
+          "profile_source_url": "https://www.cricket.com.au/players/CA%3A223",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Shahbaz Ahmed",
@@ -3194,7 +3443,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/085f1ee900eb6e7bf6c2a12b502bb7a3.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Akshat Raghuwanshi",
@@ -3231,7 +3483,10 @@
           "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
           "role_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
           "role_source": "IPL 2026 player profile / franchise squad listing",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Aiden Markram",
@@ -3268,7 +3523,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/9ad9a45eb9dc5351c8bc6b7285d97c33.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Mohsin Khan",
@@ -3305,7 +3563,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/907186b14d552e89945ac16242e8d86c.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Arshin Kulkarni",
@@ -3342,7 +3603,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/506d179f75473f428157ebee3d3c28e7.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Digvesh Rathi",
@@ -3379,7 +3643,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/98ace43572a6f3c3ac13843a0e85253c.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Prince Yadav",
@@ -3416,7 +3683,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251103/570c6503ba9039ceb92e290e4de79827.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Akash Singh",
@@ -3453,7 +3723,10 @@
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Arjun Tendulkar",
@@ -3490,11 +3763,14 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/6898e42e4fe818998234301a87faa566.jpg",
           "photo_source_url": "https://www.ipl.com/",
-          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad"
+          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Jake Fraser-McGurk",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -3523,11 +3799,14 @@
           "role_source": "Player profile / franchise squad listing",
           "role_source_url": "https://www.icc-cricket.com/rankings/70746/jake-fraser-mcgurk",
           "role_season": 2026,
-          "profile_style_source": "https://www.icc-cricket.com/rankings/70746/jake-fraser-mcgurk"
+          "profile_style_source": "https://www.icc-cricket.com/rankings/70746/jake-fraser-mcgurk",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Wanindu Hasaranga",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "All-rounder",
           "jersey_number": 49,
           "photo": "",
@@ -3560,11 +3839,14 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/acab8f869ea34b6f08cc794f144f384d.jpg",
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Dian Forrester",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "All-rounder",
           "jersey_number": null,
           "photo": "",
@@ -3592,11 +3874,14 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Deepak Chahar",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": 56,
           "photo": "",
@@ -3630,11 +3915,14 @@
           "photo_url": "https://img.ipl.com/upload/20250120/83c455367c93f60b5f8e9ea634d867f2.png",
           "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Akash Deep",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": null,
           "photo": "",
@@ -3662,11 +3950,14 @@
           "photo_credit": "",
           "role_source": "Player profile / franchise squad listing",
           "role_source_url": "https://uat.royalchallengers.com/rcb-squad-men",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Yash Dhull",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -3695,7 +3986,10 @@
           "role_source": "Player profile / franchise squad listing",
           "role_source_url": "https://www.cricbuzz.com/profiles/22556/yash-dhull",
           "role_season": 2026,
-          "profile_style_source": "https://www.cricbuzz.com/profiles/22556/yash-dhull"
+          "profile_style_source": "https://www.cricbuzz.com/profiles/22556/yash-dhull",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         }
       ]
     },
@@ -3746,7 +4040,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/d84722a9-7fee-4a25-a1f1-dbece7410e3a/cameron-green/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/d84722a9-7fee-4a25-a1f1-dbece7410e3a/cameron-green/stats"
+          "profile_source_url": "https://www.iplt20.com/players/d84722a9-7fee-4a25-a1f1-dbece7410e3a/cameron-green/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Rinku Singh",
@@ -3787,7 +4084,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/802555af-5e93-448e-b2e8-1d56b712b874/rinku-singh/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/802555af-5e93-448e-b2e8-1d56b712b874/rinku-singh/stats"
+          "profile_source_url": "https://www.iplt20.com/players/802555af-5e93-448e-b2e8-1d56b712b874/rinku-singh/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sunil Narine",
@@ -3828,10 +4128,13 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/45c7b444-b5d8-433d-9aaa-9338694a46fa/sunil-narine/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/45c7b444-b5d8-433d-9aaa-9338694a46fa/sunil-narine/stats"
+          "profile_source_url": "https://www.iplt20.com/players/45c7b444-b5d8-433d-9aaa-9338694a46fa/sunil-narine/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "Varun Chakravarthy",
+          "name": "Varun Chakaravarthy",
           "roster_status": "retained",
           "role": "Bowler",
           "jersey_number": 29,
@@ -3869,7 +4172,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/089308be-b88e-487b-a1bc-dbc5b0ffdedd/varun-chakravarthy/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/089308be-b88e-487b-a1bc-dbc5b0ffdedd/varun-chakravarthy/stats"
+          "profile_source_url": "https://www.iplt20.com/players/089308be-b88e-487b-a1bc-dbc5b0ffdedd/varun-chakravarthy/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Harshit Rana",
@@ -3902,7 +4208,10 @@
           "role_source": "Player profile / franchise squad listing",
           "role_source_url": "https://www.bcci.tv/players/4dd4528d-7a7a-47f8-8d47-b48169eccf3f/harshit-rana",
           "role_season": 2026,
-          "profile_style_source": "https://www.bcci.tv/players/4dd4528d-7a7a-47f8-8d47-b48169eccf3f/harshit-rana"
+          "profile_style_source": "https://www.bcci.tv/players/4dd4528d-7a7a-47f8-8d47-b48169eccf3f/harshit-rana",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ramandeep Singh",
@@ -3939,7 +4248,10 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Angkrish Raghuvanshi",
@@ -3976,7 +4288,10 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Finn Allen",
@@ -4013,7 +4328,10 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Vaibhav Arora",
@@ -4050,7 +4368,10 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Tim Seifert",
@@ -4087,7 +4408,10 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Rovman Powell",
@@ -4124,7 +4448,10 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Manish Pandey",
@@ -4161,7 +4488,10 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Anukul Roy",
@@ -4198,7 +4528,10 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Kartik Tyagi",
@@ -4235,7 +4568,10 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sarthak Ranjan",
@@ -4272,7 +4608,10 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Prashant Solanki",
@@ -4309,7 +4648,10 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Saurabh Dubey",
@@ -4346,11 +4688,14 @@
           "photo_source_url": "https://www.ipl.com/team/kolkata-knight-riders/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
-          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/"
+          "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Shimron Hetmyer",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": 2,
           "photo": "",
@@ -4383,11 +4728,14 @@
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
-          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Bevon Jacobs",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -4418,11 +4766,14 @@
           "role_season": 2026,
           "profile_style_source": "https://www.aucklandcricket.co.nz/our-teams/aces-player-profiles/bevon-jacobs",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.aucklandcricket.co.nz/our-teams/aces-player-profiles/bevon-jacobs"
+          "profile_source_url": "https://www.aucklandcricket.co.nz/our-teams/aces-player-profiles/bevon-jacobs",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ben Stokes",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
@@ -4451,11 +4802,14 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.ecb.co.uk/england/men/players/1154",
           "role_season": 2026,
-          "profile_style_source": "https://www.ecb.co.uk/england/men/players/1154"
+          "profile_style_source": "https://www.ecb.co.uk/england/men/players/1154",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Vikalp Tiwari",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -4486,11 +4840,14 @@
           "role_season": 2026,
           "profile_style_source": "https://www.bcci.tv/players/635cf3c0-3b0b-4697-88d3-0f06dd7e164c/vikalp-tiwari/stats",
           "profile_source": "Cricket board / player profile",
-          "profile_source_url": "https://www.bcci.tv/players/635cf3c0-3b0b-4697-88d3-0f06dd7e164c/vikalp-tiwari/stats"
+          "profile_source_url": "https://www.bcci.tv/players/635cf3c0-3b0b-4697-88d3-0f06dd7e164c/vikalp-tiwari/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Krish Bhagat",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "All-rounder",
           "jersey_number": null,
           "photo": "",
@@ -4518,11 +4875,14 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Manvanth Kumar",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
@@ -4553,11 +4913,14 @@
           "role_season": 2026,
           "profile_style_source": "https://www.bcci.tv/players/01712fbe-1d32-45ac-8bb8-d3295506f38b/manvanth-kumar/videos",
           "profile_source": "Cricket board / player profile",
-          "profile_source_url": "https://www.bcci.tv/players/01712fbe-1d32-45ac-8bb8-d3295506f38b/manvanth-kumar/videos"
+          "profile_source_url": "https://www.bcci.tv/players/01712fbe-1d32-45ac-8bb8-d3295506f38b/manvanth-kumar/videos",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ravi Singh",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Wicketkeeper-batter",
           "jersey_number": null,
           "photo": "",
@@ -4585,11 +4948,14 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Robin Minz",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Wicketkeeper-batter",
           "jersey_number": null,
           "photo": "",
@@ -4617,7 +4983,10 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         }
       ]
     },
@@ -4668,7 +5037,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/786de32e-4a28-48d0-af87-775b1e4ce987/yashasvi-jaiswal/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/786de32e-4a28-48d0-af87-775b1e4ce987/yashasvi-jaiswal/stats"
+          "profile_source_url": "https://www.iplt20.com/players/786de32e-4a28-48d0-af87-775b1e4ce987/yashasvi-jaiswal/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Riyan Parag",
@@ -4709,7 +5081,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/4110ef80-2935-4035-81ba-0e7268f64175/riyan-parag/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/4110ef80-2935-4035-81ba-0e7268f64175/riyan-parag/stats"
+          "profile_source_url": "https://www.iplt20.com/players/4110ef80-2935-4035-81ba-0e7268f64175/riyan-parag/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ravindra Jadeja",
@@ -4750,7 +5125,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/b2e76c0b-166c-4d7c-97df-a1503726e55c/ravindra-jadeja/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/b2e76c0b-166c-4d7c-97df-a1503726e55c/ravindra-jadeja/stats"
+          "profile_source_url": "https://www.iplt20.com/players/b2e76c0b-166c-4d7c-97df-a1503726e55c/ravindra-jadeja/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Dhruv Jurel",
@@ -4791,7 +5169,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/9f342aec-ee47-48b1-b500-dc3f9757d28e/dhruv-jurel/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/9f342aec-ee47-48b1-b500-dc3f9757d28e/dhruv-jurel/stats"
+          "profile_source_url": "https://www.iplt20.com/players/9f342aec-ee47-48b1-b500-dc3f9757d28e/dhruv-jurel/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Jofra Archer",
@@ -4832,7 +5213,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/748cc426-3e63-409d-8965-2c90e93f73f3/jofra-archer/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/748cc426-3e63-409d-8965-2c90e93f73f3/jofra-archer/stats"
+          "profile_source_url": "https://www.iplt20.com/players/748cc426-3e63-409d-8965-2c90e93f73f3/jofra-archer/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Mohammed Shami",
@@ -4873,7 +5257,10 @@
           "career_stats_source_url": "https://www.iplt20.com/players/0170bba0-ca72-4022-9351-3556801aed49/mohammed-shami/stats",
           "profile_source": "IPLT20 player profile",
           "profile_source_url": "https://www.iplt20.com/players/0170bba0-ca72-4022-9351-3556801aed49/mohammed-shami/stats",
-          "profile_style_source": "https://www.iplt20.com/players/0170bba0-ca72-4022-9351-3556801aed49/mohammed-shami/stats"
+          "profile_style_source": "https://www.iplt20.com/players/0170bba0-ca72-4022-9351-3556801aed49/mohammed-shami/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ravi Bishnoi",
@@ -4914,7 +5301,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/8adfc8aa-d61a-4324-abcf-9e07052e1ec9/ravi-bishnoi/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/8adfc8aa-d61a-4324-abcf-9e07052e1ec9/ravi-bishnoi/stats"
+          "profile_source_url": "https://www.iplt20.com/players/8adfc8aa-d61a-4324-abcf-9e07052e1ec9/ravi-bishnoi/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sandeep Sharma",
@@ -4951,7 +5341,10 @@
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
-          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Nandre Burger",
@@ -4988,7 +5381,10 @@
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
-          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Dasun Shanaka",
@@ -5025,7 +5421,10 @@
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
           "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
           "photo_url": "https://img.ipl.com/upload/20251110/a1413b7aa4fa830fa1632095e0636c80.jpg",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Vaibhav Sooryavanshi",
@@ -5062,7 +5461,10 @@
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
-          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sushant Mishra",
@@ -5099,7 +5501,10 @@
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
           "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
           "photo_url": "https://img.ipl.com/upload/20251222/8a8141f2772dea35e84c4061d2a6d1b3.jpg",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Shubham Dubey",
@@ -5136,7 +5541,10 @@
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
-          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Donovan Ferreira",
@@ -5171,10 +5579,13 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251222/423747f73570527126483522b33ad73f.jpg",
           "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
-          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "M Siddharth",
+          "name": "Manimaran Siddharth",
           "roster_status": "retained",
           "role": "Bowler",
           "jersey_number": null,
@@ -5206,10 +5617,13 @@
           "role_season": 2026,
           "profile_style_source": "https://www.cricbuzz.com/profiles/12930/m-siddharth",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.cricbuzz.com/profiles/12930/m-siddharth"
+          "profile_source_url": "https://www.cricbuzz.com/profiles/12930/m-siddharth",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "Aman Rao",
+          "name": "Aman Rao Perala",
           "roster_status": "retained",
           "role": "Batter",
           "jersey_number": null,
@@ -5238,7 +5652,10 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Lhuan-dre Pretorius",
@@ -5272,7 +5689,10 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251202/7326e6571c34aef8ba8167af29b21280.jpg",
-          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/"
+          "photo_source_url": "https://www.ipl.com/team/rajasthan-royals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Yash Raj Punja",
@@ -5309,7 +5729,10 @@
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
           "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
           "photo_url": "https://img.ipl.com/upload/20251222/33c1ca259fe2d031c503db5ed0324793.jpg",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Brijesh Sharma",
@@ -5346,11 +5769,14 @@
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
           "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
           "photo_url": "https://img.ipl.com/upload/20260331/d697c5136663b86ed89d2383c63ed3fa.jpg",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Rachin Ravindra",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "All-rounder",
           "jersey_number": 8,
           "photo": "",
@@ -5383,11 +5809,14 @@
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
           "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
           "photo_url": "https://img.ipl.com/upload/20260209/64ff01386c4345011d73e98a518a606c.jpg",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Deepak Hooda",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -5416,11 +5845,14 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats",
           "role_season": 2026,
-          "profile_style_source": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats"
+          "profile_style_source": "https://www.bcci.tv/players/b43fb3ca-4a32-41ef-b356-408e057b3df8/deepak-hooda/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Connor Esterhuizen",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Wicketkeeper-batter",
           "jersey_number": null,
           "photo": "",
@@ -5448,11 +5880,14 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Rahul Tripathi",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -5480,11 +5915,14 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Matheesha Pathirana",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": 81,
           "photo": "",
@@ -5517,11 +5955,14 @@
           "jersey_number_source": "https://www.ipl.com/team/kolkata-knight-riders/",
           "profile_style_source": "https://www.ipl.com/team/kolkata-knight-riders/",
           "photo_url": "https://img.ipl.com/upload/20251229/b0a2b01dc30b02e3413f2a379145e1db.jpg",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Uday Saharan",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -5552,7 +5993,10 @@
           "role_season": 2026,
           "profile_style_source": "https://www.icc-cricket.com/rankings/88257/uday-saharan",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.icc-cricket.com/rankings/88257/uday-saharan"
+          "profile_source_url": "https://www.icc-cricket.com/rankings/88257/uday-saharan",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         }
       ]
     },
@@ -5603,7 +6047,10 @@
           "profile_source_url": "https://iplhalloffame.com/player/axar-patel/",
           "role_source_url": "https://www.iplt20.com/players/4b8f5db3-8868-4f0c-a927-5b3dfc516a7d/axar-patel/stats",
           "role_source": "IPL 2026 player profile / franchise squad listing",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Rishabh Pant",
@@ -5644,7 +6091,10 @@
           "profile_source_url": "https://www.iplt20.com/players/7ab8f25f-7187-45ca-b6cc-f3e966d7bf54/rishabh-pant/stats",
           "role_source_url": "https://www.iplt20.com/players/7ab8f25f-7187-45ca-b6cc-f3e966d7bf54/rishabh-pant/stats",
           "role_source": "IPL 2026 player profile / franchise squad listing",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "KL Rahul",
@@ -5685,7 +6135,10 @@
           "career_stats_source": "IPL career statistics",
           "career_stats_source_url": "https://iplhalloffame.com/player/kl-rahul/",
           "profile_source": "Official / specialist player profile",
-          "profile_source_url": "https://iplhalloffame.com/player/kl-rahul/"
+          "profile_source_url": "https://iplhalloffame.com/player/kl-rahul/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Tristan Stubbs",
@@ -5722,10 +6175,13 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/ff049ce33b4c404861fdca7028f6b2e0.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "Auqib Nabi",
+          "name": "Auqib Dar",
           "roster_status": "retained",
           "role": "Bowler",
           "jersey_number": null,
@@ -5754,7 +6210,10 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Mukesh Kumar",
@@ -5791,7 +6250,10 @@
           "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
           "role_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "role_source": "IPL 2026 player profile / franchise squad listing",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ashutosh Sharma",
@@ -5828,7 +6290,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/c1e9065f26d4d8c079d94e4847749739.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "David Miller",
@@ -5865,10 +6330,13 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250811/e787fa6208b297e2e41f5dc3fbfa8197.png",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "Lungi Ngidi",
+          "name": "Lungisani Ngidi",
           "roster_status": "retained",
           "role": "Bowler",
           "jersey_number": 22,
@@ -5902,7 +6370,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251105/900b90237fae29302cf64a5fac555b60.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Kyle Jamieson",
@@ -5939,7 +6410,10 @@
           "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
           "role_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "role_source": "IPL 2026 player profile / franchise squad listing",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sameer Rizvi",
@@ -5976,7 +6450,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/33a0babf74ee84217b24cffc8070e804.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Prithvi Shaw",
@@ -6013,7 +6490,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250912/4a8d6a51d83c84d29b737f8ab37f7222.jpg",
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Madhav Tiwari",
@@ -6050,7 +6530,10 @@
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Zeeshan Ansari",
@@ -6085,7 +6568,10 @@
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
-          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad"
+          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Vipraj Nigam",
@@ -6122,7 +6608,10 @@
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Tripurana Vijay",
@@ -6159,11 +6648,14 @@
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Pathum Nissanka",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": 18,
           "photo": "",
@@ -6195,11 +6687,14 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/c732126c41191a874baa8ce47333380d.jpg",
-          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/"
+          "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Duan Jansen",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": null,
           "photo": "",
@@ -6228,11 +6723,14 @@
           "role_source": "Player profile / franchise squad listing",
           "role_source_url": "https://www.windiescricket.com/players/duan-jansen-17916/",
           "role_season": 2026,
-          "profile_style_source": "https://www.windiescricket.com/players/duan-jansen-17916/"
+          "profile_style_source": "https://www.windiescricket.com/players/duan-jansen-17916/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Kusal Mendis",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Wicketkeeper-Batter",
           "jersey_number": null,
           "photo": "",
@@ -6263,11 +6761,14 @@
           "role_season": 2026,
           "profile_style_source": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/teams/8/players/63882/kusal-mendis",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/teams/8/players/63882/kusal-mendis"
+          "profile_source_url": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/teams/8/players/63882/kusal-mendis",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Shai Hope",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Wicketkeeper-Batter",
           "jersey_number": null,
           "photo": "",
@@ -6297,11 +6798,14 @@
           "role_source_url": "https://www.windiescricket.com/players/shai-hope-3445/",
           "role_season": 2026,
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.windiescricket.com/players/shai-hope-3445/"
+          "profile_source_url": "https://www.windiescricket.com/players/shai-hope-3445/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Tushar Deshpande",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": 24,
           "photo": "",
@@ -6332,11 +6836,14 @@
           "role_season": 2026,
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/rajasthan-royals/",
-          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/"
+          "profile_style_source": "https://www.ipl.com/team/rajasthan-royals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Jaydev Unadkat",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": 7,
           "photo": "",
@@ -6367,11 +6874,14 @@
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
-          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad"
+          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Himmat Singh",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": 22,
           "photo": "",
@@ -6404,11 +6914,14 @@
           "photo_source_url": "https://www.ipl.com/team/lucknow-super-giants/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/lucknow-super-giants/",
-          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/"
+          "profile_style_source": "https://www.ipl.com/team/lucknow-super-giants/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sahil Parakh",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": 7,
           "photo": "",
@@ -6441,11 +6954,14 @@
           "photo_source_url": "https://www.ipl.com/team/delhi-capitals/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/delhi-capitals/",
-          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/"
+          "profile_style_source": "https://www.ipl.com/team/delhi-capitals/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Mayank Markande",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": 22,
           "photo": "",
@@ -6479,7 +6995,10 @@
           "photo_url": "https://img.ipl.com/upload/20251202/f511357b7f42c2f77665a7ea0b21f848.jpg",
           "photo_source_url": "https://www.ipl.com/",
           "career_stats_source": "Mumbai Indians player statistics",
-          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats"
+          "career_stats_source_url": "https://www.mumbaiindians.com/player-stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         }
       ]
     },
@@ -6530,7 +7049,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/cef1971a-977f-4ede-aa47-ea51659d659b/shreyas-iyer/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/cef1971a-977f-4ede-aa47-ea51659d659b/shreyas-iyer/stats"
+          "profile_source_url": "https://www.iplt20.com/players/cef1971a-977f-4ede-aa47-ea51659d659b/shreyas-iyer/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Hardik Pandya",
@@ -6570,7 +7092,10 @@
           "profile_source": "Official / specialist player profile",
           "profile_source_url": "https://www.iplt20.com/players/007f3aa9-7d73-43c3-9283-92870cb454c0/hardik-pandya/stats",
           "career_stats_source": "IPL career statistics",
-          "career_stats_source_url": "https://www.iplt20.com/players/007f3aa9-7d73-43c3-9283-92870cb454c0/hardik-pandya/stats"
+          "career_stats_source_url": "https://www.iplt20.com/players/007f3aa9-7d73-43c3-9283-92870cb454c0/hardik-pandya/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Yuzvendra Chahal",
@@ -6611,7 +7136,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/9731c36a-21dd-4f26-aeb8-b54dbef5b432/yuzvendra-chahal/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/9731c36a-21dd-4f26-aeb8-b54dbef5b432/yuzvendra-chahal/stats"
+          "profile_source_url": "https://www.iplt20.com/players/9731c36a-21dd-4f26-aeb8-b54dbef5b432/yuzvendra-chahal/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Marcus Stoinis",
@@ -6648,7 +7176,10 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Marco Jansen",
@@ -6685,7 +7216,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/043b1353ff8287bf78d94b43fc84421c.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Shashank Singh",
@@ -6722,7 +7256,10 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ben Dwarshuis",
@@ -6757,7 +7294,10 @@
           "role_season": 2026,
           "profile_style_source": "https://www.cricket.com.au/players/CA%3A770/ben-dwarshuis",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.cricket.com.au/players/CA%3A770/ben-dwarshuis"
+          "profile_source_url": "https://www.cricket.com.au/players/CA%3A770/ben-dwarshuis",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Prabhsimran Singh",
@@ -6793,7 +7333,10 @@
           "photo_url": "https://img.ipl.com/upload/20251107/3a852169369e34001e6fe41462c43af2.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Priyansh Arya",
@@ -6830,7 +7373,10 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Cooper Connolly",
@@ -6867,7 +7413,10 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Azmatullah Omarzai",
@@ -6904,10 +7453,13 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251223/9b4c6866779191bc419b66c093b8fa02.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "Vijaykumar Vyshak",
+          "name": "Vyshak Vijaykumar",
           "roster_status": "retained",
           "role": "Bowler",
           "jersey_number": 31,
@@ -6941,7 +7493,10 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Yash Thakur",
@@ -6978,7 +7533,10 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Harpreet Brar",
@@ -7015,7 +7573,10 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Vishnu Vinod",
@@ -7052,7 +7613,10 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Xavier Bartlett",
@@ -7089,7 +7653,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20241016/be597939f4a93da3d2d4caaa2102069c.png",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Musheer Khan",
@@ -7126,10 +7693,13 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "Harnoor Singh",
+          "name": "Harnoor Pannu",
           "roster_status": "retained",
           "role": "Batter",
           "jersey_number": 40,
@@ -7163,7 +7733,10 @@
           "photo_url": "https://img.ipl.com/upload/20251202/23c1821655e7f6dbfd390f15f848f39c.jpg",
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/"
+          "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Suryansh Shedge",
@@ -7200,11 +7773,14 @@
           "photo_source_url": "https://www.ipl.com/team/punjab-kings/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/punjab-kings/",
-          "profile_style_source": "https://www.ipl.com/team/punjab-kings/"
+          "profile_style_source": "https://www.ipl.com/team/punjab-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Arab Gul",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": null,
           "photo": "",
@@ -7235,11 +7811,14 @@
           "role_season": 2026,
           "profile_style_source": "https://www.miemirates.com/Squad/arab-gul",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.miemirates.com/Squad/arab-gul"
+          "profile_source_url": "https://www.miemirates.com/Squad/arab-gul",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Allah Mohammad Ghazanfar",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": null,
           "photo": "",
@@ -7269,11 +7848,14 @@
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251104/0db0fb2cbcc91f0b985c8442f250660c.jpg",
-          "photo_source_url": "https://www.ipl.com/"
+          "photo_source_url": "https://www.ipl.com/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Khilan Patel",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
@@ -7304,11 +7886,14 @@
           "role_season": 2026,
           "profile_style_source": "https://www.icc-cricket.com/rankings/133196/khilan-a.-patel",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.icc-cricket.com/rankings/133196/khilan-a.-patel"
+          "profile_source_url": "https://www.icc-cricket.com/rankings/133196/khilan-a.-patel",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "M Hemanth Reddy",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
@@ -7339,11 +7924,14 @@
           "role_season": 2026,
           "profile_style_source": "https://www.cricbuzz.com/profiles/51501/m-hemanth-reddy",
           "profile_source": "Cricket board / player profile",
-          "profile_source_url": "https://www.cricbuzz.com/profiles/51501/m-hemanth-reddy"
+          "profile_source_url": "https://www.cricbuzz.com/profiles/51501/m-hemanth-reddy",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Prashant Veer",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "All-rounder",
           "jersey_number": null,
           "photo": "",
@@ -7371,11 +7959,14 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Aryan Juyal",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Wicketkeeper-Batter",
           "jersey_number": null,
           "photo": "",
@@ -7405,7 +7996,10 @@
           "role_source_url": "https://www.mumbaiindians.com/players/68003-aryan-juyal-profile",
           "role_season": 2026,
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.mumbaiindians.com/players/68003-aryan-juyal-profile"
+          "profile_source_url": "https://www.mumbaiindians.com/players/68003-aryan-juyal-profile",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         }
       ]
     },
@@ -7456,7 +8050,10 @@
           "profile_source_url": "https://www.iplt20.com/players/577b61a8-db3b-4f5b-91a6-a2cd9f50d95b/heinrich-klaasen/stats",
           "role_source_url": "https://www.iplt20.com/players/577b61a8-db3b-4f5b-91a6-a2cd9f50d95b/heinrich-klaasen/stats",
           "role_source": "IPL 2026 player profile / franchise squad listing",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Pat Cummins",
@@ -7497,7 +8094,10 @@
           "profile_source_url": "https://www.iplt20.com/players/159a6337-5b3b-4246-9443-e96965339d21/pat-cummins/stats",
           "role_source_url": "https://www.iplt20.com/players/159a6337-5b3b-4246-9443-e96965339d21/pat-cummins/stats",
           "role_source": "IPL 2026 player profile / franchise squad listing",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Abhishek Sharma",
@@ -7538,7 +8138,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://iplhalloffame.com/player/abhishek-sharma/",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://iplhalloffame.com/player/abhishek-sharma/"
+          "profile_source_url": "https://iplhalloffame.com/player/abhishek-sharma/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ishan Kishan",
@@ -7579,7 +8182,10 @@
           "profile_source_url": "https://www.iplt20.com/players/5f081518-ee31-4108-b762-87e555effb73/ishan-kishan/stats",
           "role_source_url": "https://www.iplt20.com/players/5f081518-ee31-4108-b762-87e555effb73/ishan-kishan/stats",
           "role_source": "IPL 2026 player profile / franchise squad listing",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Nitish Kumar Reddy",
@@ -7616,10 +8222,13 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/0109c84b6cd25c1a70c8c5a69c95de08.jpg",
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
-          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "T Natarajan",
+          "name": "T. Natarajan",
           "roster_status": "retained",
           "role": "Bowler",
           "jersey_number": 4,
@@ -7657,7 +8266,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/522a8cae-88a4-4ba1-8f83-d386da8ba5dc/thangarasu-natarajan/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/522a8cae-88a4-4ba1-8f83-d386da8ba5dc/thangarasu-natarajan/stats"
+          "profile_source_url": "https://www.iplt20.com/players/522a8cae-88a4-4ba1-8f83-d386da8ba5dc/thangarasu-natarajan/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Khaleel Ahmed",
@@ -7694,7 +8306,10 @@
           "photo_source_url": "",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/chennai-super-kings/",
-          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/"
+          "profile_style_source": "https://www.ipl.com/team/chennai-super-kings/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Nathan Ellis",
@@ -7729,7 +8344,10 @@
           "role_season": 2026,
           "profile_style_source": "https://www.icc-cricket.com/rankings/70324/nathan-ellis",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.icc-cricket.com/rankings/70324/nathan-ellis"
+          "profile_source_url": "https://www.icc-cricket.com/rankings/70324/nathan-ellis",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Salil Arora",
@@ -7766,7 +8384,10 @@
           "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "role_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "role_source": "IPL 2026 player profile / franchise squad listing",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Eshan Malinga",
@@ -7803,7 +8424,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251106/8da724d69664911bcb56501d785668e9.jpg",
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
-          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Brydon Carse",
@@ -7840,7 +8464,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/429ccdbb406609e296d9bd98a2e503bd.jpg",
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
-          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Aniket Verma",
@@ -7877,7 +8504,10 @@
           "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "role_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "role_source": "IPL 2026 player profile / franchise squad listing",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Harsh Dubey",
@@ -7914,10 +8544,13 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20250922/c36e4d354df9c6d53f349ef74da1128e.png",
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
-          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "R Smaran",
+          "name": "Smaran Ravichandran",
           "roster_status": "retained",
           "role": "Batter",
           "jersey_number": 10,
@@ -7953,7 +8586,10 @@
           "photo_url": "https://img.ipl.com/upload/20251106/f2fbfbd8e78f00f46b07235cccc44e07.jpg",
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "jersey_number_season": 2026,
-          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Praful Hinge",
@@ -7990,7 +8626,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20251220/f906c8977d493f41f993565c44fe2fd1.jpg",
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
-          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sakib Hussain",
@@ -8027,7 +8666,10 @@
           "role_season": 2026,
           "photo_url": "https://img.ipl.com/upload/20260819/b50902ed4948a688b86c6cdac2094b7a.png",
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
-          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Shivang Kumar",
@@ -8064,7 +8706,10 @@
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
-          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Krains Fuletra",
@@ -8101,11 +8746,14 @@
           "photo_source_url": "https://www.ipl.com/team/sunrisers-hyderabad/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
-          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/"
+          "profile_style_source": "https://www.ipl.com/team/sunrisers-hyderabad/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Mayank Agarwal",
-          "roster_status": "possible",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -8134,11 +8782,14 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.cricbuzz.com/profiles/2195/Mayank-Agarwal",
           "role_season": 2026,
-          "profile_style_source": "https://www.cricbuzz.com/profiles/2195/Mayank-Agarwal"
+          "profile_style_source": "https://www.cricbuzz.com/profiles/2195/Mayank-Agarwal",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Anmolpreet Singh",
-          "roster_status": "possible",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -8169,11 +8820,14 @@
           "role_season": 2026,
           "profile_style_source": "https://www.cricbuzz.com/profiles/10947/anmolpreet-singh",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.cricbuzz.com/profiles/10947/anmolpreet-singh"
+          "profile_source_url": "https://www.cricbuzz.com/profiles/10947/anmolpreet-singh",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Chetan Sakariya",
-          "roster_status": "possible",
+          "roster_status": "unconfirmed",
           "role": "Bowler",
           "jersey_number": null,
           "photo": "",
@@ -8202,11 +8856,14 @@
           "role_source": "Player profile / franchise squad listing",
           "role_source_url": "https://www.delhicapitals.in/players/68173-chetan-sakariya-profile",
           "role_season": 2026,
-          "profile_style_source": "https://www.delhicapitals.in/players/68173-chetan-sakariya-profile"
+          "profile_style_source": "https://www.delhicapitals.in/players/68173-chetan-sakariya-profile",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Abhimanyu Easwaran",
-          "roster_status": "possible",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -8235,11 +8892,14 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.icc-cricket.com/rankings/64450/abhimanyu-easwaran?appview=true",
           "role_season": 2026,
-          "profile_style_source": "https://www.icc-cricket.com/rankings/64450/abhimanyu-easwaran?appview=true"
+          "profile_style_source": "https://www.icc-cricket.com/rankings/64450/abhimanyu-easwaran?appview=true",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Dhruv Shorey",
-          "roster_status": "possible",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -8268,11 +8928,14 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.fancode.com/cricket/players/dhruv-shorey/8923",
           "role_season": 2026,
-          "profile_style_source": "https://www.fancode.com/cricket/players/dhruv-shorey/8923"
+          "profile_style_source": "https://www.fancode.com/cricket/players/dhruv-shorey/8923",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Krishnappa Gowtham",
-          "roster_status": "possible",
+          "roster_status": "unconfirmed",
           "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
@@ -8303,7 +8966,10 @@
           "role_season": 2026,
           "profile_style_source": "https://www.cricbuzz.com/profiles/8925/k-gowtham-c",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.cricbuzz.com/profiles/8925/k-gowtham-c"
+          "profile_source_url": "https://www.cricbuzz.com/profiles/8925/k-gowtham-c",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         }
       ]
     },
@@ -8354,7 +9020,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/a724ac97-f4c9-4964-9846-c71d606fea0e/rashid-khan/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/a724ac97-f4c9-4964-9846-c71d606fea0e/rashid-khan/stats"
+          "profile_source_url": "https://www.iplt20.com/players/a724ac97-f4c9-4964-9846-c71d606fea0e/rashid-khan/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Shubman Gill",
@@ -8395,7 +9064,10 @@
           "career_stats_source_url": "https://www.iplt20.com/players/687b3266-5916-46b1-87f1-47547efe2399/shubman-gill/stats",
           "profile_source": "IPLT20 player profile",
           "profile_source_url": "https://www.iplt20.com/players/687b3266-5916-46b1-87f1-47547efe2399/shubman-gill/stats",
-          "profile_style_source": "https://www.iplt20.com/players/687b3266-5916-46b1-87f1-47547efe2399/shubman-gill/stats"
+          "profile_style_source": "https://www.iplt20.com/players/687b3266-5916-46b1-87f1-47547efe2399/shubman-gill/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Jos Buttler",
@@ -8436,10 +9108,13 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/735e4f7d-bff2-4a23-8207-2786040e0a4f/jos-buttler/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/735e4f7d-bff2-4a23-8207-2786040e0a4f/jos-buttler/stats"
+          "profile_source_url": "https://www.iplt20.com/players/735e4f7d-bff2-4a23-8207-2786040e0a4f/jos-buttler/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "Mohammed Siraj",
+          "name": "Mohammad Siraj",
           "roster_status": "retained",
           "role": "Bowler",
           "jersey_number": 73,
@@ -8477,7 +9152,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/f33bb0a9-e600-40c3-b71e-a246fb01134a/mohammed-siraj/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/f33bb0a9-e600-40c3-b71e-a246fb01134a/mohammed-siraj/stats"
+          "profile_source_url": "https://www.iplt20.com/players/f33bb0a9-e600-40c3-b71e-a246fb01134a/mohammed-siraj/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Kagiso Rabada",
@@ -8518,7 +9196,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/f21cfaa5-df44-40f5-aa73-49b66bd8e934/kagiso-rabada/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/f21cfaa5-df44-40f5-aa73-49b66bd8e934/kagiso-rabada/stats"
+          "profile_source_url": "https://www.iplt20.com/players/f21cfaa5-df44-40f5-aa73-49b66bd8e934/kagiso-rabada/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Prasidh Krishna",
@@ -8559,7 +9240,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/9231b458-2a37-46e5-8f0a-0afee38fc97b/prasidh-krishna/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/9231b458-2a37-46e5-8f0a-0afee38fc97b/prasidh-krishna/stats"
+          "profile_source_url": "https://www.iplt20.com/players/9231b458-2a37-46e5-8f0a-0afee38fc97b/prasidh-krishna/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sai Sudharsan",
@@ -8600,7 +9284,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/2490cf68-4516-4584-a902-2e6ac93205b6/sai-sudharsan/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/2490cf68-4516-4584-a902-2e6ac93205b6/sai-sudharsan/stats"
+          "profile_source_url": "https://www.iplt20.com/players/2490cf68-4516-4584-a902-2e6ac93205b6/sai-sudharsan/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Jason Holder",
@@ -8641,7 +9328,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/5b6136f8-f26e-459c-b36a-469b0925a61a/jason-holder/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/5b6136f8-f26e-459c-b36a-469b0925a61a/jason-holder/stats"
+          "profile_source_url": "https://www.iplt20.com/players/5b6136f8-f26e-459c-b36a-469b0925a61a/jason-holder/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Harshal Patel",
@@ -8676,7 +9366,10 @@
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
           "role_season": 2026,
-          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad"
+          "profile_style_source": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Rahul Tewatia",
@@ -8717,7 +9410,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/9c8052c8-90e4-47a2-84fe-24987680f25d/rahul-tewatia/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/9c8052c8-90e4-47a2-84fe-24987680f25d/rahul-tewatia/stats"
+          "profile_source_url": "https://www.iplt20.com/players/9c8052c8-90e4-47a2-84fe-24987680f25d/rahul-tewatia/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Washington Sundar",
@@ -8758,7 +9454,10 @@
           "career_stats_source": "IPLT20 player career statistics",
           "career_stats_source_url": "https://www.iplt20.com/players/08f1c873-bfd0-438f-8b78-02286f5e96b1/washington-sundar/stats",
           "profile_source": "IPLT20 player profile",
-          "profile_source_url": "https://www.iplt20.com/players/08f1c873-bfd0-438f-8b78-02286f5e96b1/washington-sundar/stats"
+          "profile_source_url": "https://www.iplt20.com/players/08f1c873-bfd0-438f-8b78-02286f5e96b1/washington-sundar/stats",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Glenn Phillips",
@@ -8795,7 +9494,10 @@
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
-          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Tom Banton",
@@ -8827,10 +9529,13 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "R Sai Kishore",
+          "name": "R. Sai Kishore",
           "roster_status": "retained",
           "role": "Bowler",
           "jersey_number": null,
@@ -8859,10 +9564,13 @@
           "photo_credit": "",
           "role_source": "IPL.com IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "Gurnoor Brar",
+          "name": "Gurnoor Singh Brar",
           "roster_status": "retained",
           "role": "Bowler",
           "jersey_number": null,
@@ -8894,10 +9602,13 @@
           "role_season": 2026,
           "profile_style_source": "https://www.icc-cricket.com/rankings/90572/gurnoor-brar",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.icc-cricket.com/rankings/90572/gurnoor-brar"
+          "profile_source_url": "https://www.icc-cricket.com/rankings/90572/gurnoor-brar",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
-          "name": "Arshad Khan",
+          "name": "Mohd. Arshad Khan",
           "roster_status": "retained",
           "role": "Bowler",
           "jersey_number": 20,
@@ -8931,7 +9642,10 @@
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
-          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Ashok Sharma",
@@ -8968,7 +9682,10 @@
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
-          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Jayant Yadav",
@@ -9000,7 +9717,10 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Kumar Kushagra",
@@ -9032,7 +9752,10 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Manav Suthar",
@@ -9069,7 +9792,10 @@
           "photo_source_url": "https://www.ipl.com/team/gujarat-titans/",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/gujarat-titans/",
-          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/"
+          "profile_style_source": "https://www.ipl.com/team/gujarat-titans/",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Anuj Rawat",
@@ -9101,7 +9827,10 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Nishant Sindhu",
@@ -9133,11 +9862,14 @@
           "photo_credit": "",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sineth Jayawardena",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Batter",
           "jersey_number": null,
           "photo": "",
@@ -9168,11 +9900,14 @@
           "role_season": 2026,
           "profile_style_source": "https://en.wikipedia.org/wiki/Sineth_Jayawardena",
           "profile_source": "Cricket board / player profile",
-          "profile_source_url": "https://en.wikipedia.org/wiki/Sineth_Jayawardena"
+          "profile_source_url": "https://en.wikipedia.org/wiki/Sineth_Jayawardena",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Shamar Springer",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
@@ -9201,11 +9936,14 @@
           "role_source": "Verified player profile",
           "role_source_url": "https://www.icc-cricket.com/rankings/65287/shamar-springer",
           "role_season": 2026,
-          "profile_style_source": "https://www.icc-cricket.com/rankings/65287/shamar-springer"
+          "profile_style_source": "https://www.icc-cricket.com/rankings/65287/shamar-springer",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         },
         {
           "name": "Sukhdeep Singh Bajwa",
-          "roster_status": "bought",
+          "roster_status": "unconfirmed",
           "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
@@ -9236,7 +9974,10 @@
           "role_season": 2026,
           "profile_style_source": "https://www.cricbuzz.com/profiles/1446953/sukhdeep-bajwa",
           "profile_source": "Player profile / cricket board listing",
-          "profile_source_url": "https://www.cricbuzz.com/profiles/1446953/sukhdeep-bajwa"
+          "profile_source_url": "https://www.cricbuzz.com/profiles/1446953/sukhdeep-bajwa",
+          "roster_status_source": "Official IPL 2027 player retention announcement",
+          "roster_status_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+          "roster_status_season": 2027
         }
       ]
     }
