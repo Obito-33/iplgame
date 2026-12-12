@@ -228,7 +228,7 @@
         {
           "name": "Will Jacks",
           "roster_status": "retained",
-          "role": "All-rounder",
+          "role": "Allrounder",
           "jersey_number": 85,
           "photo": "",
           "profile": {
@@ -252,17 +252,19 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20251202/db672cce485c22856b22ed5f11dd947e.jpg",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Sherfane Rutherford",
           "roster_status": "retained",
-          "role": "All-rounder",
+          "role": "Allrounder",
           "jersey_number": 50,
           "photo": "",
           "profile": {
@@ -286,12 +288,14 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20241016/028c9be84d0e54d6f256af75059f0860.png",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Shardul Thakur",
@@ -302,7 +306,7 @@
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "Right-hand bat",
+            "batting_style": "Right-handed",
             "bowling_style": "Right-arm medium",
             "height_cm": null
           },
@@ -320,24 +324,26 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20260720/7cee945a63f208ff92115d26b53185a4.png",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Mitchell Santner",
           "roster_status": "retained",
-          "role": "All-rounder",
+          "role": "Allrounder",
           "jersey_number": null,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm orthodox spin",
             "height_cm": null
           },
           "career_stats": {
@@ -354,22 +360,24 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "photo_credit": "IPL.com player image (2026 squad profile)",
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20251104/37090e80ccf40b6ea3d7f9218434c6d9.jpg",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Ryan Rickelton",
           "roster_status": "retained",
-          "role": "Wicketkeeper-batter",
-          "jersey_number": null,
+          "role": "Wicketkeeper-Batter",
+          "jersey_number": 44,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -386,16 +394,20 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "photo_credit": "IPL.com player image (2026 squad profile)",
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20260224/d0d19e0bdf1b2aea893547edd1fba111.jpg",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Quinton de Kock",
           "roster_status": "retained",
-          "role": "Wicketkeeper-batter",
-          "jersey_number": 12,
+          "role": "Wicketkeeper-Batter",
+          "jersey_number": 27,
           "photo": "",
           "profile": {
             "nationality": "",
@@ -418,24 +430,26 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20251219/d87d9be58058ce9c9d3fd8c3f0409cae.jpg",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Corbin Bosch",
           "roster_status": "retained",
-          "role": "All-rounder",
-          "jersey_number": null,
+          "role": "Allrounder",
+          "jersey_number": 37,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm fast-medium",
             "height_cm": null
           },
           "career_stats": {
@@ -452,10 +466,14 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "photo_credit": "IPL.com player image (2026 squad profile)",
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20251219/332fbe4c11f031ac4a4adb869116883e.jpg",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Raj Bawa",
@@ -484,22 +502,23 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "role_source": "IPL 2026 squad role listing",
           "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20251219/6afc039cb9c8c91100521440a57865e2.jpg"
         },
         {
           "name": "Ashwani Kumar",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 85,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Left-arm medium-fast",
             "height_cm": null
           },
           "career_stats": {
@@ -516,22 +535,26 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "photo_credit": "IPL.com player image (2026 squad profile)",
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20260521/fbc0d2c9ac0572d7782893e51954fc76.png",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Raghu Sharma",
           "roster_status": "retained",
           "role": "Bowler",
-          "jersey_number": null,
+          "jersey_number": 23,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Right-handed",
+            "bowling_style": "Right-arm leg-break",
             "height_cm": null
           },
           "career_stats": {
@@ -548,10 +571,14 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "photo_credit": "IPL.com player image (2026 squad profile)",
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20251202/f511357b7f42c2f77665a7ea0b21f848.jpg",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Daryl Mitchell",
@@ -638,12 +665,14 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20251226/5b347ac8211244940b60fdbe04e048d5.jpg",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Nehal Wadhera",
@@ -1527,14 +1556,14 @@
         {
           "name": "Mahipal Lomror",
           "roster_status": "bought",
-          "role": "All-rounder",
-          "jersey_number": null,
+          "role": "Allrounder",
+          "jersey_number": 6,
           "photo": "",
           "profile": {
             "nationality": "",
             "date_of_birth": "",
-            "batting_style": "",
-            "bowling_style": "",
+            "batting_style": "Left-handed",
+            "bowling_style": "Slow left-arm orthodox",
             "height_cm": null
           },
           "career_stats": {
@@ -1551,10 +1580,14 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "photo_credit": "IPL.com player image (2026 squad profile)",
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20251202/a1a234ac255017b4a2d2ec7367e595ac.jpg",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/",
+          "jersey_number_season": 2026,
+          "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Nitish Rana",
@@ -3180,12 +3213,14 @@
             "fielding": null,
             "overall": null
           },
-          "photo_credit": "",
+          "photo_credit": "IPL.com player image (2026 squad profile)",
           "jersey_number_season": 2026,
           "jersey_number_source": "https://www.ipl.com/team/mumbai-indians/",
-          "role_source": "IPL 2026 squad role listing",
-          "role_source_url": "https://www.ipl.com/series/indian-premier-league-2026-129908/squad",
-          "role_season": 2026
+          "role_source": "IPL.com Mumbai Indians 2026 player profile listing",
+          "role_source_url": "https://www.ipl.com/team/mumbai-indians/",
+          "role_season": 2026,
+          "photo_url": "https://img.ipl.com/upload/20250120/83c455367c93f60b5f8e9ea634d867f2.png",
+          "profile_style_source": "https://www.ipl.com/team/mumbai-indians/"
         },
         {
           "name": "Akash Deep",
