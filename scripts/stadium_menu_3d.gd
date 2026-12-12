@@ -91,10 +91,8 @@ func _add_hit_button(label_text: String, area: Rect2, action: String) -> void:
 func _on_menu_action(action: String) -> void:
 	if action == "EXIT":
 		get_tree().quit()
-\telif action == "PLAY MATCH" or action == "QUICK MATCH":
+	elif action == "PLAY MATCH" or action == "QUICK MATCH":
 		get_tree().change_scene_to_file("res://scenes/team_selection.tscn")
-	elif action == "EXIT":
-		get_tree().quit()
 	else:
 		_open_feature(action)
 
