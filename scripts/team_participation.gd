@@ -284,7 +284,7 @@ func _refresh_assignment() -> void:
 		var first_name := participants[first_index]
 		var second_name := participants[second_index]
 		if selected_option == 1:
-			lines.append("SHARED BATTTING & BOWLING")
+			lines.append("SHARED BATTING & BOWLING")
 			lines.append("Overs 1–10: " + first_name)
 			lines.append("Overs 11–20: " + second_name)
 			lines.append("The same split applies to batting and bowling.")
