@@ -4,7 +4,7 @@ const NAVY := Color("#07152D")
 const PANEL := Color("#10294B")
 const GOLD := Color("#FFC928")
 const SAVE_PATH := "user://team_participation.json"
-const OWNER_PIN := "3333"
+const OWNER_PIN_PATH := "user://owner_access.json"
 const OPTIONS := ["FULL_MATCH_ROTATION", "SHARED_10_OVERS", "SEPARATE_BATTING_BOWLING"]
 const OPTION_LABELS := [
 	"OPTION 1 — INDIVIDUAL FULL MATCH",
@@ -32,6 +32,8 @@ var shared_second_select: OptionButton
 var batting_select: OptionButton
 var bowling_select: OptionButton
 var assignments_unlocked := false
+var owner_pin_salt := ""
+var owner_pin_hash := ""
 var shared_first_player := ""
 var shared_second_player := ""
 var batting_player := ""
@@ -41,6 +43,7 @@ func _ready() -> void:
 	team_short = str(get_tree().root.get_meta("selected_team_short", "MI"))
 	team_name = str(get_tree().root.get_meta("selected_team_name", "MUMBAI INDIANS"))
 	_load_team_setup()
+	_load_owner_pin()
 	_build_ui()
 	_refresh_ui()
 
@@ -184,13 +187,13 @@ func _build_ui() -> void:
 	pin_title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	pin_row.add_child(pin_title)
 	pin_input = LineEdit.new()
-	pin_input.placeholder_text = "Enter owner PIN"
+	pin_input.placeholder_text = "Create owner PIN (4+ digits)" if owner_pin_hash.is_empty() else "Enter owner PIN"
 	pin_input.secret = true
 	pin_input.custom_minimum_size = Vector2(130, 38)
 	pin_row.add_child(pin_input)
 	unlock_button = Button.new()
-	unlock_button.text = "UNLOCK EDIT"
-	unlock_button.pressed.connect(_unlock_assignments)
+	unlock_button.text = "SET OWNER PIN" if owner_pin_hash.is_empty() else "UNLOCK EDIT"
+	unlock_button.pressed.connect(_handle_owner_access)
 	pin_row.add_child(unlock_button)
 	right_box.add_child(pin_row)
 
@@ -369,14 +372,59 @@ func _refresh_assignment() -> void:
 	assignment_label.text = "\n".join(lines)
 
 
-func _unlock_assignments() -> void:
-	if pin_input.text == OWNER_PIN:
+func _load_owner_pin() -> void:
+	if not FileAccess.file_exists(OWNER_PIN_PATH):
+		return
+	var file := FileAccess.open(OWNER_PIN_PATH, FileAccess.READ)
+	if file == null:
+		return
+	var parsed = JSON.parse_string(file.get_as_text())
+	if typeof(parsed) == TYPE_DICTIONARY:
+		owner_pin_salt = str(parsed.get("salt", ""))
+		owner_pin_hash = str(parsed.get("hash", ""))
+
+func _hash_owner_pin(pin: String) -> String:
+	var context := HashingContext.new()
+	context.start(HashingContext.HASH_SHA256)
+	context.update((owner_pin_salt + pin).to_utf8_buffer())
+	return context.finish().hex_encode()
+
+func _save_owner_pin() -> bool:
+	var file := FileAccess.open(OWNER_PIN_PATH, FileAccess.WRITE)
+	if file == null:
+		return false
+	file.store_string(JSON.stringify({"salt": owner_pin_salt, "hash": owner_pin_hash}))
+	file.close()
+	return true
+
+func _handle_owner_access() -> void:
+	if assignments_unlocked:
+		_lock_assignments()
+		return
+	var entered_pin := pin_input.text.strip_edges()
+	if entered_pin.length() < 4:
+		status_label.text = "Owner PIN must contain at least 4 characters."
+		return
+	if owner_pin_hash.is_empty():
+		owner_pin_salt = str(Time.get_ticks_usec()) + "-" + str(randi())
+		owner_pin_hash = _hash_owner_pin(entered_pin)
+		if not _save_owner_pin():
+			owner_pin_hash = ""
+			owner_pin_salt = ""
+			status_label.text = "Could not save owner PIN on this device."
+			return
 		assignments_unlocked = true
 		pin_input.clear()
 		pin_input.placeholder_text = "Owner edit unlocked"
 		unlock_button.text = "LOCK EDIT"
-		unlock_button.pressed.disconnect(_unlock_assignments)
-		unlock_button.pressed.connect(_lock_assignments)
+		_refresh_assignment_controls()
+		status_label.text = "Owner PIN created. Assignment editing is unlocked."
+		return
+	if _hash_owner_pin(entered_pin) == owner_pin_hash:
+		assignments_unlocked = true
+		pin_input.clear()
+		pin_input.placeholder_text = "Owner edit unlocked"
+		unlock_button.text = "LOCK EDIT"
 		_refresh_assignment_controls()
 		status_label.text = "Owner editing unlocked on this device."
 	else:
@@ -386,8 +434,6 @@ func _unlock_assignments() -> void:
 func _lock_assignments() -> void:
 	assignments_unlocked = false
 	unlock_button.text = "UNLOCK EDIT"
-	unlock_button.pressed.disconnect(_lock_assignments)
-	unlock_button.pressed.connect(_unlock_assignments)
 	_refresh_assignment_controls()
 	status_label.text = "Assignment editing locked."
 
