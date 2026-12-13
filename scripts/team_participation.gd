@@ -278,6 +278,13 @@ func _build_ui() -> void:
 	save_button.pressed.connect(_save_team_setup)
 	root.add_child(save_button)
 
+	var experience_button := Button.new()
+	experience_button.text = "OPEN MATCH EXPERIENCE PREVIEW  →"
+	experience_button.custom_minimum_size = Vector2(340, 44)
+	experience_button.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	experience_button.pressed.connect(func(): get_tree().change_scene_to_file("res://scenes/match_experience.tscn"))
+	root.add_child(experience_button)
+
 func _load_team_setup() -> void:
 	if not FileAccess.file_exists(SAVE_PATH):
 		return
