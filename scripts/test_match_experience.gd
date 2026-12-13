@@ -1,0 +1,58 @@
+extends SceneTree
+
+func _initialize() -> void:
+	call_deferred("_run_test")
+
+func _run_test() -> void:
+	var packed = load("res://scenes/match_experience.tscn")
+	if packed == null:
+		push_error("Could not load match experience scene.")
+		quit(1)
+		return
+	var screen = packed.instantiate()
+	root.add_child(screen)
+	await process_frame
+
+	if screen.dj_player.stream == null or screen.crowd_player.stream == null:
+		push_error("Procedural DJ/crowd audio streams were not created.")
+		quit(1)
+		return
+	if screen.language_select.item_count != 2:
+		push_error("Tamil and English commentary choices are missing.")
+		quit(1)
+		return
+
+	screen.call("_on_four")
+	if screen.runs != 4 or screen.balls != 1 or not screen.commentary_label.text.contains("FOUR"):
+		push_error("Four-run boundary event did not update score/commentary.")
+		quit(1)
+		return
+	screen.call("_on_six")
+	if screen.runs != 10 or screen.balls != 2 or not screen.commentary_label.text.contains("SIX"):
+		push_error("Six-run boundary event did not update score/commentary.")
+		quit(1)
+		return
+
+	screen.call("_on_language_changed", 1)
+	screen.call("_on_four")
+	if not screen.commentary_label.text.contains("நான்கு"):
+		push_error("Tamil boundary commentary caption did not display.")
+		quit(1)
+		return
+
+	screen.call("_on_language_changed", 0)
+	screen.call("_on_win")
+	if not screen.match_won or not screen.commentary_label.text.contains("VICTORY"):
+		push_error("Victory event did not trigger victory commentary.")
+		quit(1)
+		return
+	var prior_runs: int = screen.runs
+	screen.call("_on_six")
+	if screen.runs != prior_runs:
+		push_error("Match score changed after the match was marked won.")
+		quit(1)
+		return
+
+	print("MATCH EXPERIENCE REGRESSION CHECK PASSED")
+	screen.queue_free()
+	quit(0)
