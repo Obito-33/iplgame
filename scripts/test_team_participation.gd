@@ -111,7 +111,7 @@ func _run_test() -> void:
 		push_error("LOCK EDIT did not lock all team setup controls.")
 		quit(1)
 		return
-	var locked_count := screen.participants.size()
+	var locked_count: int = int(screen.participants.size())
 	screen.name_input.text = "Blocked Member"
 	screen.call("_add_participant")
 	if screen.participants.size() != locked_count:
