@@ -320,9 +320,15 @@ func _on_option_selected(index: int) -> void:
 
 func _on_match_changed(value: float) -> void:
 	if not assignments_unlocked:
+		# SpinBox arrow buttons can still change the displayed value while
+		# its text editor is non-editable. Restore the authoritative value.
+		if is_instance_valid(match_spin):
+			match_spin.set_value_no_signal(match_number)
 		return
 	match_number = maxi(1, int(value))
 	_refresh_assignment()
+	if is_instance_valid(status_label):
+		status_label.text = "Preview updated for Match " + str(match_number) + "."
 
 func _refresh_ui() -> void:
 	if not is_instance_valid(participant_list):
@@ -480,6 +486,8 @@ func _refresh_owner_controls() -> void:
 		option_select.disabled = not assignments_unlocked
 	if is_instance_valid(match_spin):
 		match_spin.editable = assignments_unlocked
+		# Block the SpinBox arrows as well as text entry while locked.
+		match_spin.mouse_filter = Control.MOUSE_FILTER_STOP if assignments_unlocked else Control.MOUSE_FILTER_IGNORE
 	if is_instance_valid(save_button):
 		save_button.disabled = not assignments_unlocked
 	if is_instance_valid(participant_list):
