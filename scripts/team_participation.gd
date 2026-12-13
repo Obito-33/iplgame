@@ -198,10 +198,16 @@ func _build_ui() -> void:
 	shared_label.text = "OPTION 2 — OVERS ASSIGNMENT"
 	shared_label.add_theme_color_override("font_color", GOLD)
 	right_box.add_child(shared_label)
+	var shared_first_title := Label.new()
+	shared_first_title.text = "OVERS 1–10 PLAYER"
+	right_box.add_child(shared_first_title)
 	shared_first_select = OptionButton.new()
 	shared_first_select.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	shared_first_select.item_selected.connect(func(index: int): _on_assignment_changed("shared_first", index))
 	right_box.add_child(shared_first_select)
+	var shared_second_title := Label.new()
+	shared_second_title.text = "OVERS 11–20 PLAYER"
+	right_box.add_child(shared_second_title)
 	shared_second_select = OptionButton.new()
 	shared_second_select.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	shared_second_select.item_selected.connect(func(index: int): _on_assignment_changed("shared_second", index))
@@ -211,10 +217,16 @@ func _build_ui() -> void:
 	separate_label.text = "OPTION 3 — ROLE ASSIGNMENT"
 	separate_label.add_theme_color_override("font_color", GOLD)
 	right_box.add_child(separate_label)
+	var batting_title := Label.new()
+	batting_title.text = "FULL MATCH BATTING PLAYER"
+	right_box.add_child(batting_title)
 	batting_select = OptionButton.new()
 	batting_select.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	batting_select.item_selected.connect(func(index: int): _on_assignment_changed("batting", index))
 	right_box.add_child(batting_select)
+	var bowling_title := Label.new()
+	bowling_title.text = "FULL MATCH BOWLING PLAYER"
+	right_box.add_child(bowling_title)
 	bowling_select = OptionButton.new()
 	bowling_select.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	bowling_select.item_selected.connect(func(index: int): _on_assignment_changed("bowling", index))
@@ -316,7 +328,7 @@ func _refresh_ui() -> void:
 		row.add_child(remove)
 		participant_list.add_child(row)
 	if is_instance_valid(add_button):
-		add_button.disabled = participants.size() >= 5
+		add_button.disabled = participants.size() >= 6
 	if is_instance_valid(option_select):
 		option_select.select(selected_option)
 	_refresh_assignment_controls()
@@ -348,9 +360,11 @@ func _refresh_assignment() -> void:
 			lines.append("Overs 11–20: " + second_name)
 			lines.append("The same split applies to batting and bowling.")
 		else:
+			var batting_name := _selected_assignment_name(batting_select, batting_player, first_index)
+			var bowling_name := _selected_assignment_name(bowling_select, bowling_player, second_index)
 			lines.append("SEPARATE BATTING & BOWLING")
-			lines.append("Full batting: " + first_name)
-			lines.append("Full bowling: " + second_name)
+			lines.append("Full batting: " + batting_name)
+			lines.append("Full bowling: " + bowling_name)
 			lines.append("Other members rotate into later matches.")
 	assignment_label.text = "\n".join(lines)
 
