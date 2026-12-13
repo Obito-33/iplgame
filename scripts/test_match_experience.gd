@@ -22,13 +22,23 @@ func _run_test() -> void:
 		quit(1)
 		return
 
+	screen.call("_on_single_run")
+	if screen.runs != 1 or screen.balls != 1:
+		push_error("RUNS +1 event did not update score.")
+		quit(1)
+		return
+	screen.call("_on_wicket")
+	if screen.wickets != 1 or screen.balls != 2:
+		push_error("WICKET event did not update wickets/balls.")
+		quit(1)
+		return
 	screen.call("_on_four")
-	if screen.runs != 4 or screen.balls != 1 or not screen.commentary_label.text.contains("FOUR"):
+	if screen.runs != 5 or screen.balls != 3 or not screen.commentary_label.text.contains("FOUR"):
 		push_error("Four-run boundary event did not update score/commentary.")
 		quit(1)
 		return
 	screen.call("_on_six")
-	if screen.runs != 10 or screen.balls != 2 or not screen.commentary_label.text.contains("SIX"):
+	if screen.runs != 11 or screen.balls != 4 or not screen.commentary_label.text.contains("SIX"):
 		push_error("Six-run boundary event did not update score/commentary.")
 		quit(1)
 		return
