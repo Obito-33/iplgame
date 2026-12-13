@@ -355,38 +355,44 @@ func _refresh_assignment() -> void:
 	if not is_instance_valid(assignment_label):
 		return
 	if participants.is_empty():
-		assignment_label.text = "Add participants to see who will play this match."
+		assignment_label.text = "Add participants to see match assignments."
 		return
-	var first_index := (match_number - 1) % participants.size()
+
 	var lines: Array[String] = []
-	if selected_option == 0:
-		lines.append("FULL MATCH PLAYER")
-		lines.append(participants[first_index] + " plays the complete match.")
-		lines.append("Other members rotate into later match numbers.")
-	elif participants.size() < 2:
-		lines.append("This option needs at least 2 registered participants.")
-	else:
-		var second_index := (first_index + 1) % participants.size()
-		var first_base := _selected_assignment_name(shared_first_select, shared_first_player, first_index)
-		var second_base := _selected_assignment_name(shared_second_select, shared_second_player, second_index)
-		var first_name := _rotate_member(first_base, match_number - 1)
-		var second_name := _rotate_member(second_base, match_number - 1)
-		if selected_option == 1:
-			lines.append("SHARED BATTING & BOWLING")
-			lines.append("Overs 1–10: " + first_name)
-			lines.append("Overs 11–20: " + second_name)
-			lines.append("The same split applies to batting and bowling.")
-		else:
-			var batting_base := _selected_assignment_name(batting_select, batting_player, first_index)
-			var bowling_base := _selected_assignment_name(bowling_select, bowling_player, second_index)
-			var batting_name := _rotate_member(batting_base, match_number - 1)
-			var bowling_name := _rotate_member(bowling_base, match_number - 1)
-			lines.append("SEPARATE BATTING & BOWLING")
-			lines.append("Full batting: " + batting_name)
-			lines.append("Full bowling: " + bowling_name)
-			lines.append("Other members rotate into later matches.")
+	lines.append("ROTATION PREVIEW — CURRENT AND NEXT MATCH")
+	lines.append("")
+	lines.append_array(_build_assignment_lines(match_number))
+	lines.append("")
+	lines.append_array(_build_assignment_lines(match_number + 1))
 	assignment_label.text = "\n".join(lines)
 
+
+func _build_assignment_lines(for_match: int) -> Array[String]:
+	var lines: Array[String] = []
+	var match_index := maxi(0, for_match - 1)
+	lines.append("MATCH " + str(for_match))
+
+	if selected_option == 0:
+		var player_index := match_index % participants.size()
+		lines.append("Full match player: " + participants[player_index])
+		return lines
+
+	if participants.size() < 2:
+		lines.append("This option needs at least 2 registered participants.")
+		return lines
+
+	if selected_option == 1:
+		var first_base := _selected_assignment_name(shared_first_select, shared_first_player, 0)
+		var second_base := _selected_assignment_name(shared_second_select, shared_second_player, 1)
+		lines.append("Overs 1–10 (batting + bowling): " + _rotate_member(first_base, match_index))
+		lines.append("Overs 11–20 (batting + bowling): " + _rotate_member(second_base, match_index))
+		return lines
+
+	var batting_base := _selected_assignment_name(batting_select, batting_player, 0)
+	var bowling_base := _selected_assignment_name(bowling_select, bowling_player, 1)
+	lines.append("Full match batting: " + _rotate_member(batting_base, match_index))
+	lines.append("Full match bowling: " + _rotate_member(bowling_base, match_index))
+	return lines
 
 func _rotate_member(base_name: String, offset: int) -> String:
 	if participants.is_empty():
