@@ -84,11 +84,24 @@ func _run_test() -> void:
 		quit(1)
 		return
 
-	# Option 1 rotates the full-match player.
+	# Option 1 exposes a dedicated player selector and rotates from that chosen base.
 	screen.call("_on_option_selected", 0)
+	if screen.full_match_select.item_count != 6 or screen.full_match_select.disabled:
+		push_error("Option 1 full-match player selector is missing or disabled after owner unlock.")
+		quit(1)
+		return
+	screen.full_match_select.select(0)
+	screen.call("_on_assignment_changed", "full_match", 0)
+	screen.call("_on_match_changed", 1.0)
+	screen.call("_refresh_assignment")
+	if not screen.assignment_label.text.contains("Full match player: Member One"):
+		push_error("Option 1 selected player was not assigned to Match 1.")
+		quit(1)
+		return
+	screen.call("_on_match_changed", 2.0)
 	screen.call("_refresh_assignment")
 	if not screen.assignment_label.text.contains("Full match player: Member Two"):
-		push_error("Option 1 full-match rotation failed.")
+		push_error("Option 1 full-match player did not rotate to Match 2.")
 		quit(1)
 		return
 
