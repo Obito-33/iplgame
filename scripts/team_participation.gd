@@ -27,6 +27,7 @@ var add_button: Button
 var save_button: Button
 var pin_input: LineEdit
 var unlock_button: Button
+var full_match_select: OptionButton
 var shared_first_select: OptionButton
 var shared_second_select: OptionButton
 var batting_select: OptionButton
@@ -34,6 +35,7 @@ var bowling_select: OptionButton
 var assignments_unlocked := false
 var owner_pin_salt := ""
 var owner_pin_hash := ""
+var full_match_player := ""
 var shared_first_player := ""
 var shared_second_player := ""
 var batting_player := ""
@@ -197,6 +199,15 @@ func _build_ui() -> void:
 	pin_row.add_child(unlock_button)
 	right_box.add_child(pin_row)
 
+	var full_match_title := Label.new()
+	full_match_title.text = "OPTION 1 — FULL MATCH PLAYER"
+	full_match_title.add_theme_color_override("font_color", GOLD)
+	right_box.add_child(full_match_title)
+	full_match_select = OptionButton.new()
+	full_match_select.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	full_match_select.item_selected.connect(func(index: int): _on_assignment_changed("full_match", index))
+	right_box.add_child(full_match_select)
+
 	var shared_label := Label.new()
 	shared_label.text = "OPTION 2 — OVERS ASSIGNMENT"
 	shared_label.add_theme_color_override("font_color", GOLD)
@@ -271,6 +282,7 @@ func _load_team_setup() -> void:
 	var teams: Dictionary = parsed.get("teams", {})
 	var setup: Dictionary = teams.get(team_short, {})
 	var loaded_names = setup.get("participants", [])
+	full_match_player = str(setup.get("full_match_player", ""))
 	shared_first_player = str(setup.get("shared_first_player", ""))
 	shared_second_player = str(setup.get("shared_second_player", ""))
 	batting_player = str(setup.get("batting_player", ""))
@@ -379,8 +391,8 @@ func _build_assignment_lines(for_match: int) -> Array[String]:
 	lines.append("MATCH " + str(for_match))
 
 	if selected_option == 0:
-		var player_index := match_index % participants.size()
-		lines.append("Full match player: " + participants[player_index])
+		var full_match_base := _selected_assignment_name(full_match_select, full_match_player, 0)
+		lines.append("Full match player: " + _rotate_member(full_match_base, match_index))
 		return lines
 
 	if participants.size() < 2:
@@ -497,11 +509,11 @@ func _refresh_owner_controls() -> void:
 					child.disabled = not assignments_unlocked
 
 func _refresh_assignment_controls() -> void:
-	if not is_instance_valid(shared_first_select):
+	if not is_instance_valid(shared_first_select) or not is_instance_valid(full_match_select):
 		return
-	var controls: Array[OptionButton] = [shared_first_select, shared_second_select, batting_select, bowling_select]
-	var saved_names := [shared_first_player, shared_second_player, batting_player, bowling_player]
-	var labels := ["OVERS 1–10 PLAYER", "OVERS 11–20 PLAYER", "FULL BATTING PLAYER", "FULL BOWLING PLAYER"]
+	var controls: Array[OptionButton] = [full_match_select, shared_first_select, shared_second_select, batting_select, bowling_select]
+	var saved_names := [full_match_player, shared_first_player, shared_second_player, batting_player, bowling_player]
+	var labels := ["FULL MATCH PLAYER", "OVERS 1–10 PLAYER", "OVERS 11–20 PLAYER", "FULL BATTING PLAYER", "FULL BOWLING PLAYER"]
 	for control_index in range(controls.size()):
 		var control := controls[control_index]
 		control.clear()
@@ -514,10 +526,11 @@ func _refresh_assignment_controls() -> void:
 				selected_index = mini(control_index % participants.size(), participants.size() - 1)
 			control.select(selected_index)
 			match control_index:
-				0: shared_first_player = participants[selected_index]
-				1: shared_second_player = participants[selected_index]
-				2: batting_player = participants[selected_index]
-				3: bowling_player = participants[selected_index]
+				0: full_match_player = participants[selected_index]
+				1: shared_first_player = participants[selected_index]
+				2: shared_second_player = participants[selected_index]
+				3: batting_player = participants[selected_index]
+				4: bowling_player = participants[selected_index]
 		control.disabled = not assignments_unlocked or participants.size() < 2
 		control.tooltip_text = labels[control_index] + ("" if assignments_unlocked else " — enter owner PIN to edit")
 
@@ -535,6 +548,7 @@ func _on_assignment_changed(kind: String, index: int) -> void:
 		return
 	var chosen := participants[index]
 	match kind:
+		"full_match": full_match_player = chosen
 		"shared_first": shared_first_player = chosen
 		"shared_second": shared_second_player = chosen
 		"batting": batting_player = chosen
@@ -565,6 +579,7 @@ func _save_team_setup() -> void:
 		"playing_option": selected_option,
 		"playing_option_id": OPTIONS[selected_option],
 		"match_number": match_number,
+		"full_match_player": full_match_player,
 		"shared_first_player": shared_first_player,
 		"shared_second_player": shared_second_player,
 		"batting_player": batting_player,
