@@ -15,24 +15,40 @@ func _run_test() -> void:
 	root.add_child(screen)
 	await process_frame
 
-	screen.name_input.text = "Member One"
+	for member_name in ["Member One", "Member Two", "Member Three", "Member Four", "Member Five", "Member Six"]:
+		screen.name_input.text = member_name
+		screen.call("_add_participant")
+	if screen.participants.size() != 6:
+		push_error("Six participant registration failed.")
+		quit(1)
+		return
+	screen.name_input.text = "Member Seven"
 	screen.call("_add_participant")
-	screen.name_input.text = "Member Two"
-	screen.call("_add_participant")
-	screen.name_input.text = "Member Three"
-	screen.call("_add_participant")
-	if screen.participants.size() != 3:
-		push_error("Participant registration did not add three members.")
+	if screen.participants.size() != 6:
+		push_error("The six-member maximum was not enforced.")
+		quit(1)
+		return
+	if not screen.shared_first_select.disabled:
+		push_error("Assignment controls should be locked before owner PIN entry.")
+		quit(1)
+		return
+	screen.pin_input.text = "3333"
+	screen.call("_unlock_assignments")
+	if screen.shared_first_select.disabled:
+		push_error("Correct owner PIN did not unlock assignment editing.")
 		quit(1)
 		return
 	screen.call("_on_option_selected", 1)
 	screen.call("_on_match_changed", 2.0)
+	screen.call("_on_assignment_changed", "shared_first", 5)
 	screen.call("_refresh_assignment")
 	if not screen.assignment_label.text.contains("Overs 1–10") or not screen.assignment_label.text.contains("Overs 11–20"):
 		push_error("Shared 10-over assignment preview is missing.")
 		quit(1)
 		return
 	screen.call("_on_option_selected", 2)
+	screen.call("_on_assignment_changed", "batting", 4)
+	screen.call("_on_assignment_changed", "bowling", 5)
 	screen.call("_refresh_assignment")
 	if not screen.assignment_label.text.contains("Full batting") or not screen.assignment_label.text.contains("Full bowling"):
 		push_error("Separate batting/bowling assignment preview is missing.")
