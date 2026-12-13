@@ -283,6 +283,9 @@ func _load_team_setup() -> void:
 	match_number = maxi(1, int(setup.get("match_number", 1)))
 
 func _add_participant() -> void:
+	if not assignments_unlocked:
+		status_label.text = "Unlock owner editing before changing team members."
+		return
 	var clean := name_input.text.strip_edges()
 	if clean.is_empty():
 		status_label.text = "Enter a participant name first."
@@ -300,6 +303,9 @@ func _add_participant() -> void:
 	status_label.text = "Participant added. Remember to save your setup."
 
 func _remove_participant(index: int) -> void:
+	if not assignments_unlocked:
+		status_label.text = "Unlock owner editing before changing team members."
+		return
 	if index < 0 or index >= participants.size():
 		return
 	participants.remove_at(index)
@@ -307,10 +313,14 @@ func _remove_participant(index: int) -> void:
 	status_label.text = "Participant removed. Save to keep this change."
 
 func _on_option_selected(index: int) -> void:
+	if not assignments_unlocked:
+		return
 	selected_option = clampi(index, 0, 2)
 	_refresh_assignment()
 
 func _on_match_changed(value: float) -> void:
+	if not assignments_unlocked:
+		return
 	match_number = maxi(1, int(value))
 	_refresh_assignment()
 
@@ -328,10 +338,11 @@ func _refresh_ui() -> void:
 		var remove := Button.new()
 		remove.text = "REMOVE"
 		remove.pressed.connect(_remove_participant.bind(i))
+		remove.disabled = not assignments_unlocked
 		row.add_child(remove)
 		participant_list.add_child(row)
 	if is_instance_valid(add_button):
-		add_button.disabled = participants.size() >= 6
+		add_button.disabled = participants.size() >= 6 or not assignments_unlocked
 	if is_instance_valid(option_select):
 		option_select.select(selected_option)
 	_refresh_assignment_controls()
@@ -355,22 +366,34 @@ func _refresh_assignment() -> void:
 		lines.append("This option needs at least 2 registered participants.")
 	else:
 		var second_index := (first_index + 1) % participants.size()
-		var first_name := _selected_assignment_name(shared_first_select, shared_first_player, first_index)
-		var second_name := _selected_assignment_name(shared_second_select, shared_second_player, second_index)
+		var first_base := _selected_assignment_name(shared_first_select, shared_first_player, first_index)
+		var second_base := _selected_assignment_name(shared_second_select, shared_second_player, second_index)
+		var first_name := _rotate_member(first_base, match_number - 1)
+		var second_name := _rotate_member(second_base, match_number - 1)
 		if selected_option == 1:
 			lines.append("SHARED BATTING & BOWLING")
 			lines.append("Overs 1–10: " + first_name)
 			lines.append("Overs 11–20: " + second_name)
 			lines.append("The same split applies to batting and bowling.")
 		else:
-			var batting_name := _selected_assignment_name(batting_select, batting_player, first_index)
-			var bowling_name := _selected_assignment_name(bowling_select, bowling_player, second_index)
+			var batting_base := _selected_assignment_name(batting_select, batting_player, first_index)
+			var bowling_base := _selected_assignment_name(bowling_select, bowling_player, second_index)
+			var batting_name := _rotate_member(batting_base, match_number - 1)
+			var bowling_name := _rotate_member(bowling_base, match_number - 1)
 			lines.append("SEPARATE BATTING & BOWLING")
 			lines.append("Full batting: " + batting_name)
 			lines.append("Full bowling: " + bowling_name)
 			lines.append("Other members rotate into later matches.")
 	assignment_label.text = "\n".join(lines)
 
+
+func _rotate_member(base_name: String, offset: int) -> String:
+	if participants.is_empty():
+		return ""
+	var base_index := participants.find(base_name)
+	if base_index < 0:
+		base_index = 0
+	return participants[(base_index + offset) % participants.size()]
 
 func _load_owner_pin() -> void:
 	if not FileAccess.file_exists(OWNER_PIN_PATH):
@@ -418,7 +441,8 @@ func _handle_owner_access() -> void:
 		pin_input.placeholder_text = "Owner edit unlocked"
 		unlock_button.text = "LOCK EDIT"
 		_refresh_assignment_controls()
-		status_label.text = "Owner PIN created. Assignment editing is unlocked."
+		_refresh_owner_controls()
+		status_label.text = "Owner PIN created. All team setup editing is unlocked."
 		return
 	if _hash_owner_pin(entered_pin) == owner_pin_hash:
 		assignments_unlocked = true
@@ -426,6 +450,7 @@ func _handle_owner_access() -> void:
 		pin_input.placeholder_text = "Owner edit unlocked"
 		unlock_button.text = "LOCK EDIT"
 		_refresh_assignment_controls()
+		_refresh_owner_controls()
 		status_label.text = "Owner editing unlocked on this device."
 	else:
 		pin_input.clear()
@@ -435,7 +460,26 @@ func _lock_assignments() -> void:
 	assignments_unlocked = false
 	unlock_button.text = "UNLOCK EDIT"
 	_refresh_assignment_controls()
-	status_label.text = "Assignment editing locked."
+	_refresh_owner_controls()
+	status_label.text = "All team setup editing locked."
+
+func _refresh_owner_controls() -> void:
+	if is_instance_valid(name_input):
+		name_input.editable = assignments_unlocked
+		name_input.placeholder_text = "Enter participant name..." if assignments_unlocked else "Unlock owner editing to add members"
+	if is_instance_valid(add_button):
+		add_button.disabled = not assignments_unlocked or participants.size() >= 6
+	if is_instance_valid(option_select):
+		option_select.disabled = not assignments_unlocked
+	if is_instance_valid(match_spin):
+		match_spin.editable = assignments_unlocked
+	if is_instance_valid(save_button):
+		save_button.disabled = not assignments_unlocked
+	if is_instance_valid(participant_list):
+		for row in participant_list.get_children():
+			for child in row.get_children():
+				if child is Button:
+					child.disabled = not assignments_unlocked
 
 func _refresh_assignment_controls() -> void:
 	if not is_instance_valid(shared_first_select):
@@ -484,6 +528,9 @@ func _on_assignment_changed(kind: String, index: int) -> void:
 	status_label.text = "Assignment updated. Press SAVE to keep it."
 
 func _save_team_setup() -> void:
+	if not assignments_unlocked:
+		status_label.text = "Unlock owner editing before saving changes."
+		return
 	if participants.is_empty():
 		status_label.text = "Register at least 1 participant before saving."
 		return
