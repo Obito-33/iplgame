@@ -4,6 +4,7 @@ const NAVY := Color("#07152D")
 const PANEL := Color("#10294B")
 const GOLD := Color("#FFC928")
 const SAVE_PATH := "user://team_participation.json"
+const OWNER_PIN := "3333"
 const OPTIONS := ["FULL_MATCH_ROTATION", "SHARED_10_OVERS", "SEPARATE_BATTING_BOWLING"]
 const OPTION_LABELS := [
 	"OPTION 1 — INDIVIDUAL FULL MATCH",
@@ -24,6 +25,17 @@ var assignment_label: Label
 var status_label: Label
 var add_button: Button
 var save_button: Button
+var pin_input: LineEdit
+var unlock_button: Button
+var shared_first_select: OptionButton
+var shared_second_select: OptionButton
+var batting_select: OptionButton
+var bowling_select: OptionButton
+var assignments_unlocked := false
+var shared_first_player := ""
+var shared_second_player := ""
+var batting_player := ""
+var bowling_player := ""
 
 func _ready() -> void:
 	team_short = str(get_tree().root.get_meta("selected_team_short", "MI"))
@@ -74,7 +86,7 @@ func _build_ui() -> void:
 	root.add_child(heading)
 
 	var subtitle := Label.new()
-	subtitle.text = "REGISTER 1–5 MEMBERS • CHOOSE HOW YOUR TEAM PLAYS"
+	subtitle.text = "REGISTER 1–6 MEMBERS • CHOOSE HOW YOUR TEAM PLAYS"
 	subtitle.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	subtitle.add_theme_color_override("font_color", Color("#A9BED8"))
 	root.add_child(subtitle)
@@ -101,7 +113,7 @@ func _build_ui() -> void:
 	left_box.add_theme_constant_override("separation", 10)
 	left.add_child(left_box)
 	var members_heading := Label.new()
-	members_heading.text = "TEAM MEMBERS  •  MAXIMUM 5"
+	members_heading.text = "TEAM MEMBERS  •  MAXIMUM 6"
 	members_heading.add_theme_color_override("font_color", GOLD)
 	members_heading.add_theme_font_size_override("font_size", 18)
 	left_box.add_child(members_heading)
@@ -166,6 +178,48 @@ func _build_ui() -> void:
 	match_spin.value_changed.connect(_on_match_changed)
 	match_row.add_child(match_spin)
 
+	var pin_row := HBoxContainer.new()
+	var pin_title := Label.new()
+	pin_title.text = "OWNER PIN"
+	pin_title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	pin_row.add_child(pin_title)
+	pin_input = LineEdit.new()
+	pin_input.placeholder_text = "Enter owner PIN"
+	pin_input.secret = true
+	pin_input.custom_minimum_size = Vector2(130, 38)
+	pin_row.add_child(pin_input)
+	unlock_button = Button.new()
+	unlock_button.text = "UNLOCK EDIT"
+	unlock_button.pressed.connect(_unlock_assignments)
+	pin_row.add_child(unlock_button)
+	right_box.add_child(pin_row)
+
+	var shared_label := Label.new()
+	shared_label.text = "OPTION 2 — OVERS ASSIGNMENT"
+	shared_label.add_theme_color_override("font_color", GOLD)
+	right_box.add_child(shared_label)
+	shared_first_select = OptionButton.new()
+	shared_first_select.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	shared_first_select.item_selected.connect(func(index: int): _on_assignment_changed("shared_first", index))
+	right_box.add_child(shared_first_select)
+	shared_second_select = OptionButton.new()
+	shared_second_select.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	shared_second_select.item_selected.connect(func(index: int): _on_assignment_changed("shared_second", index))
+	right_box.add_child(shared_second_select)
+
+	var separate_label := Label.new()
+	separate_label.text = "OPTION 3 — ROLE ASSIGNMENT"
+	separate_label.add_theme_color_override("font_color", GOLD)
+	right_box.add_child(separate_label)
+	batting_select = OptionButton.new()
+	batting_select.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	batting_select.item_selected.connect(func(index: int): _on_assignment_changed("batting", index))
+	right_box.add_child(batting_select)
+	bowling_select = OptionButton.new()
+	bowling_select.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	bowling_select.item_selected.connect(func(index: int): _on_assignment_changed("bowling", index))
+	right_box.add_child(bowling_select)
+
 	var assignment_heading := Label.new()
 	assignment_heading.text = "MATCH ASSIGNMENT PREVIEW"
 	assignment_heading.add_theme_color_override("font_color", GOLD)
@@ -202,9 +256,13 @@ func _load_team_setup() -> void:
 	var teams: Dictionary = parsed.get("teams", {})
 	var setup: Dictionary = teams.get(team_short, {})
 	var loaded_names = setup.get("participants", [])
+	shared_first_player = str(setup.get("shared_first_player", ""))
+	shared_second_player = str(setup.get("shared_second_player", ""))
+	batting_player = str(setup.get("batting_player", ""))
+	bowling_player = str(setup.get("bowling_player", ""))
 	for value in loaded_names:
 		var clean := str(value).strip_edges()
-		if not clean.is_empty() and not participants.has(clean) and participants.size() < 5:
+		if not clean.is_empty() and not participants.has(clean) and participants.size() < 6:
 			participants.append(clean)
 	selected_option = clampi(int(setup.get("playing_option", 0)), 0, 2)
 	match_number = maxi(1, int(setup.get("match_number", 1)))
@@ -214,8 +272,8 @@ func _add_participant() -> void:
 	if clean.is_empty():
 		status_label.text = "Enter a participant name first."
 		return
-	if participants.size() >= 5:
-		status_label.text = "Maximum 5 participants allowed for each team."
+	if participants.size() >= 6:
+		status_label.text = "Maximum 6 participants allowed for each team."
 		return
 	for existing in participants:
 		if existing.to_lower() == clean.to_lower():
@@ -261,6 +319,7 @@ func _refresh_ui() -> void:
 		add_button.disabled = participants.size() >= 5
 	if is_instance_valid(option_select):
 		option_select.select(selected_option)
+	_refresh_assignment_controls()
 	if is_instance_valid(match_spin):
 		match_spin.value = match_number
 	_refresh_assignment()
@@ -281,8 +340,8 @@ func _refresh_assignment() -> void:
 		lines.append("This option needs at least 2 registered participants.")
 	else:
 		var second_index := (first_index + 1) % participants.size()
-		var first_name := participants[first_index]
-		var second_name := participants[second_index]
+		var first_name := _selected_assignment_name(shared_first_select, shared_first_player, first_index)
+		var second_name := _selected_assignment_name(shared_second_select, shared_second_player, second_index)
 		if selected_option == 1:
 			lines.append("SHARED BATTING & BOWLING")
 			lines.append("Overs 1–10: " + first_name)
@@ -294,6 +353,75 @@ func _refresh_assignment() -> void:
 			lines.append("Full bowling: " + second_name)
 			lines.append("Other members rotate into later matches.")
 	assignment_label.text = "\n".join(lines)
+
+
+func _unlock_assignments() -> void:
+	if pin_input.text == OWNER_PIN:
+		assignments_unlocked = true
+		pin_input.clear()
+		pin_input.placeholder_text = "Owner edit unlocked"
+		unlock_button.text = "LOCK EDIT"
+		unlock_button.pressed.disconnect(_unlock_assignments)
+		unlock_button.pressed.connect(_lock_assignments)
+		_refresh_assignment_controls()
+		status_label.text = "Owner editing unlocked on this device."
+	else:
+		pin_input.clear()
+		status_label.text = "Incorrect owner PIN."
+
+func _lock_assignments() -> void:
+	assignments_unlocked = false
+	unlock_button.text = "UNLOCK EDIT"
+	unlock_button.pressed.disconnect(_lock_assignments)
+	unlock_button.pressed.connect(_unlock_assignments)
+	_refresh_assignment_controls()
+	status_label.text = "Assignment editing locked."
+
+func _refresh_assignment_controls() -> void:
+	if not is_instance_valid(shared_first_select):
+		return
+	var controls: Array[OptionButton] = [shared_first_select, shared_second_select, batting_select, bowling_select]
+	var saved_names := [shared_first_player, shared_second_player, batting_player, bowling_player]
+	var labels := ["OVERS 1–10 PLAYER", "OVERS 11–20 PLAYER", "FULL BATTING PLAYER", "FULL BOWLING PLAYER"]
+	for control_index in range(controls.size()):
+		var control := controls[control_index]
+		control.clear()
+		for member_name in participants:
+			control.add_item(member_name)
+		if participants.size() > 0:
+			var chosen := str(saved_names[control_index])
+			var selected_index := participants.find(chosen)
+			if selected_index < 0:
+				selected_index = mini(control_index % participants.size(), participants.size() - 1)
+			control.select(selected_index)
+			match control_index:
+				0: shared_first_player = participants[selected_index]
+				1: shared_second_player = participants[selected_index]
+				2: batting_player = participants[selected_index]
+				3: bowling_player = participants[selected_index]
+		control.disabled = not assignments_unlocked or participants.size() < 2
+		control.tooltip_text = labels[control_index] + ("" if assignments_unlocked else " — enter owner PIN to edit")
+
+func _selected_assignment_name(control: OptionButton, saved_name: String, fallback_index: int) -> String:
+	if participants.is_empty():
+		return ""
+	if is_instance_valid(control) and control.item_count > 0 and control.selected >= 0:
+		return control.get_item_text(control.selected)
+	if participants.has(saved_name):
+		return saved_name
+	return participants[fallback_index]
+
+func _on_assignment_changed(kind: String, index: int) -> void:
+	if not assignments_unlocked or index < 0 or index >= participants.size():
+		return
+	var chosen := participants[index]
+	match kind:
+		"shared_first": shared_first_player = chosen
+		"shared_second": shared_second_player = chosen
+		"batting": batting_player = chosen
+		"bowling": bowling_player = chosen
+	_refresh_assignment()
+	status_label.text = "Assignment updated. Press SAVE to keep it."
 
 func _save_team_setup() -> void:
 	if participants.is_empty():
@@ -314,7 +442,11 @@ func _save_team_setup() -> void:
 		"participants": participants.duplicate(),
 		"playing_option": selected_option,
 		"playing_option_id": OPTIONS[selected_option],
-		"match_number": match_number
+		"match_number": match_number,
+		"shared_first_player": shared_first_player,
+		"shared_second_player": shared_second_player,
+		"batting_player": batting_player,
+		"bowling_player": bowling_player
 	}
 	var file := FileAccess.open(SAVE_PATH, FileAccess.WRITE)
 	if file == null:
