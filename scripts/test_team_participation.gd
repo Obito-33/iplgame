@@ -15,6 +15,29 @@ func _run_test() -> void:
 	root.add_child(screen)
 	await process_frame
 
+	if not screen.add_button.disabled or not screen.option_select.disabled:
+		push_error("All team editing controls must start locked.")
+		quit(1)
+		return
+
+	# Wrong PIN must not unlock controls.
+	screen.owner_pin_salt = "test-salt"
+	screen.owner_pin_hash = screen.call("_hash_owner_pin", "1234")
+	screen.pin_input.text = "9999"
+	screen.call("_handle_owner_access")
+	if screen.assignments_unlocked or not screen.add_button.disabled:
+		push_error("Wrong owner PIN unlocked team editing.")
+		quit(1)
+		return
+
+	# Correct PIN unlocks all setup controls.
+	screen.pin_input.text = "1234"
+	screen.call("_handle_owner_access")
+	if not screen.assignments_unlocked or screen.add_button.disabled or screen.option_select.disabled:
+		push_error("Correct owner PIN did not unlock all setup controls.")
+		quit(1)
+		return
+
 	for member_name in ["Member One", "Member Two", "Member Three", "Member Four", "Member Five", "Member Six"]:
 		screen.name_input.text = member_name
 		screen.call("_add_participant")
@@ -28,55 +51,83 @@ func _run_test() -> void:
 		push_error("The six-member maximum was not enforced.")
 		quit(1)
 		return
-	if not screen.shared_first_select.disabled:
-		push_error("Assignment controls should be locked before owner PIN entry.")
-		quit(1)
-		return
-	screen.owner_pin_salt = "test-salt"
-	screen.owner_pin_hash = screen.call("_hash_owner_pin", "1234")
-	screen.pin_input.text = "1234"
-	screen.call("_handle_owner_access")
-	if screen.shared_first_select.disabled:
-		push_error("Correct owner PIN did not unlock assignment editing.")
-		quit(1)
-		return
+
+	# Option 2: selected pair rotates together on the next match.
 	screen.call("_on_option_selected", 1)
-	screen.call("_on_match_changed", 2.0)
 	screen.shared_first_select.select(5)
 	screen.call("_on_assignment_changed", "shared_first", 5)
+	screen.shared_second_select.select(1)
+	screen.call("_on_assignment_changed", "shared_second", 1)
+	screen.call("_on_match_changed", 2.0)
 	screen.call("_refresh_assignment")
-	if not screen.assignment_label.text.contains("Overs 1–10") or not screen.assignment_label.text.contains("Overs 11–20") or not screen.assignment_label.text.contains("Member Six"):
-		push_error("Shared 10-over assignment preview is missing.")
+	if not screen.assignment_label.text.contains("Overs 1–10: Member One") or not screen.assignment_label.text.contains("Overs 11–20: Member Three"):
+		push_error("Option 2 automatic match-to-match rotation failed.")
 		quit(1)
 		return
+
+	# Option 3: batting and bowling roles rotate independently from their selected bases.
 	screen.call("_on_option_selected", 2)
 	screen.batting_select.select(4)
 	screen.call("_on_assignment_changed", "batting", 4)
 	screen.bowling_select.select(5)
 	screen.call("_on_assignment_changed", "bowling", 5)
+	screen.call("_on_match_changed", 1.0)
 	screen.call("_refresh_assignment")
 	if not screen.assignment_label.text.contains("Full batting: Member Five") or not screen.assignment_label.text.contains("Full bowling: Member Six"):
-		push_error("Separate batting/bowling assignment preview is missing.")
+		push_error("Option 3 batting/bowling assignment preview failed.")
 		quit(1)
 		return
+	screen.call("_on_match_changed", 2.0)
+	screen.call("_refresh_assignment")
+	if not screen.assignment_label.text.contains("Full batting: Member Six") or not screen.assignment_label.text.contains("Full bowling: Member One"):
+		push_error("Option 3 automatic match-to-match rotation failed.")
+		quit(1)
+		return
+
+	# Option 1 rotates the full-match player.
 	screen.call("_on_option_selected", 0)
 	screen.call("_refresh_assignment")
-	if not screen.assignment_label.text.contains("complete match"):
-		push_error("Full match rotation preview is missing.")
+	if not screen.assignment_label.text.contains("Member Two plays the complete match"):
+		push_error("Option 1 full-match rotation failed.")
 		quit(1)
 		return
+
+	# Save, reload, and verify the team-specific record.
 	screen.call("_save_team_setup")
 	if not FileAccess.file_exists("user://team_participation.json"):
 		push_error("Team participation setup was not saved locally.")
 		quit(1)
 		return
-	var saved_file := FileAccess.open("user://team_participation.json", FileAccess.READ)
-	var saved_data = JSON.parse_string(saved_file.get_as_text()) if saved_file != null else null
-	if typeof(saved_data) != TYPE_DICTIONARY or not saved_data.get("teams", {}).has("MI"):
-		push_error("Saved team participation data could not be reloaded.")
+	screen.participants.clear()
+	screen.call("_load_team_setup")
+	if screen.participants.size() != 6 or screen.selected_option != 0 or screen.match_number != 2:
+		push_error("Saved team participation setup did not reload correctly.")
 		quit(1)
 		return
 
-	print("TEAM PARTICIPATION LOGIC CHECK PASSED")
+	# Lock must disable every edit surface and preserve the saved data.
+	screen.call("_handle_owner_access")
+	if screen.assignments_unlocked or not screen.add_button.disabled or not screen.option_select.disabled or not screen.save_button.disabled:
+		push_error("LOCK EDIT did not lock all team setup controls.")
+		quit(1)
+		return
+	var locked_count := screen.participants.size()
+	screen.name_input.text = "Blocked Member"
+	screen.call("_add_participant")
+	if screen.participants.size() != locked_count:
+		push_error("A participant was added while the owner lock was active.")
+		quit(1)
+		return
+
+	# Another franchise must not inherit MI participants.
+	screen.team_short = "GT"
+	screen.participants.clear()
+	screen.call("_load_team_setup")
+	if not screen.participants.is_empty():
+		push_error("Team participation data leaked between franchises.")
+		quit(1)
+		return
+
+	print("TEAM PARTICIPATION FULL REGRESSION CHECK PASSED")
 	screen.queue_free()
 	quit(0)
