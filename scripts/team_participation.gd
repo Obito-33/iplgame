@@ -346,6 +346,7 @@ func _on_match_changed(value: float) -> void:
 			match_spin.set_value_no_signal(match_number)
 		return
 	match_number = maxi(1, int(value))
+	_refresh_assignment_controls()
 	_refresh_assignment()
 	if is_instance_valid(status_label):
 		status_label.text = "Preview updated for Match " + str(match_number) + "."
