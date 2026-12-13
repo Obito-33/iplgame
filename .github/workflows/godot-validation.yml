@@ -59,3 +59,9 @@ jobs:
 
       - name: Test team participation registration and rotation
         run: "$GODOT_BIN --headless --path . --script res://scripts/test_team_participation.gd"
+
+      - name: Smoke-test match experience screen
+        run: "$GODOT_BIN --headless --path . res://scenes/match_experience.tscn --quit-after 5"
+
+      - name: Test match events, bilingual commentary and victory presentation
+        run: "$GODOT_BIN --headless --path . --script res://scripts/test_match_experience.gd"
