@@ -60,7 +60,7 @@ func _run_test() -> void:
 	screen.call("_on_assignment_changed", "shared_second", 1)
 	screen.call("_on_match_changed", 2.0)
 	screen.call("_refresh_assignment")
-	if not screen.assignment_label.text.contains("Overs 1–10: Member One") or not screen.assignment_label.text.contains("Overs 11–20: Member Three"):
+	if not screen.assignment_label.text.contains("Overs 1–10 (batting + bowling): Member One") or not screen.assignment_label.text.contains("Overs 11–20 (batting + bowling): Member Three"):
 		push_error("Option 2 automatic match-to-match rotation failed.")
 		quit(1)
 		return
@@ -73,13 +73,13 @@ func _run_test() -> void:
 	screen.call("_on_assignment_changed", "bowling", 5)
 	screen.call("_on_match_changed", 1.0)
 	screen.call("_refresh_assignment")
-	if not screen.assignment_label.text.contains("Full batting: Member Five") or not screen.assignment_label.text.contains("Full bowling: Member Six"):
+	if not screen.assignment_label.text.contains("Full match batting: Member Five") or not screen.assignment_label.text.contains("Full match bowling: Member Six"):
 		push_error("Option 3 batting/bowling assignment preview failed.")
 		quit(1)
 		return
 	screen.call("_on_match_changed", 2.0)
 	screen.call("_refresh_assignment")
-	if not screen.assignment_label.text.contains("Full batting: Member Six") or not screen.assignment_label.text.contains("Full bowling: Member One"):
+	if not screen.assignment_label.text.contains("Full match batting: Member Six") or not screen.assignment_label.text.contains("Full match bowling: Member One"):
 		push_error("Option 3 automatic match-to-match rotation failed.")
 		quit(1)
 		return
@@ -87,7 +87,7 @@ func _run_test() -> void:
 	# Option 1 rotates the full-match player.
 	screen.call("_on_option_selected", 0)
 	screen.call("_refresh_assignment")
-	if not screen.assignment_label.text.contains("Member Two plays the complete match"):
+	if not screen.assignment_label.text.contains("Full match player: Member Two"):
 		push_error("Option 1 full-match rotation failed.")
 		quit(1)
 		return
