@@ -32,8 +32,10 @@ func _run_test() -> void:
 		push_error("Assignment controls should be locked before owner PIN entry.")
 		quit(1)
 		return
-	screen.pin_input.text = "3333"
-	screen.call("_unlock_assignments")
+	screen.owner_pin_hash = ""
+	screen.owner_pin_salt = ""
+	screen.pin_input.text = "1234"
+	screen.call("_handle_owner_access")
 	if screen.shared_first_select.disabled:
 		push_error("Correct owner PIN did not unlock assignment editing.")
 		quit(1)
@@ -42,7 +44,7 @@ func _run_test() -> void:
 	screen.call("_on_match_changed", 2.0)
 	screen.call("_on_assignment_changed", "shared_first", 5)
 	screen.call("_refresh_assignment")
-	if not screen.assignment_label.text.contains("Overs 1–10") or not screen.assignment_label.text.contains("Overs 11–20"):
+	if not screen.assignment_label.text.contains("Overs 1–10") or not screen.assignment_label.text.contains("Overs 11–20") or not screen.assignment_label.text.contains("Member Six"):
 		push_error("Shared 10-over assignment preview is missing.")
 		quit(1)
 		return
@@ -50,7 +52,7 @@ func _run_test() -> void:
 	screen.call("_on_assignment_changed", "batting", 4)
 	screen.call("_on_assignment_changed", "bowling", 5)
 	screen.call("_refresh_assignment")
-	if not screen.assignment_label.text.contains("Full batting") or not screen.assignment_label.text.contains("Full bowling"):
+	if not screen.assignment_label.text.contains("Full batting: Member Five") or not screen.assignment_label.text.contains("Full bowling: Member Six"):
 		push_error("Separate batting/bowling assignment preview is missing.")
 		quit(1)
 		return
