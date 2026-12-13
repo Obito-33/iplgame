@@ -407,7 +407,7 @@ func _build_assignment_lines(for_match: int) -> Array[String]:
 	lines.append("MATCH " + str(for_match))
 
 	if selected_option == 0:
-		var full_match_base := _selected_assignment_name(full_match_select, full_match_player, 0)
+		var full_match_base := full_match_player if participants.has(full_match_player) else participants[0]
 		lines.append("Full match player: " + _rotate_member(full_match_base, match_index))
 		return lines
 
@@ -416,14 +416,14 @@ func _build_assignment_lines(for_match: int) -> Array[String]:
 		return lines
 
 	if selected_option == 1:
-		var first_base := _selected_assignment_name(shared_first_select, shared_first_player, 0)
-		var second_base := _selected_assignment_name(shared_second_select, shared_second_player, 1)
+		var first_base := shared_first_player if participants.has(shared_first_player) else participants[0]
+		var second_base := shared_second_player if participants.has(shared_second_player) else participants[mini(1, participants.size() - 1)]
 		lines.append("Overs 1–10 (batting + bowling): " + _rotate_member(first_base, match_index))
 		lines.append("Overs 11–20 (batting + bowling): " + _rotate_member(second_base, match_index))
 		return lines
 
-	var batting_base := _selected_assignment_name(batting_select, batting_player, 0)
-	var bowling_base := _selected_assignment_name(bowling_select, bowling_player, 1)
+	var batting_base := batting_player if participants.has(batting_player) else participants[0]
+	var bowling_base := bowling_player if participants.has(bowling_player) else participants[mini(1, participants.size() - 1)]
 	lines.append("Full match batting: " + _rotate_member(batting_base, match_index))
 	lines.append("Full match bowling: " + _rotate_member(bowling_base, match_index))
 	return lines
@@ -544,12 +544,6 @@ func _refresh_assignment_controls() -> void:
 			# The owner can override that match; the saved base is adjusted so later matches keep rotating.
 			var selected_index := (base_index + maxi(0, match_number - 1)) % participants.size()
 			control.select(selected_index)
-			match control_index:
-				0: full_match_player = participants[selected_index]
-				1: shared_first_player = participants[selected_index]
-				2: shared_second_player = participants[selected_index]
-				3: batting_player = participants[selected_index]
-				4: bowling_player = participants[selected_index]
 		control.disabled = not assignments_unlocked or participants.size() < 2
 		control.tooltip_text = labels[control_index] + ("" if assignments_unlocked else " — enter owner PIN to edit")
 
