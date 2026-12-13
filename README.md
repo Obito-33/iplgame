@@ -2,21 +2,21 @@
 
 An original, unofficial cricket game project built with Godot 4.8 and GDScript.
 
-## Phase 2 — Multiplayer Participation (updated; validation pending)
+## Phase 2 — Multiplayer Participation (implementation updated; validation pending)
 
-Implemented; the latest six-member / owner-edit changes are awaiting validation:
+Implemented; the latest owner-only editing and automatic rotation changes are awaiting fresh CI and manual validation:
 - Team-specific participant registration with a limit of 1–6 members.
 - Add and remove participant names, with duplicate-name prevention.
 - Three playing formats: full-match rotation, shared 10-over batting/bowling, and separate batting/bowling.
-- Match-number-based assignment preview and participant rotation.
-- Owner-PIN-gated manual player assignment for Option 2 (overs 1–10 / 11–20) and Option 3 (full batting / full bowling).
-- Automated checks added for six-member registration, maximum-member enforcement, and local owner-PIN assignment controls.
+- Match-number-based rotation for Option 1, Option 2 (both shared-over roles), and Option 3 (batting and bowling roles).
+- Owner-PIN-gated editing for participant add/remove, playing format, match number, manual assignments, and saving changes.
+- Automated regression checks for wrong/correct PIN, six-member registration, all three rotation formats, lock enforcement, save/reload, and franchise data separation.
 - Save and reload team participation setup in the local `user://team_participation.json` file.
 - Automated logic test and scene smoke test in GitHub Actions.
-- Previous manual Godot 4.8 checks covered all three formats, rotation, the earlier five-member limit, save, and reload; the six-member / editable-assignment update still needs a new manual pass.
+- The latest owner-only and rotation changes require a fresh manual Godot 4.8 pass after the automated workflow completes.
 
 Notes:
-- On first use, create the owner PIN in the game; only its salted hash is stored in the local user data folder. This is a convenience lock, not secure authentication against someone with access to the device or game files.
+- On first use, the first person to create the owner PIN becomes the local owner; only a salted hash is stored in the local user data folder. Protect first-time setup and the device: this is a local convenience lock, not secure authentication against someone with access to game files.
 - Each franchise is configured separately by selecting that team in the existing team-selection flow.
 - Options 2 and 3 require at least two registered participants.
 - This is local-device setup only. Online accounts, invitations, and cross-device synchronization belong to the online multiplayer phase.
@@ -56,7 +56,7 @@ Open the repository root folder in Godot 4.8. The project file is `project.godot
 
 ## Current scope
 
-Phase 1 is complete. Phase 2's six-member and owner-assignment update is awaiting automated and manual validation. Full match gameplay, fixtures, tournament administration, online multiplayer, commentary, and release builds are not implemented yet.
+Phase 1 is complete. Phase 2's latest owner-only editing and three-format rotation update is awaiting fresh automated and manual validation. Full match gameplay, fixtures, tournament administration, online multiplayer, commentary, and release builds are not implemented yet.
 
 ## Disclaimer
 
