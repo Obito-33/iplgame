@@ -349,6 +349,7 @@ func _refresh_ui() -> void:
 	if is_instance_valid(match_spin):
 		match_spin.value = match_number
 	_refresh_assignment()
+	_refresh_owner_controls()
 
 func _refresh_assignment() -> void:
 	if not is_instance_valid(assignment_label):
