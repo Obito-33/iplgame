@@ -151,9 +151,17 @@ func _build_ui() -> void:
 	right.add_theme_stylebox_override("panel", right_style)
 	body.add_child(right)
 
+	var right_scroll := ScrollContainer.new()
+	right_scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	right_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	right_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	right_scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_AUTO
+	right.add_child(right_scroll)
+
 	var right_box := VBoxContainer.new()
+	right_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	right_box.add_theme_constant_override("separation", 12)
-	right.add_child(right_box)
+	right_scroll.add_child(right_box)
 
 	var options_heading := Label.new()
 	options_heading.text = "PLAYING FORMAT"
@@ -521,9 +529,12 @@ func _refresh_assignment_controls() -> void:
 			control.add_item(member_name)
 		if participants.size() > 0:
 			var chosen := str(saved_names[control_index])
-			var selected_index := participants.find(chosen)
-			if selected_index < 0:
-				selected_index = mini(control_index % participants.size(), participants.size() - 1)
+			var base_index := participants.find(chosen)
+			if base_index < 0:
+				base_index = mini(control_index % participants.size(), participants.size() - 1)
+			# Dropdown shows the automatically rotated member for the selected match.
+			# The owner can override that match; the saved base is adjusted so later matches keep rotating.
+			var selected_index := (base_index + maxi(0, match_number - 1)) % participants.size()
 			control.select(selected_index)
 			match control_index:
 				0: full_match_player = participants[selected_index]
@@ -546,13 +557,14 @@ func _selected_assignment_name(control: OptionButton, saved_name: String, fallba
 func _on_assignment_changed(kind: String, index: int) -> void:
 	if not assignments_unlocked or index < 0 or index >= participants.size():
 		return
-	var chosen := participants[index]
+	var chosen_index := posmod(index - maxi(0, match_number - 1), participants.size())
+	var chosen_base := participants[chosen_index]
 	match kind:
-		"full_match": full_match_player = chosen
-		"shared_first": shared_first_player = chosen
-		"shared_second": shared_second_player = chosen
-		"batting": batting_player = chosen
-		"bowling": bowling_player = chosen
+		"full_match": full_match_player = chosen_base
+		"shared_first": shared_first_player = chosen_base
+		"shared_second": shared_second_player = chosen_base
+		"batting": batting_player = chosen_base
+		"bowling": bowling_player = chosen_base
 	_refresh_assignment()
 	status_label.text = "Assignment updated. Press SAVE to keep it."
 
