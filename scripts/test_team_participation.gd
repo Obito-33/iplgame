@@ -44,6 +44,18 @@ func _run_test() -> void:
 		push_error("Full match rotation preview is missing.")
 		quit(1)
 		return
+	screen.call("_save_team_setup")
+	if not FileAccess.file_exists("user://team_participation.json"):
+		push_error("Team participation setup was not saved locally.")
+		quit(1)
+		return
+	var saved_file := FileAccess.open("user://team_participation.json", FileAccess.READ)
+	var saved_data = JSON.parse_string(saved_file.get_as_text()) if saved_file != null else null
+	if typeof(saved_data) != TYPE_DICTIONARY or not saved_data.get("teams", {}).has("MI"):
+		push_error("Saved team participation data could not be reloaded.")
+		quit(1)
+		return
+
 	print("TEAM PARTICIPATION LOGIC CHECK PASSED")
 	screen.queue_free()
 	quit(0)
