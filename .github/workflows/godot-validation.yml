@@ -53,3 +53,9 @@ jobs:
 
       - name: Test team selection persistence and jersey preview
         run: "$GODOT_BIN --headless --path . --script res://scripts/test_team_selection.gd"
+
+      - name: Smoke-test team participation screen
+        run: "$GODOT_BIN --headless --path . res://scenes/team_participation.tscn --quit-after 5"
+
+      - name: Test team participation registration and rotation
+        run: "$GODOT_BIN --headless --path . --script res://scripts/test_team_participation.gd"
