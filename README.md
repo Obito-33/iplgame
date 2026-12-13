@@ -2,7 +2,7 @@
 
 An original, unofficial cricket game project built with Godot 4.8 and GDScript.
 
-## Phase 2 — Multiplayer Participation (implementation updated; validation pending)
+## Phase 2 — Participation & Match Presentation (preview implementation; gameplay integration pending)
 
 Implemented; the latest owner-only editing and automatic rotation changes are awaiting fresh CI and manual validation:
 - Team-specific participant registration with a limit of 1–6 members.
@@ -14,6 +14,10 @@ Implemented; the latest owner-only editing and automatic rotation changes are aw
 - Save and reload team participation setup in the local `user://team_participation.json` file.
 - Automated logic test and scene smoke test in GitHub Actions.
 - The latest owner-only and rotation changes require a fresh manual Godot 4.8 pass after the automated workflow completes.
+- Match Experience preview scene with English and Tamil on-screen commentary captions.
+- Original procedural DJ loop and crowd-cheer sound effects, with an in-game music toggle.
+- Separate four-run and six-run boundary events, animated cheer-squad graphic, and victory fireworks presentation.
+- Match-event preview controls for single, four, six, wicket, and win events; regression tests cover scoring, language captions, and victory lockout.
 
 Notes:
 - On first use, the first person to create the owner PIN becomes the local owner; only a salted hash is stored in the local user data folder. Protect first-time setup and the device: this is a local convenience lock, not secure authentication against someone with access to game files.
@@ -56,7 +60,7 @@ Open the repository root folder in Godot 4.8. The project file is `project.godot
 
 ## Current scope
 
-Phase 1 is complete. Phase 2's latest owner-only editing and three-format rotation update is awaiting fresh automated and manual validation. Full match gameplay, fixtures, tournament administration, online multiplayer, commentary, and release builds are not implemented yet.
+Phase 1 is complete. Phase 2's latest owner-only editing and three-format rotation update is awaiting fresh automated and manual validation. The Match Experience screen is currently a presentation/test preview: it demonstrates event presentation, generated instrumental audio, crowd effects, and Tamil/English text commentary captions. It is not yet connected to live batting/bowling gameplay and does not generate spoken Tamil/English commentary. Full batting, bowling, fielding, live score events, real cheerleader character animation, fixtures, tournament administration, online multiplayer, and release builds remain pending.
 
 ## Disclaimer
 
