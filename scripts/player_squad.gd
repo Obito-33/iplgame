@@ -221,6 +221,12 @@ func _build_screen() -> void:
 	confirm_button.pressed.connect(_confirm_player)
 	right.add_child(confirm_button)
 
+	var participation_button := Button.new()
+	participation_button.text = "TEAM PARTICIPATION SETUP  →"
+	participation_button.custom_minimum_size = Vector2(0, 46)
+	participation_button.pressed.connect(func(): get_tree().change_scene_to_file("res://scenes/team_participation.tscn"))
+	right.add_child(participation_button)
+
 func _set_filter(value: String) -> void:
 	filter_status = value
 	_refresh_players()
