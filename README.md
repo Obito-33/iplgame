@@ -2,7 +2,7 @@
 
 An original, unofficial cricket game project built with Godot 4.8 and GDScript.
 
-## Phase 2 — Multiplayer Participation (complete)
+## Phase 2 — Multiplayer Participation (updated; validation pending)
 
 Implemented and verified on the local game client:
 - Team-specific participant registration with a limit of 1–6 members.
@@ -56,7 +56,7 @@ Open the repository root folder in Godot 4.8. The project file is `project.godot
 
 ## Current scope
 
-Phases 1 and 2 are complete. Full match gameplay, fixtures, tournament administration, online multiplayer, commentary, and release builds are not implemented yet.
+Phase 1 is complete. Phase 2's six-member and owner-assignment update is awaiting automated and manual validation. Full match gameplay, fixtures, tournament administration, online multiplayer, commentary, and release builds are not implemented yet.
 
 ## Disclaimer
 
