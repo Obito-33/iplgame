@@ -42,6 +42,7 @@ func _run_test() -> void:
 		return
 	screen.call("_on_option_selected", 1)
 	screen.call("_on_match_changed", 2.0)
+	screen.shared_first_select.select(5)
 	screen.call("_on_assignment_changed", "shared_first", 5)
 	screen.call("_refresh_assignment")
 	if not screen.assignment_label.text.contains("Overs 1–10") or not screen.assignment_label.text.contains("Overs 11–20") or not screen.assignment_label.text.contains("Member Six"):
@@ -49,7 +50,9 @@ func _run_test() -> void:
 		quit(1)
 		return
 	screen.call("_on_option_selected", 2)
+	screen.batting_select.select(4)
 	screen.call("_on_assignment_changed", "batting", 4)
+	screen.bowling_select.select(5)
 	screen.call("_on_assignment_changed", "bowling", 5)
 	screen.call("_refresh_assignment")
 	if not screen.assignment_label.text.contains("Full batting: Member Five") or not screen.assignment_label.text.contains("Full bowling: Member Six"):
