@@ -65,7 +65,8 @@ func _run_test() -> void:
 		quit(1)
 		return
 
-	# Option 3: batting and bowling roles rotate independently from their selected bases.
+	# Option 3: set Match 1, choose the initial role players, then verify automatic rotation.
+	screen.call("_on_match_changed", 1.0)
 	screen.call("_on_option_selected", 2)
 	screen.batting_select.select(4)
 	screen.call("_on_assignment_changed", "batting", 4)
@@ -85,6 +86,7 @@ func _run_test() -> void:
 		return
 
 	# Option 1 exposes a dedicated player selector and rotates from that chosen base.
+	screen.call("_on_match_changed", 1.0)
 	screen.call("_on_option_selected", 0)
 	if screen.full_match_select.item_count != 6 or screen.full_match_select.disabled:
 		push_error("Option 1 full-match player selector is missing or disabled after owner unlock.")
