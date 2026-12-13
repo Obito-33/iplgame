@@ -32,8 +32,8 @@ func _run_test() -> void:
 		push_error("Assignment controls should be locked before owner PIN entry.")
 		quit(1)
 		return
-	screen.owner_pin_hash = ""
-	screen.owner_pin_salt = ""
+	screen.owner_pin_salt = "test-salt"
+	screen.owner_pin_hash = screen.call("_hash_owner_pin", "1234")
 	screen.pin_input.text = "1234"
 	screen.call("_handle_owner_access")
 	if screen.shared_first_select.disabled:
