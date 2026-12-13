@@ -52,6 +52,7 @@ func _ready() -> void:
 func _build_ui() -> void:
 	var background := ColorRect.new()
 	background.color = NAVY
+	background.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	background.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	add_child(background)
 
@@ -130,6 +131,7 @@ func _build_ui() -> void:
 	var stage := PanelContainer.new()
 	stage.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	stage.custom_minimum_size = Vector2(0, 230)
+	stage.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	var stage_style := StyleBoxFlat.new()
 	stage_style.bg_color = Color("#0B3151")
 	stage_style.set_corner_radius_all(18)
@@ -192,6 +194,8 @@ func _add_event_button(parent: HBoxContainer, text_value: String, callback: Call
 	var button := Button.new()
 	button.text = text_value
 	button.custom_minimum_size = Vector2(132, 48)
+	button.mouse_filter = Control.MOUSE_FILTER_STOP
+	button.focus_mode = Control.FOCUS_ALL
 	button.pressed.connect(callback)
 	parent.add_child(button)
 
@@ -226,8 +230,9 @@ func _on_single_run() -> void:
 	runs += 1
 	balls += 1
 	_refresh_score()
-	event_label.text = "SINGLE RUN"
+	event_label.text = "SINGLE!  •  +1 RUN"
 	_show_commentary("start")
+	status_label.text = "Single added. Score updated."
 
 func _on_four() -> void:
 	_apply_boundary(4)
@@ -244,9 +249,11 @@ func _apply_boundary(value: int) -> void:
 	if value == 4:
 		event_label.text = "FOUR!  •  BOUNDARY CELEBRATION"
 		_show_commentary("four")
+		status_label.text = "FOUR! 4 runs added."
 	else:
 		event_label.text = "SIX!  •  SKY-HIGH CELEBRATION"
 		_show_commentary("six")
+		status_label.text = "SIX! 6 runs added."
 	_play_crowd()
 	_animate_cheer_squad(value)
 
@@ -256,9 +263,10 @@ func _on_wicket() -> void:
 	wickets += 1
 	balls += 1
 	_refresh_score()
-	event_label.text = "WICKET!"
+	event_label.text = "WICKET!  •  BATTER OUT"
 	_show_commentary("wicket")
 	_play_crowd()
+	status_label.text = "Wicket added. Score updated."
 
 func _on_win() -> void:
 	if match_won:
