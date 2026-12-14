@@ -52,7 +52,8 @@ Asset tools:
 - The installer validates the GLB 2.0 file signature before keeping a download.
 
 Current limitations:
-- The downloaded character models have not yet been confirmed to contain usable rigs and animation clips. Use the inspection script before treating them as production-ready characters.
+- The downloaded character models were inspected and rejected: the reported rig/animation data is insufficient. A reusable runtime wrapper now validates imported humanoid scenes, but no realistic player model is integrated yet.
+- Follow [docs/CHARACTER_ASSET_PIPELINE.md](docs/CHARACTER_ASSET_PIPELINE.md) to obtain, inspect, retarget, and preview a valid humanoid character.
 - Real batting/bowling/run/fielding animation state machines, fielding AI, realistic ball physics, running between wickets, full innings/chase rules, broadcast camera cuts, crowd rendering, and mobile touch-specific controls remain to be built.
 - The project currently uses Godot's Compatibility renderer, which is a conservative cross-platform starting point for Windows and Android. High-quality visual settings and performance profiles still need device testing.
 
