@@ -55,9 +55,9 @@ func _build_stadium() -> void:
 			var stadium_model := stadium_scene.instantiate() as Node3D
 			if stadium_model != null:
 				stadium_model.name = "Imported CC0 Cricket Stadium"
-				stadium_model.scale = Vector3.ONE * 40.0
-				stadium_model.position = Vector3(0, -0.35, 0)
+				stadium_model.scale = Vector3.ONE
 				add_child(stadium_model)
+				_fit_stadium_model(stadium_model, 76.0)
 				has_stadium_asset = true
 	if not has_stadium_asset:
 		_add_box("Outfield", Vector3(0, -0.45, 0), Vector3(82, 0.8, 82), Color("#187A43"))
@@ -126,6 +126,45 @@ func _build_stadium() -> void:
 	add_child(camera)
 	camera.look_at(Vector3(0, 1.8, 2.0), Vector3.UP)
 	camera.current = true
+
+func _fit_stadium_model(root: Node3D, target_field_width: float) -> void:
+	# Normalize unknown-source GLB dimensions instead of applying a guessed scale.
+	var bounds := _collect_model_bounds(root, root)
+	if bounds.size.x <= 0.001 or bounds.size.z <= 0.001:
+		push_warning("Imported stadium has no measurable 3D mesh bounds; using default scale.")
+		root.scale = Vector3.ONE * 10.0
+		return
+	var horizontal_size := maxf(bounds.size.x, bounds.size.z)
+	var factor := target_field_width / horizontal_size
+	root.scale = Vector3.ONE * factor
+	root.position = Vector3(
+		-bounds.get_center().x * factor,
+		-bounds.position.y * factor - 0.08,
+		-bounds.get_center().z * factor
+	)
+
+func _collect_model_bounds(root: Node3D, current: Node) -> AABB:
+	var combined := AABB()
+	var has_bounds := false
+	for child in current.get_children():
+		if child is MeshInstance3D and child.mesh != null:
+			var mesh_bounds: AABB = child.mesh.get_aabb()
+			var relative_transform: Transform3D = root.global_transform.affine_inverse() * child.global_transform
+			mesh_bounds = relative_transform * mesh_bounds
+			if not has_bounds:
+				combined = mesh_bounds
+				has_bounds = true
+			else:
+				combined = combined.merge(mesh_bounds)
+		elif child is Node3D:
+			var child_bounds := _collect_model_bounds(root, child)
+			if child_bounds.size.length() > 0.001:
+				if not has_bounds:
+					combined = child_bounds
+					has_bounds = true
+				else:
+					combined = combined.merge(child_bounds)
+	return combined
 
 func _build_hud() -> void:
 	var layer := CanvasLayer.new()
