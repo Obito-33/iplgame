@@ -183,11 +183,15 @@ func _build_ui() -> void:
 
 	dj_player = AudioStreamPlayer.new()
 	dj_player.stream = _make_dj_stream()
-	dj_player.volume_db = -17.0
+	dj_player.volume_db = -6.0
+	dj_player.bus = "Master"
+	dj_player.process_mode = Node.PROCESS_MODE_ALWAYS
 	add_child(dj_player)
 	crowd_player = AudioStreamPlayer.new()
 	crowd_player.stream = _make_crowd_stream()
-	crowd_player.volume_db = -7.0
+	crowd_player.volume_db = -5.0
+	crowd_player.bus = "Master"
+	crowd_player.process_mode = Node.PROCESS_MODE_ALWAYS
 	add_child(crowd_player)
 
 func _add_event_button(parent: HBoxContainer, text_value: String, callback: Callable) -> void:
@@ -210,9 +214,14 @@ func _on_language_changed(index: int) -> void:
 func _on_music_toggled(enabled: bool) -> void:
 	music_enabled = enabled
 	if enabled:
+		if dj_player.stream == null or (dj_player.stream is AudioStreamWAV and dj_player.stream.data.is_empty()):
+			status_label.text = "DJ music unavailable: audio stream could not be created."
+			music_toggle.button_pressed = false
+			music_enabled = false
+			return
 		if not dj_player.playing:
-			dj_player.play()
-		status_label.text = "Original procedural DJ loop playing. Use the toggle to stop."
+			dj_player.play(0.0)
+		status_label.text = "DJ music ON • Master output • volume -6 dB"
 	else:
 		dj_player.stop()
 		status_label.text = "DJ music muted."
@@ -307,19 +316,27 @@ func _launch_fireworks() -> void:
 		tween.tween_callback(spark.queue_free)
 
 func _make_dj_stream() -> AudioStreamWAV:
+	# Original stadium-style rhythm loop: eight beats at 120 BPM.
 	var sample_rate := 22050
 	var seconds := 4
 	var frames := sample_rate * seconds
 	var bytes := PackedByteArray()
 	bytes.resize(frames * 2)
+	var lead_notes := [220.0, 277.18, 329.63, 440.0, 329.63, 277.18, 246.94, 329.63]
 	for i in range(frames):
-		var t := float(i) / sample_rate
+		var t := float(i) / float(sample_rate)
 		var beat_phase := fposmod(t, 0.5)
-		var kick := sin(TAU * 55.0 * t) * exp(-beat_phase * 18.0) * 0.50
-		var bass := sin(TAU * (82.0 + 8.0 * sin(TAU * 0.25 * t)) * t) * 0.12
-		var clap_phase := fposmod(t, 1.0)
-		var clap := (randf() * 2.0 - 1.0) * exp(-absf(clap_phase - 0.25) * 65.0) * 0.10
-		var sample := clampf(kick + bass + clap, -0.85, 0.85)
+		var beat_index := int(floor(t / 0.5))
+		var kick := sin(TAU * 58.0 * t) * exp(-beat_phase * 16.0) * 0.62
+		var bass := sin(TAU * 55.0 * t) * 0.18
+		var snare_phase := fposmod(t, 1.0)
+		var snare_envelope := exp(-absf(snare_phase - 0.5) * 42.0)
+		var snare := (randf_range(-1.0, 1.0) * 0.22 + sin(TAU * 190.0 * t) * 0.12) * snare_envelope
+		var hat_phase := fposmod(t, 0.25)
+		var hi_hat := randf_range(-1.0, 1.0) * exp(-hat_phase * 48.0) * 0.10
+		var note_frequency: float = lead_notes[beat_index % lead_notes.size()]
+		var lead := (sin(TAU * note_frequency * t) + 0.35 * sin(TAU * note_frequency * 2.0 * t)) * 0.10
+		var sample := clampf(kick + bass + snare + hi_hat + lead, -0.92, 0.92)
 		bytes.encode_s16(i * 2, int(sample * 32767.0))
 	var stream := AudioStreamWAV.new()
 	stream.format = AudioStreamWAV.FORMAT_16_BITS
