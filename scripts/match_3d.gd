@@ -49,7 +49,8 @@ func _build_stadium() -> void:
 	add_child(sunlight)
 
 	var has_stadium_asset := false
-	if ResourceLoader.exists("res://assets/3d/cricket-stadium.glb"):
+	# The currently downloaded stadium GLB failed structural review; keep the procedural stadium until a verified replacement is installed.
+	if false and ResourceLoader.exists("res://assets/3d/cricket-stadium.glb"):
 		var stadium_scene := load("res://assets/3d/cricket-stadium.glb") as PackedScene
 		if stadium_scene != null:
 			var stadium_model := stadium_scene.instantiate() as Node3D
@@ -365,7 +366,8 @@ func _add_stumps(position_value: Vector3) -> void:
 func _add_player(position_value: Vector3, shirt_color: Color, is_batter: bool) -> void:
 	# Prefer downloaded CC0 cricket models. Keep a fallback so the project opens before assets are installed.
 	var asset_path := "res://assets/3d/cricket-batsman.glb" if is_batter else "res://assets/3d/cricket-bowler.glb"
-	var should_use_imported := is_batter or (is_equal_approx(position_value.z, 12.0) and is_zero_approx(position_value.x))
+	# Current downloaded character GLBs have only one joint/channel and unknown animation targets; do not display them as finished players.
+	var should_use_imported := false
 	if should_use_imported and ResourceLoader.exists(asset_path):
 		var packed := load(asset_path) as PackedScene
 		if packed != null:
