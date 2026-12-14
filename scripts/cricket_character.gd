@@ -59,8 +59,11 @@ func load_character(scene: PackedScene) -> bool:
 		var match_name := _find_clip(clip_names, ACTION_ALIASES[action])
 		if not match_name.is_empty():
 			available_actions[action] = match_name
+	var action_names := PackedStringArray()
+	for action in available_actions.keys():
+		action_names.append(str(action))
 	validation_message = "Rig accepted: %d bones, %d clips, actions: %s" % [
-		skeleton.get_bone_count(), clip_names.size(), ", ".join(available_actions.keys())
+		skeleton.get_bone_count(), clip_names.size(), ", ".join(action_names)
 	]
 	return true
 
