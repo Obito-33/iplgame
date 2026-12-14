@@ -25,10 +25,17 @@ foreach ($asset in $assets) {
     $destination = Join-Path $assetDir $asset.Name
     Write-Host "Downloading $($asset.Name)..." -ForegroundColor Cyan
     Invoke-WebRequest -Uri $asset.Url -OutFile $destination
-    if ((Get-Item $destination).Length -lt 10000) {
+    $download = [System.IO.File]::ReadAllBytes($destination)
+    if ($download.Length -lt 10000) {
         throw "Download appears incomplete: $($asset.Name)"
     }
-    Write-Host "Saved $destination" -ForegroundColor Green
+    $magic = [System.Text.Encoding]::ASCII.GetString($download, 0, 4)
+    $version = [BitConverter]::ToUInt32($download, 4)
+    if ($magic -ne "glTF" -or $version -ne 2) {
+        Remove-Item -Force $destination
+        throw "Downloaded file is not a valid glTF 2.0 binary: $($asset.Name)"
+    }
+    Write-Host "Verified GLB v$version ($([Math]::Round($download.Length / 1MB, 2)) MB): $destination" -ForegroundColor Green
 }
 
 Write-Host "All 3D assets downloaded. Reopen Godot and wait for GLB import to finish." -ForegroundColor Green
