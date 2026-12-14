@@ -65,3 +65,9 @@ jobs:
 
       - name: Test match events, bilingual commentary and victory presentation
         run: "$GODOT_BIN --headless --path . --script res://scripts/test_match_experience.gd"
+
+      - name: Smoke-test 3D cricket match scene
+        run: "$GODOT_BIN --headless --path . res://scenes/match_3d.tscn --quit-after 5"
+
+      - name: Test 3D batting delivery, scoring and innings reset
+        run: "$GODOT_BIN --headless --path . --script res://scripts/test_match_3d.gd"
