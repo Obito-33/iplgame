@@ -48,26 +48,39 @@ func _build_stadium() -> void:
 	sunlight.light_energy = 1.25
 	add_child(sunlight)
 
-	_add_box("Outfield", Vector3(0, -0.45, 0), Vector3(82, 0.8, 82), Color("#187A43"))
-	_add_box("Pitch", Vector3(0, 0.025, 0), Vector3(5.2, 0.08, 26), Color("#BDA477"))
-	_add_box("Pitch strip", Vector3(0, 0.07, 0), Vector3(2.2, 0.035, 25.5), Color("#CDB88F"))
-
-	for z in [-7.5, 7.5]:
-		_add_box("Crease", Vector3(0, 0.13, z), Vector3(6.2, 0.035, 0.12), Color.WHITE)
-	for x in [-2.8, 2.8]:
-		_add_box("Return crease", Vector3(x, 0.13, -7.5), Vector3(0.1, 0.035, 2.0), Color.WHITE)
-		_add_box("Return crease", Vector3(x, 0.13, 7.5), Vector3(0.1, 0.035, 2.0), Color.WHITE)
-
-	_add_box("North grandstand", Vector3(0, 5.0, 39), Vector3(78, 10, 7), Color("#193A69"))
-	_add_box("South grandstand", Vector3(0, 5.0, -39), Vector3(78, 10, 7), Color("#193A69"))
-	_add_box("East grandstand", Vector3(39, 5.0, 0), Vector3(7, 10, 78), Color("#214978"))
-	_add_box("West grandstand", Vector3(-39, 5.0, 0), Vector3(7, 10, 78), Color("#214978"))
-	for row in range(3):
-		var y := 2.0 + row * 2.2
-		_add_box("North seating row", Vector3(0, y, 34.8), Vector3(72, 0.32, 0.45), Color("#D14C48") if row % 2 == 0 else Color("#E3B94D"))
-		_add_box("South seating row", Vector3(0, y, -34.8), Vector3(72, 0.32, 0.45), Color("#D14C48") if row % 2 == 0 else Color("#E3B94D"))
-		_add_box("East seating row", Vector3(34.8, y, 0), Vector3(0.45, 72, 0.32), Color("#D14C48") if row % 2 == 0 else Color("#E3B94D"))
-		_add_box("West seating row", Vector3(-34.8, y, 0), Vector3(0.45, 72, 0.32), Color("#D14C48") if row % 2 == 0 else Color("#E3B94D"))
+	var has_stadium_asset := false
+	if ResourceLoader.exists("res://assets/3d/cricket-stadium.glb"):
+		var stadium_scene := load("res://assets/3d/cricket-stadium.glb") as PackedScene
+		if stadium_scene != null:
+			var stadium_model := stadium_scene.instantiate() as Node3D
+			if stadium_model != null:
+				stadium_model.name = "Imported CC0 Cricket Stadium"
+				stadium_model.scale = Vector3.ONE * 40.0
+				stadium_model.position = Vector3(0, -0.35, 0)
+				add_child(stadium_model)
+				has_stadium_asset = true
+	if not has_stadium_asset:
+		_add_box("Outfield", Vector3(0, -0.45, 0), Vector3(82, 0.8, 82), Color("#187A43"))
+		_add_box("Pitch", Vector3(0, 0.025, 0), Vector3(5.2, 0.08, 26), Color("#BDA477"))
+		_add_box("Pitch strip", Vector3(0, 0.07, 0), Vector3(2.2, 0.035, 25.5), Color("#CDB88F"))
+	
+		for z in [-7.5, 7.5]:
+			_add_box("Crease", Vector3(0, 0.13, z), Vector3(6.2, 0.035, 0.12), Color.WHITE)
+		for x in [-2.8, 2.8]:
+			_add_box("Return crease", Vector3(x, 0.13, -7.5), Vector3(0.1, 0.035, 2.0), Color.WHITE)
+			_add_box("Return crease", Vector3(x, 0.13, 7.5), Vector3(0.1, 0.035, 2.0), Color.WHITE)
+	
+		_add_box("North grandstand", Vector3(0, 5.0, 39), Vector3(78, 10, 7), Color("#193A69"))
+		_add_box("South grandstand", Vector3(0, 5.0, -39), Vector3(78, 10, 7), Color("#193A69"))
+		_add_box("East grandstand", Vector3(39, 5.0, 0), Vector3(7, 10, 78), Color("#214978"))
+		_add_box("West grandstand", Vector3(-39, 5.0, 0), Vector3(7, 10, 78), Color("#214978"))
+		for row in range(3):
+			var y := 2.0 + row * 2.2
+			_add_box("North seating row", Vector3(0, y, 34.8), Vector3(72, 0.32, 0.45), Color("#D14C48") if row % 2 == 0 else Color("#E3B94D"))
+			_add_box("South seating row", Vector3(0, y, -34.8), Vector3(72, 0.32, 0.45), Color("#D14C48") if row % 2 == 0 else Color("#E3B94D"))
+			_add_box("East seating row", Vector3(34.8, y, 0), Vector3(0.45, 72, 0.32), Color("#D14C48") if row % 2 == 0 else Color("#E3B94D"))
+			_add_box("West seating row", Vector3(-34.8, y, 0), Vector3(0.45, 72, 0.32), Color("#D14C48") if row % 2 == 0 else Color("#E3B94D"))
+	
 
 	_add_stumps(Vector3(0, 0.12, -7.5))
 	_add_stumps(Vector3(0, 0.12, 7.5))
