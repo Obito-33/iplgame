@@ -166,6 +166,21 @@ func _collect_model_bounds(root: Node3D, current: Node) -> AABB:
 					combined = combined.merge(child_bounds)
 	return combined
 
+func _fit_character_model(root: Node3D, target_height: float) -> void:
+	# GLB sources use different authoring units and pivots. Normalize to a 2.15m player.
+	var bounds := _collect_model_bounds(root, root)
+	if bounds.size.y <= 0.001:
+		push_warning("Imported cricket character has no measurable mesh bounds: " + root.name)
+		return
+	var factor := target_height / bounds.size.y
+	var original_position := root.position
+	root.scale = Vector3.ONE * factor
+	root.position = Vector3(
+		original_position.x - bounds.get_center().x * factor,
+		original_position.y - bounds.position.y * factor,
+		original_position.z - bounds.get_center().z * factor
+	)
+
 func _build_hud() -> void:
 	var layer := CanvasLayer.new()
 	add_child(layer)
@@ -361,6 +376,7 @@ func _add_player(position_value: Vector3, shirt_color: Color, is_batter: bool) -
 				if not is_batter:
 					imported_player.rotation.y = PI
 				add_child(imported_player)
+				_fit_character_model(imported_player, 2.15)
 				if is_batter:
 					imported_batter_loaded = true
 				else:
