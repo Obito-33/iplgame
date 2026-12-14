@@ -20,6 +20,8 @@ var bowl_button: Button
 var swing_button: Button
 var ball: MeshInstance3D
 var bat_pivot: Node3D
+var imported_batter_loaded := false
+var imported_bowler_loaded := false
 
 func _ready() -> void:
 	team_name = str(get_tree().root.get_meta("selected_team_name", "JESUS TYSON XI"))
@@ -77,13 +79,14 @@ func _build_stadium() -> void:
 	bat_pivot = Node3D.new()
 	bat_pivot.position = Vector3(0.65, 1.25, -9.65)
 	add_child(bat_pivot)
-	var bat_mesh := MeshInstance3D.new()
-	var bat_shape := BoxMesh.new()
-	bat_shape.size = Vector3(0.24, 1.7, 0.12)
-	bat_mesh.mesh = bat_shape
-	bat_mesh.position = Vector3(0, 0.65, -0.25)
-	bat_mesh.material_override = _material(Color("#D9B36C"))
-	bat_pivot.add_child(bat_mesh)
+	if not imported_batter_loaded:
+		var bat_mesh := MeshInstance3D.new()
+		var bat_shape := BoxMesh.new()
+		bat_shape.size = Vector3(0.24, 1.7, 0.12)
+		bat_mesh.mesh = bat_shape
+		bat_mesh.position = Vector3(0, 0.65, -0.25)
+		bat_mesh.material_override = _material(Color("#D9B36C"))
+		bat_pivot.add_child(bat_mesh)
 
 	ball = MeshInstance3D.new()
 	var ball_shape := SphereMesh.new()
@@ -293,7 +296,25 @@ func _add_stumps(position_value: Vector3) -> void:
 		_add_box("Bail", position_value + Vector3(offset, 0.98, 0), Vector3(0.2, 0.055, 0.09), Color("#F7EED5"))
 
 func _add_player(position_value: Vector3, shirt_color: Color, is_batter: bool) -> void:
-	# Stylised articulated cricket-player silhouette; replaceable with licensed character rigs later.
+	# Prefer downloaded CC0 cricket models. Keep a fallback so the project opens before assets are installed.
+	var asset_path := "res://assets/3d/cricket-batsman.glb" if is_batter else "res://assets/3d/cricket-bowler.glb"
+	var should_use_imported := is_batter or (is_equal_approx(position_value.z, 12.0) and is_zero_approx(position_value.x))
+	if should_use_imported and ResourceLoader.exists(asset_path):
+		var packed := load(asset_path) as PackedScene
+		if packed != null:
+			var imported_player := packed.instantiate() as Node3D
+			if imported_player != null:
+				imported_player.position = position_value
+				imported_player.scale = Vector3.ONE
+				if not is_batter:
+					imported_player.rotation.y = PI
+				add_child(imported_player)
+				if is_batter:
+					imported_batter_loaded = true
+				else:
+					imported_bowler_loaded = true
+				return
+	# Fallback blockout characters for missing assets and fielders.
 	var player := Node3D.new()
 	player.position = position_value
 	add_child(player)
