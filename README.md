@@ -25,6 +25,18 @@ Notes:
 - Options 2 and 3 require at least two registered participants.
 - This is local-device setup only. Online accounts, invitations, and cross-device synchronization belong to the online multiplayer phase.
 
+## Phase 3 — 3D Match Gameplay (prototype started)
+
+First playable 3D foundation added:
+- Procedurally generated 3D cricket ground, pitch, grandstands, crease markings, stumps, batter, bowler, fielders, ball and camera.
+- Delivery control with BOWL and SWING buttons, plus Enter / Space keyboard controls.
+- Timing-based batting prototype with 1, 2, 4 and 6 run outcomes.
+- Wicket handling, score/over display, two-over test innings, and innings reset.
+- Team participation screen now opens the 3D match and passes the selected team and participant setup.
+- Automated scene startup and gameplay regression test added to GitHub Actions.
+
+This is an early playable prototype using primitive 3D placeholder models. It is not yet a full cricket simulation: bowling variations, realistic player models/animations, fielding AI, running between wickets, match innings/chase rules, and complete match camera work remain to be built.
+
 ## Phase 1 — Foundation (complete)
 
 Implemented:
@@ -60,7 +72,7 @@ Open the repository root folder in Godot 4.8. The project file is `project.godot
 
 ## Current scope
 
-Phase 1 is complete. Phase 2's latest owner-only editing and three-format rotation update is awaiting fresh automated and manual validation. The Match Experience screen is currently a presentation/test preview: it demonstrates event presentation, generated instrumental audio, crowd effects, and Tamil/English text commentary captions. It is not yet connected to live batting/bowling gameplay and does not generate spoken Tamil/English commentary. Full batting, bowling, fielding, live score events, real cheerleader character animation, fixtures, tournament administration, online multiplayer, and release builds remain pending.
+Phase 1 is complete. Phase 2 participation logic and match-event preview have automated validation; local input/audio behavior still requires manual confirmation. Phase 3 has started with an early playable 3D batting-and-bowling delivery prototype. Full batting, bowling variations, fielding AI, polished player animations, complete match rules, fixtures, tournament administration, online multiplayer, and release builds remain pending.
 
 ## Disclaimer
 
