@@ -105,10 +105,10 @@ func _build_stadium() -> void:
 	add_child(boundary)
 
 	var camera := Camera3D.new()
-	camera.position = Vector3(0, 17, -27)
-	camera.fov = 54
+	camera.position = Vector3(0, 4.8, -19.5)
+	camera.fov = 68
 	add_child(camera)
-	camera.look_at(Vector3(0, 1.5, 1), Vector3.UP)
+	camera.look_at(Vector3(0, 1.8, 2.0), Vector3.UP)
 	camera.current = true
 
 func _build_hud() -> void:
@@ -293,34 +293,56 @@ func _add_stumps(position_value: Vector3) -> void:
 		_add_box("Bail", position_value + Vector3(offset, 0.98, 0), Vector3(0.2, 0.055, 0.09), Color("#F7EED5"))
 
 func _add_player(position_value: Vector3, shirt_color: Color, is_batter: bool) -> void:
+	# Stylised articulated cricket-player silhouette; replaceable with licensed character rigs later.
 	var player := Node3D.new()
 	player.position = position_value
 	add_child(player)
-	var body := MeshInstance3D.new()
-	var body_shape := CapsuleMesh.new()
-	body_shape.radius = 0.42
-	body_shape.height = 1.7
-	body.mesh = body_shape
-	body.position.y = 1.05
-	body.material_override = _material(shirt_color)
-	player.add_child(body)
+	var skin := _material(Color("#A96F4F"))
+	var kit := _material(shirt_color)
+	var dark_kit := _material(shirt_color.darkened(0.28))
+	var torso := MeshInstance3D.new()
+	var torso_shape := CapsuleMesh.new()
+	torso_shape.radius = 0.34
+	torso_shape.height = 1.12
+	torso.mesh = torso_shape
+	torso.position.y = 1.35
+	torso.material_override = kit
+	player.add_child(torso)
+	_add_player_limb(player, Vector3(-0.39, 1.35, 0), Vector3(-0.53, 0.72, -0.04), 0.13, skin if is_batter else kit)
+	_add_player_limb(player, Vector3(0.39, 1.35, 0), Vector3(0.53, 0.72, -0.04), 0.13, skin if is_batter else kit)
+	_add_player_limb(player, Vector3(-0.18, 0.78, 0), Vector3(-0.2, 0.12, 0), 0.17, dark_kit)
+	_add_player_limb(player, Vector3(0.18, 0.78, 0), Vector3(0.2, 0.12, 0), 0.17, dark_kit)
 	var head := MeshInstance3D.new()
 	var head_shape := SphereMesh.new()
-	head_shape.radius = 0.28
-	head_shape.height = 0.56
+	head_shape.radius = 0.235
+	head_shape.height = 0.47
 	head.mesh = head_shape
-	head.position.y = 2.08
-	head.material_override = _material(Color("#B9825B"))
+	head.position.y = 2.12
+	head.material_override = skin
 	player.add_child(head)
 	if is_batter:
 		var helmet := MeshInstance3D.new()
 		var helmet_shape := SphereMesh.new()
-		helmet_shape.radius = 0.34
-		helmet_shape.height = 0.3
+		helmet_shape.radius = 0.29
+		helmet_shape.height = 0.25
 		helmet.mesh = helmet_shape
-		helmet.position.y = 2.28
+		helmet.position.y = 2.31
 		helmet.material_override = _material(Color("#123D72"))
 		player.add_child(helmet)
+		_add_box("Batter pad", position_value + Vector3(-0.2, 0.62, -0.27), Vector3(0.2, 0.78, 0.18), Color("#F1F0E8"))
+		_add_box("Batter pad", position_value + Vector3(0.2, 0.62, -0.27), Vector3(0.2, 0.78, 0.18), Color("#F1F0E8"))
+
+func _add_player_limb(parent: Node3D, start: Vector3, finish: Vector3, radius: float, material: Material) -> void:
+	var limb := MeshInstance3D.new()
+	var shape := CylinderMesh.new()
+	shape.top_radius = radius * 0.78
+	shape.bottom_radius = radius
+	shape.height = start.distance_to(finish)
+	limb.mesh = shape
+	limb.position = (start + finish) * 0.5
+	limb.look_at(limb.position + (finish - start), Vector3.UP)
+	limb.material_override = material
+	parent.add_child(limb)
 
 func _material(color: Color) -> StandardMaterial3D:
 	var material := StandardMaterial3D.new()
