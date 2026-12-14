@@ -35,7 +35,17 @@ First playable 3D foundation added:
 - Team participation screen now opens the 3D match and passes the selected team and participant setup.
 - Automated scene startup and gameplay regression test added to GitHub Actions.
 
-This is an early playable prototype using primitive 3D placeholder models. It is not yet a full cricket simulation: bowling variations, realistic player models/animations, fielding AI, running between wickets, match innings/chase rules, and complete match camera work remain to be built.
+This is an early playable prototype, not yet a finished realistic cricket simulation. The optional downloaded GLB assets are currently used only for the batter and bowler; fielders still use placeholder geometry. Imported player models are normalized to a consistent approximate 2.15m height and grounded automatically.
+
+Asset tools:
+- Download the optional GLB files: `powershell -ExecutionPolicy Bypass -File .\\tools\\install_free_cricket_assets.ps1`
+- Inspect GLB mesh, material, skin/rig, and embedded animation counts: `powershell -ExecutionPolicy Bypass -File .\\tools\\inspect_cricket_assets.ps1`
+- The installer validates the GLB 2.0 file signature before keeping a download.
+
+Current limitations:
+- The downloaded character models have not yet been confirmed to contain usable rigs and animation clips. Use the inspection script before treating them as production-ready characters.
+- Real batting/bowling/run/fielding animation state machines, fielding AI, realistic ball physics, running between wickets, full innings/chase rules, broadcast camera cuts, crowd rendering, and mobile touch-specific controls remain to be built.
+- The project currently uses Godot's Compatibility renderer, which is a conservative cross-platform starting point for Windows and Android. High-quality visual settings and performance profiles still need device testing.
 
 ## Phase 1 — Foundation (complete)
 
