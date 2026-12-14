@@ -25,6 +25,15 @@ Notes:
 - Options 2 and 3 require at least two registered participants.
 - This is local-device setup only. Online accounts, invitations, and cross-device synchronization belong to the online multiplayer phase.
 
+## Realistic character pipeline — first implementation milestone
+
+- Added `scripts/cricket_character.gd`, a reusable character wrapper for imported humanoid scenes.
+- It rejects models without a Godot `Skeleton3D`, fewer than 15 bones, or an `AnimationPlayer`.
+- It detects available idle, walk, run, batting, bowling, celebration, and catching clips by clip-name aliases.
+- Runtime callers can use `play_action("bat")`, `play_action("bowl")`, etc. only when a matching clip exists.
+- The current downloaded GLBs are intentionally not used: inspection found one joint and one animation channel with unknown targets. They do not meet the controller's minimum rig requirements.
+- This is infrastructure only. A verified cricket-specific rig and suitable animation clips must be sourced and manually inspected before realistic character gameplay can be claimed.
+
 ## Phase 3 — 3D Match Gameplay (prototype started)
 
 First playable 3D foundation added:
