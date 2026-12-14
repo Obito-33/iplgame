@@ -106,9 +106,9 @@ func _build_stadium() -> void:
 
 	var camera := Camera3D.new()
 	camera.position = Vector3(0, 17, -27)
-	camera.look_at(Vector3(0, 1.5, 1), Vector3.UP)
 	camera.fov = 54
 	add_child(camera)
+	camera.look_at(Vector3(0, 1.5, 1), Vector3.UP)
 	camera.current = true
 
 func _build_hud() -> void:
