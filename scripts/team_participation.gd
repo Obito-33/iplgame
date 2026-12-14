@@ -285,6 +285,13 @@ func _build_ui() -> void:
 	experience_button.pressed.connect(func(): get_tree().change_scene_to_file("res://scenes/match_experience.tscn"))
 	root.add_child(experience_button)
 
+	var start_match_button := Button.new()
+	start_match_button.text = "START 3D CRICKET MATCH  🏏"
+	start_match_button.custom_minimum_size = Vector2(340, 54)
+	start_match_button.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	start_match_button.pressed.connect(_start_3d_match)
+	root.add_child(start_match_button)
+
 func _load_team_setup() -> void:
 	if not FileAccess.file_exists(SAVE_PATH):
 		return
@@ -608,3 +615,27 @@ func _save_team_setup() -> void:
 	get_tree().root.set_meta("team_participation_setup_" + team_short, teams[team_short])
 	status_label.text = "Saved! " + str(participants.size()) + " participant(s) registered for " + team_short + "."
 
+
+func _start_3d_match() -> void:
+	if participants.is_empty():
+		status_label.text = "Register at least one participant before starting a match."
+		return
+	if selected_option != 0 and participants.size() < 2:
+		status_label.text = "Selected playing option needs at least two participants."
+		return
+	var setup := {
+		"team_short": team_short,
+		"team_name": team_name,
+		"participants": participants.duplicate(),
+		"playing_option": selected_option,
+		"match_number": match_number,
+		"full_match_player": _selected_assignment_name(full_match_select, full_match_player, 0),
+		"shared_first_player": _selected_assignment_name(shared_first_select, shared_first_player, 0),
+		"shared_second_player": _selected_assignment_name(shared_second_select, shared_second_player, mini(1, participants.size() - 1)),
+		"batting_player": _selected_assignment_name(batting_select, batting_player, 0),
+		"bowling_player": _selected_assignment_name(bowling_select, bowling_player, mini(1, participants.size() - 1))
+	}
+	get_tree().root.set_meta("active_match_setup", setup)
+	get_tree().root.set_meta("selected_team_short", team_short)
+	get_tree().root.set_meta("selected_team_name", team_name)
+	get_tree().change_scene_to_file("res://scenes/match_3d.tscn")
