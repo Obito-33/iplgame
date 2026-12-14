@@ -21,6 +21,20 @@ func _run_test() -> void:
 		push_error("Tamil and English commentary choices are missing.")
 		quit(1)
 		return
+	if screen.dj_player.stream.data.size() < 10000 or screen.dj_player.volume_db < -10.0:
+		push_error("DJ stream is empty or configured too quietly.")
+		quit(1)
+		return
+	screen.call("_on_music_toggled", true)
+	if not screen.music_enabled or not screen.dj_player.playing:
+		push_error("DJ music toggle did not start the audio player.")
+		quit(1)
+		return
+	screen.call("_on_music_toggled", false)
+	if screen.music_enabled or screen.dj_player.playing:
+		push_error("DJ music toggle did not stop the audio player.")
+		quit(1)
+		return
 
 	screen.call("_on_single_run")
 	if screen.runs != 1 or screen.balls != 1:
