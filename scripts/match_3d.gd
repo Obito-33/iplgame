@@ -22,15 +22,46 @@ var ball: MeshInstance3D
 var bat_pivot: Node3D
 var imported_batter_loaded := false
 var imported_bowler_loaded := false
+var match_number := 1
+var playing_option := 0
+var match_participants: Array = []
+var match_full_player := ""
+var match_shared_first := ""
+var match_shared_second := ""
+var match_batter := ""
+var match_bowler := ""
 
 func _ready() -> void:
-	team_name = str(get_tree().root.get_meta("selected_team_name", "JESUS TYSON XI"))
+	var root := get_tree().root
+	var setup = root.get_meta("active_match_setup", {})
+	if typeof(setup) == TYPE_DICTIONARY and not setup.is_empty():
+		team_name = str(setup.get("team_name", root.get_meta("selected_team_name", "JESUS TYSON XI")))
+		match_number = maxi(1, int(setup.get("match_number", 1)))
+		playing_option = clampi(int(setup.get("playing_option", 0)), 0, 2)
+		match_participants = setup.get("participants", []).duplicate()
+		match_batter = str(setup.get("batting_player", ""))
+		match_bowler = str(setup.get("bowling_player", ""))
+		match_full_player = str(setup.get("full_match_player", ""))
+		match_shared_first = str(setup.get("shared_first_player", ""))
+		match_shared_second = str(setup.get("shared_second_player", ""))
+	else:
+		team_name = str(root.get_meta("selected_team_name", "JESUS TYSON XI"))
 	_build_stadium()
 	_build_hud()
 	_refresh_score()
-	event_label.text = "YOUR INNINGS • 2 OVERS"
-	status_label.text = "Press BOWL, then SWING when the ball reaches the batter."
+	event_label.text = "MATCH %d • %s INNINGS • 2 OVERS" % [match_number, team_name]
+	status_label.text = _build_assignment_status() + "  |  Press BOWL, then SWING."
 	set_process(true)
+
+func _build_assignment_status() -> String:
+	match playing_option:
+		0:
+			return "Full-match player: " + (match_full_player if not match_full_player.is_empty() else "Not assigned")
+		1:
+			return "Overs 1–10: " + (match_shared_first if not match_shared_first.is_empty() else "Not assigned") + "  •  Overs 11–20: " + (match_shared_second if not match_shared_second.is_empty() else "Not assigned")
+		2:
+			return "Batting: " + (match_batter if not match_batter.is_empty() else "Not assigned") + "  •  Bowling: " + (match_bowler if not match_bowler.is_empty() else "Not assigned")
+	return "No participant assignment"
 
 func _build_stadium() -> void:
 	var environment := WorldEnvironment.new()
@@ -192,7 +223,7 @@ func _build_hud() -> void:
 	var header_box := VBoxContainer.new()
 	header.add_child(header_box)
 	var title := Label.new()
-	title.text = "JESUS TYSON 2027  •  3D MATCH"
+	title.text = "JESUS TYSON 2027  •  MATCH %d  •  3D" % match_number
 	title.add_theme_color_override("font_color", Color("#FFC928"))
 	title.add_theme_font_size_override("font_size", 18)
 	header_box.add_child(title)
@@ -336,7 +367,7 @@ func _on_reset_pressed() -> void:
 	status_label.text = "Press BOWL, then SWING when the ball reaches the batter."
 
 func _refresh_score() -> void:
-	score_label.text = team_name + "   %d/%d   •   %d.%d / %d OVERS" % [runs, wickets, int(balls / 6), balls % 6, MAX_OVERS]
+	score_label.text = team_name + "  •  M%d   %d/%d   •   %d.%d / %d OVERS" % [match_number, runs, wickets, int(balls / 6), balls % 6, MAX_OVERS]
 
 func _add_box(node_name: String, position_value: Vector3, dimensions: Vector3, color: Color) -> MeshInstance3D:
 	var mesh_node := MeshInstance3D.new()
