@@ -462,9 +462,10 @@ func _add_player_limb(parent: Node3D, start: Vector3, finish: Vector3, radius: f
 	shape.height = start.distance_to(finish)
 	limb.mesh = shape
 	limb.position = (start + finish) * 0.5
-	limb.look_at(limb.position + (finish - start), Vector3.UP)
 	limb.material_override = material
 	parent.add_child(limb)
+	# look_at() requires the node to be inside the SceneTree.
+	limb.look_at(limb.position + (finish - start), Vector3.UP)
 
 func _material(color: Color) -> StandardMaterial3D:
 	var material := StandardMaterial3D.new()
