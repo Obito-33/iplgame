@@ -4,6 +4,17 @@ func _initialize() -> void:
 	call_deferred("_run_test")
 
 func _run_test() -> void:
+	root.set_meta("selected_team_short", "MI")
+	root.set_meta("selected_team_name", "MUMBAI INDIANS")
+	root.set_meta("active_match_setup", {
+		"team_short": "MI",
+		"team_name": "MUMBAI INDIANS",
+		"participants": ["Jamal", "Sundar"],
+		"playing_option": 2,
+		"match_number": 7,
+		"batting_player": "Jamal",
+		"bowling_player": "Sundar"
+	})
 	var packed = load("res://scenes/match_3d.tscn")
 	if packed == null:
 		push_error("Could not load 3D match scene.")
@@ -12,6 +23,14 @@ func _run_test() -> void:
 	var screen = packed.instantiate()
 	root.add_child(screen)
 	await process_frame
+	if screen.match_number != 7 or screen.team_name != "MUMBAI INDIANS":
+		push_error("3D match did not load the selected franchise and match number.")
+		quit(1)
+		return
+	if not screen.status_label.text.contains("Batting: Jamal") or not screen.status_label.text.contains("Bowling: Sundar"):
+		push_error("3D match did not consume the saved participant role assignments.")
+		quit(1)
+		return
 	if screen.get_node_or_null("Camera3D") == null:
 		push_error("3D match camera was not created.")
 		quit(1)
