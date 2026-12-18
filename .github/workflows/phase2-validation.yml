@@ -9,6 +9,8 @@ on:
       - "scenes/match_experience.tscn"
       - "scripts/team_participation.gd"
       - "scripts/match_experience.gd"
+      - "scripts/match_3d.gd"
+      - "scripts/test_match_3d.gd"
       - "scripts/test_team_participation.gd"
       - "scripts/test_match_experience.gd"
       - ".github/workflows/phase2-validation.yml"
@@ -57,6 +59,12 @@ jobs:
 
       - name: Test registration, owner PIN, persistence and rotation
         run: "$GODOT_BIN --headless --path . --script res://scripts/test_team_participation.gd"
+
+      - name: Smoke-test 3D cricket match
+        run: "$GODOT_BIN --headless --path . res://scenes/match_3d.tscn --quit-after 5"
+
+      - name: Test 3D match gameplay and participant integration
+        run: "$GODOT_BIN --headless --path . --script res://scripts/test_match_3d.gd"
 
       - name: Smoke-test match experience screen
         run: "$GODOT_BIN --headless --path . res://scenes/match_experience.tscn --quit-after 5"
