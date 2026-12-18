@@ -32,6 +32,7 @@ const COMMENTARY := {
 		"six": "SIX! That's gone all the way into the stands!",
 		"win": "VICTORY! What a finish. The champions celebrate!",
 		"start": "Welcome to JESUS TYSON 2027. Let the match begin!",
+		"single": "One run! Good running between the wickets!",
 		"wicket": "OUT! A big breakthrough. The fielding side strikes!"
 	},
 	"ta": {
@@ -39,6 +40,7 @@ const COMMENTARY := {
 		"six": "சிக்ஸர்! பந்து மைதானத்திற்கு வெளியே பறக்கிறது!",
 		"win": "வெற்றி! அற்புதமான முடிவு. சாம்பியன்கள் கொண்டாடுகிறார்கள்!",
 		"start": "JESUS TYSON 2027 போட்டிக்கு உங்களை வரவேற்கிறோம்!",
+		"single": "ஒரு ரன்! சிறப்பான ஓட்டம்!",
 		"wicket": "அவுட்! முக்கியமான விக்கெட் வீழ்ச்சி!"
 	}
 }
@@ -240,7 +242,7 @@ func _on_single_run() -> void:
 	balls += 1
 	_refresh_score()
 	event_label.text = "SINGLE!  •  +1 RUN"
-	_show_commentary("start")
+	_show_commentary("single")
 	status_label.text = "Single added. Score updated."
 
 func _on_four() -> void:
