@@ -38,7 +38,22 @@ func _run_test() -> void:
 		quit(1)
 		return
 
-	for member_name in ["Member One", "Member Two", "Member Three", "Member Four", "Member Five", "Member Six"]:
+	# Empty names and case-insensitive duplicates must be rejected.
+	screen.name_input.text = "   "
+	screen.call("_add_participant")
+	if not screen.participants.is_empty():
+		push_error("Blank participant name was accepted.")
+		quit(1)
+		return
+	screen.name_input.text = "Member One"
+	screen.call("_add_participant")
+	screen.name_input.text = " member one "
+	screen.call("_add_participant")
+	if screen.participants.size() != 1:
+		push_error("Case-insensitive duplicate participant was accepted.")
+		quit(1)
+		return
+	for member_name in ["Member Two", "Member Three", "Member Four", "Member Five", "Member Six"]:
 		screen.name_input.text = member_name
 		screen.call("_add_participant")
 	if screen.participants.size() != 6:
@@ -49,6 +64,17 @@ func _run_test() -> void:
 	screen.call("_add_participant")
 	if screen.participants.size() != 6:
 		push_error("The six-member maximum was not enforced.")
+		quit(1)
+		return
+	screen.call("_remove_participant", 5)
+	if screen.participants.size() != 5:
+		push_error("Participant removal failed.")
+		quit(1)
+		return
+	screen.name_input.text = "Member Six"
+	screen.call("_add_participant")
+	if screen.participants.size() != 6:
+		push_error("Participant re-registration after removal failed.")
 		quit(1)
 		return
 
