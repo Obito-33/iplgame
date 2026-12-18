@@ -153,11 +153,12 @@ func _build_stadium() -> void:
 	add_child(boundary)
 
 	var camera := Camera3D.new()
+	camera.name = "Camera3D"
 	camera.position = Vector3(0, 4.8, -19.5)
 	camera.fov = 68
 	add_child(camera)
 	camera.look_at(Vector3(0, 1.8, 2.0), Vector3.UP)
-	camera.current = true
+	camera.make_current()
 
 func _fit_stadium_model(root: Node3D, target_field_width: float) -> void:
 	# Normalize unknown-source GLB dimensions instead of applying a guessed scale.
