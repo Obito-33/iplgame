@@ -65,6 +65,7 @@ func _build_assignment_status() -> String:
 
 func _build_stadium() -> void:
 	var environment := WorldEnvironment.new()
+	environment.name = "WorldEnvironment"
 	var world := Environment.new()
 	world.background_mode = Environment.BG_COLOR
 	world.background_color = Color("#07152D")
